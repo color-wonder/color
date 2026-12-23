@@ -97,7 +97,7 @@ C.O.L.O.R. 兼容开放的 [Agent Skills](https://agentskills.io) 标准（`SKIL
 ### 安装与运行
 
 ```bash
-git clone https://github.com/Zhishicueshi/color.git
+git clone https://github.com/color-wonder/color.git
 cd color
 flutter pub get
 flutter run --flavor cnDev

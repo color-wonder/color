@@ -97,7 +97,7 @@ For flavor definitions, signing configs, and release commands, see [BUILD.md](BU
 ### Quick Start
 
 ```bash
-git clone https://github.com/Zhishicueshi/color.git
+git clone https://github.com/color-wonder/color.git
 cd color
 flutter pub get
 flutter run --flavor cnDev

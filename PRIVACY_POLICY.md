@@ -79,5 +79,5 @@ This policy may be revised as C.O.L.O.R. evolves. Updates will be reflected in t
 
 For privacy questions or security reports, please reach out to the maintainer of your distribution channel or open a private report on your repository host:
 
-- Maintainer / Project: C.O.L.O.R. (https://github.com/Zhishicueshi/color)
+- Maintainer / Project: C.O.L.O.R. (https://github.com/color-wonder/color)
 - Contact: 837401300@qq.com

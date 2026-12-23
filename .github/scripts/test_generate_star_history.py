@@ -34,7 +34,7 @@ class GenerateStarHistoryTest(unittest.TestCase):
             "urlopen",
             side_effect=responses,
         ) as urlopen:
-            dates = GENERATOR.fetch_star_dates("Zhishicueshi/color", "token")
+            dates = GENERATOR.fetch_star_dates("color-wonder/color", "token")
 
         self.assertEqual(dates, [dt.date(2025, 1, 1), dt.date(2025, 2, 1)])
         self.assertEqual(urlopen.call_count, 2)
@@ -57,13 +57,13 @@ class GenerateStarHistoryTest(unittest.TestCase):
     def test_svg_is_deterministic_and_contains_summary(self) -> None:
         dates = [dt.date(2025, 1, 1), dt.date(2025, 2, 1)]
 
-        first = GENERATOR.render_svg("Zhishicueshi/color", dates)
-        second = GENERATOR.render_svg("Zhishicueshi/color", list(reversed(dates)))
+        first = GENERATOR.render_svg("color-wonder/color", dates)
+        second = GENERATOR.render_svg("color-wonder/color", list(reversed(dates)))
 
         self.assertEqual(first, second)
         self.assertIn("2 current stargazers", first)
         self.assertIn("Star History", first)
-        self.assertIn("Zhishicueshi/color", first)
+        self.assertIn("color-wonder/color", first)
         self.assertIn('id="xkcdify"', first)
         self.assertIn("#dd4528", first)
         self.assertIn("Comic Sans MS", first)

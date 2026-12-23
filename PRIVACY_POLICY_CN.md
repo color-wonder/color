@@ -83,5 +83,5 @@ C.O.L.O.R. **不包含**任何第三方统计、行为追踪、遥测上报或�
 
 如对本隐私政策有疑问或发现潜在安全问题，请通过以下方式联系维护者：
 
-- 项目地址：https://github.com/Zhishicueshi/color
+- 项目地址：https://github.com/color-wonder/color
 - 联系邮箱：837401300@qq.com

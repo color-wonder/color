@@ -35,7 +35,7 @@ Key Android build baselines:
 - `ndkVersion`: `28.2.13676358`
 
 ```bash
-git clone https://github.com/Zhishicueshi/color.git
+git clone https://github.com/color-wonder/color.git
 cd color
 flutter pub get
 # For iOS only:
