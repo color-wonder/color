@@ -1,0 +1,2366 @@
+{
+  "chatThinkingMessage": "Thinking…",
+  "preparingSelectedPhotos": "Preparing photos…",
+  "selectedPhotosPreparationFailed": "Could not prepare photos. Retry or remove the marked photos.",
+  "@@locale": "en",
+  "timesLabel": "Times",
+  "@modelSetAsDefault": {
+    "placeholders": {
+      "modelId": {}
+    }
+  },
+  "modelSetAsDefault": "Set {modelId} as default model",
+  "retry": "Retry",
+  "unknownModel": "Unknown model",
+  "notSet": "Not set",
+  "confirmClear": "Confirm clear",
+  "confirmClearTokenMessage": "Clear current user? You will need to enter user ID again.",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "tokenCleared": "User cleared",
+  "@clearTokenFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "clearTokenFailed": "Failed to clear user: {error}",
+  "selectDateRangeOptional": "Select date range (optional):",
+  "startDate": "Start date",
+  "endDate": "End date",
+  "select": "Select",
+  "processLimitOptional": "Process limit (optional)",
+  "leaveEmptyForAll": "Leave empty to process all",
+  "startProcessing": "Start processing",
+  "userIdNotFound": "User ID not found",
+  "@createTaskFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "createTaskFailed": "Failed to create task: {error}",
+  "reprocessCards": "Reprocess cards",
+  "reprocessCardsTaskCreated": "Reprocess request queued in Super Agent",
+  "reprocessCardsDownstreamMode": "Scope",
+  "reprocessCardsCardOnly": "Cards only",
+  "reprocessCardsCardOnlyDesc": "Ask Super Agent to review and regenerate the selected timeline cards.",
+  "reprocessCardsRerunDownstream": "Cards and related follow-ups",
+  "reprocessCardsRerunDownstreamDesc": "Ask Super Agent to also consider related PKM and insight updates when needed.",
+  "reanalyzeMediaAssets": "Re-read media attachments",
+  "reanalyzeMediaAssetsDesc": "Ask Super Agent to inspect attached media again when regenerating cards.",
+  "regenerateComments": "Regenerate comments",
+  "regenerateCommentsTaskCreated": "Regenerate comments task created, running in background",
+  "rebuildSearchIndex": "Rebuild search index",
+  "rebuildSearchIndexSuccess": "Search index rebuilt successfully",
+  "rebuildSearchIndexFailed": "Failed to rebuild search index",
+  "clearData": "Clear data",
+  "confirmClearDataMessage": "Clear data?",
+  "confirmClearDataDeletesWorkspaceMessage": "All local workspace data for the current user will be deleted, including cards, media, knowledge files, insights, memory, chat history, and system state.\n\nThis action cannot be undone!",
+  "clearFailedAgentContexts": "Clear failed conversation context",
+  "confirmClearFailedAgentContextsMessage": "Clear the saved conversation context for Insight and Schedule agents? This is useful after changing models when previous agent messages are no longer compatible. Facts, cards, knowledge, memories, and model settings will not be deleted.",
+  "failedAgentContextsCleared": "Cleared {count} saved conversation context(s)",
+  "@failedAgentContextsCleared": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "clearFailedAgentContextsFailed": "Failed to clear conversation context: {error}",
+  "@clearFailedAgentContextsFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "cloneToTestUser": "Clone to test user",
+  "confirmCloneToTestUserMessage": "Copy the current workspace into a new local test user and switch to it. Agent runtime state is not copied. Your current user data will not be modified.",
+  "testUserIdLabel": "Test user ID",
+  "testUserIdHelper": "Use letters, numbers, hyphen, or underscore.",
+  "testUserIdInvalid": "Use only letters, numbers, hyphen, or underscore.",
+  "overwriteExistingTestUser": "Replace existing test user with the same ID",
+  "testUserCloneSuccess": "Switched to test user {userId}",
+  "@testUserCloneSuccess": {
+    "placeholders": {
+      "userId": {}
+    }
+  },
+  "testUserCloneFailed": "Failed to clone test user: {error}",
+  "@testUserCloneFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "dataClearedSuccess": "Data cleared successfully",
+  "@clearDataFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "clearDataFailed": "Failed to clear data: {error}",
+  "personalCenter": "Personal center",
+  "personalSignature": "Personal signature",
+  "personalSignaturePlaceholder": "Tap to add a personal signature",
+  "personalSignatureHint": "Write a short line about yourself",
+  "viewLogs": "View logs",
+  "systemAuthorization": "System authorization",
+  "aiCharacterConfig": "AI character config",
+  "modelConfig": "Model config",
+  "agentConfig": "Agent config",
+  "experimentalLab": "Labs",
+  "experimentalLabDescription": "Experimental features that may change or move later.",
+  "modelUsageStats": "Model usage stats",
+  "asyncTaskList": "Async task list",
+  "clearLocalToken": "Clear user",
+  "insightCardTemplates": "Insight card templates",
+  "timelineCardTemplates": "Timeline card templates",
+  "logViewer": "Log viewer",
+  "autoRefresh": "Auto refresh",
+  "lineCount": "Line count: ",
+  "all": "All",
+  "schedule": "Schedule",
+  "appLockConfig": "App lock config",
+  "@loadStatsFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "loadStatsFailed": "Failed to load stats: {error}",
+  "overview": "Overview",
+  "daily": "Daily",
+  "modelStatsByAgent": "By agent",
+  "detail": "Detail",
+  "date": "Date",
+  "agent": "Agent",
+  "noData": "No data",
+  "totalCalls": "Total calls",
+  "calls": "Calls",
+  "@callsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "callsCount": "{count} calls",
+  "selectDateRange": "Select date range",
+  "totalTokens": "Total tokens",
+  "cacheRate": "Cache rate",
+  "promptTokens": "Prompt tokens",
+  "completionTokens": "Completion tokens",
+  "cachedTokens": "Cached tokens",
+  "thoughtTokens": "Thought tokens",
+  "prompt": "Prompt",
+  "completion": "Completion",
+  "cached": "Cached",
+  "thought": "Thought",
+  "model": "Model",
+  "scene": "Scene",
+  "sceneId": "Scene ID",
+  "tokenUsage": "Token usage",
+  "handler": "Handler",
+  "modelBreakdown": "Model breakdown",
+  "callDetails": "Call details",
+  "@recordDetailsTitle": {
+    "placeholders": {
+      "scene": {}
+    }
+  },
+  "recordDetailsTitle": "Record details: {scene}",
+  "@saveLlmConfigFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "saveLlmConfigFailed": "Failed to save LLM config: {error}",
+  "webHtmlPreviewUnavailable": "HTML preview is not available on web. Please view on mobile.",
+  "@saveUserInfoFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "saveUserInfoFailed": "Failed to save user info: {error}",
+  "totalEstimatedCost": "Total estimated cost",
+  "close": "Close",
+  "totalTokenConsumption": "Total token consumption",
+  "dataLoadFailedRetry": "Data load failed, please retry later.",
+  "timelineLoadFailedRetry": "Timeline load failed, please retry later.",
+  "newPerspective": "New perspective",
+  "startPoint": "Start",
+  "endPoint": "End",
+  "originalInput": "Original input",
+  "referenceContent": "Reference content",
+  "@referenceWithTitle": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+  "referenceWithTitle": "Reference: {title}",
+  "actionCenterTitle": "Pending actions",
+  "noPendingActions": "No pending actions",
+  "clarificationNeeded": "C.O.L.O.R. wants to confirm",
+  "clarificationTextHint": "Type a short answer",
+  "clarificationTextRequired": "Add a short answer first",
+  "clarificationAnswered": "Answered",
+  "@clarificationAnswerPrefix": {
+    "placeholders": {
+      "answer": {}
+    }
+  },
+  "clarificationAnswerPrefix": "Answer: {answer}",
+  "answerSaved": "Answer saved",
+  "clarificationOtherAnswer": "Manual input",
+  "clarificationNotSure": "Not sure / prefer not to say",
+  "yes": "Yes",
+  "no": "No",
+  "footprintMap": "Footprint map",
+  "waypointPlaces": "Waypoint places",
+  "unknownPlace": "Unknown place",
+  "selectFromAlbum": "Select from album",
+  "tellAiWhatHappened": "Tell AI what happened...",
+  "@recordingWithDuration": {
+    "placeholders": {
+      "duration": {}
+    }
+  },
+  "recordingWithDuration": "Recording: {duration}",
+  "playing": "Playing...",
+  "sendLabel": "Send",
+  "attachedImagesMessage": "Sent {count} image(s)",
+  "@attachedImagesMessage": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "noTaskData": "No task data",
+  "@createdAtDate": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "createdAtDate": "Created: {date}",
+  "@updatedAtDate": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "updatedAtDate": "Updated: {date}",
+  "@durationLabel": {
+    "placeholders": {
+      "duration": {}
+    }
+  },
+  "durationLabel": "Duration: {duration}",
+  "@retryCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "retryCount": "Retry: {count}",
+  "loadDetailFailedRetry": "Load detail failed, please retry later.",
+  "loadFailed": "Load failed",
+  "@loadHistoryFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "loadHistoryFailed": "Failed to load history: {error}",
+  "reload": "Reload",
+  "aiInsightDetail": "Insight Detail",
+  "@relatedRecordsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "relatedRecordsCount": "Related records ({count})",
+  "noRelatedRecords": "No related records",
+  "useFingerprintToUnlock": "Use fingerprint to unlock",
+  "locked": "Locked",
+  "wrongPassword": "Wrong password",
+  "enterPassword": "Enter password",
+  "colorLocked": "C.O.L.O.R. is locked",
+  "calendarShortSun": "Sun",
+  "calendarShortMon": "Mon",
+  "calendarShortTue": "Tue",
+  "calendarShortWed": "Wed",
+  "calendarShortThu": "Thu",
+  "calendarShortFri": "Fri",
+  "calendarShortSat": "Sat",
+  "@noRecordsOnDate": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "noRecordsOnDate": "No records on {date}",
+  "footprintPath": "Footprint path",
+  "lifeCompositionTable": "Life composition",
+  "emotionReframe": "Emotion reframe",
+  "chronicleOfThings": "Chronicle of things",
+  "goalProgress": "Goal progress",
+  "trendChart": "Trend chart",
+  "comparisonChart": "Comparison chart",
+  "todayTimeFlow": "Today's time flow",
+  "aiInputHint": "Whether it's memories or the present, I'm here...",
+  "refreshSuperAgentStateTooltip": "Clear C.O.L.O.R. Agent context",
+  "refreshSuperAgentStateTitle": "Clear C.O.L.O.R. Agent history context?",
+  "refreshSuperAgentStateMessage": "The visible chat history will stay, but C.O.L.O.R. Agent's historical runtime context will be cleared and future replies will start from a fresh context. Persistent memory, knowledge base files, cards, and other saved data are not affected. Use this when C.O.L.O.R. Agent keeps behaving abnormally. Continue?",
+  "refreshSuperAgentStateActiveRunMessage": "Wait until the current C.O.L.O.R. Agent message finishes before clearing context.",
+  "refreshSuperAgentStateSuccess": "C.O.L.O.R. Agent context cleared",
+  "@refreshSuperAgentStateFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "refreshSuperAgentStateFailed": "Failed to clear C.O.L.O.R. Agent context: {error}",
+  "nothingHere": "Nothing here yet",
+  "nothingHereHint": "Tap the button below to create your first card",
+  "activityDetail": "Activity Detail",
+  "noAgentActivityYet": "No agent activity yet",
+  "processingEllipsis": "Processing...",
+  "agentBackgroundTitle": "C.O.L.O.R. Agent",
+  "agentBackgroundPausedTitle": "C.O.L.O.R. Agent paused",
+  "agentBackgroundNeedsAttentionTitle": "C.O.L.O.R. Agent needs attention",
+  "agentBackgroundStageIdle": "Idle",
+  "agentBackgroundStageProcessing": "Processing",
+  "agentBackgroundStageQueued": "Queued",
+  "agentBackgroundStageRetrying": "Waiting to retry",
+  "agentBackgroundStagePaused": "Paused",
+  "agentBackgroundStageCompleted": "Completed",
+  "agentBackgroundStageNeedsAttention": "Needs attention",
+  "agentBackgroundStageAnalyzingMedia": "Analyzing media",
+  "agentBackgroundStageGeneratingCard": "Generating card",
+  "agentBackgroundStageUpdatingKnowledge": "Updating knowledge",
+  "agentBackgroundStagePreparingComment": "Preparing comment",
+  "agentBackgroundStageRoutingFollowUps": "Routing follow-ups",
+  "@agentBackgroundTaskSummary": {
+    "placeholders": {
+      "running": {},
+      "pending": {},
+      "retrying": {}
+    }
+  },
+  "agentBackgroundTaskSummary": "Running {running}, Pending {pending}, Retry {retrying}",
+  "@agentBackgroundTaskDetail": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "agentBackgroundTaskDetail": "Processing {count} queued task(s).",
+  "agentBackgroundNoTasks": "No background tasks.",
+  "agentBackgroundStarting": "Processing is starting.",
+  "agentBackgroundCompletedDetail": "All background tasks finished.",
+  "agentBackgroundFailedDetail": "Processing stopped with an error.",
+  "agentBackgroundPausedDetail": "Processing is paused and will continue later.",
+  "agentBackgroundQueuedDetail": "Waiting for the next processing step.",
+  "agentBackgroundRetryingDetail": "The current step will retry automatically.",
+  "agentBackgroundAnalyzeMediaDetail": "Reading attachments and local context.",
+  "agentBackgroundGeneratingCardDetail": "Turning the record into a timeline card.",
+  "agentBackgroundUpdatingKnowledgeDetail": "Updating local knowledge and memory.",
+  "agentBackgroundPreparingCommentDetail": "Preparing an assistant follow-up.",
+  "agentBackgroundRoutingFollowUpsDetail": "Checking follow-up actions for this card.",
+  "@agentBackgroundPausedStatus": {
+    "placeholders": {
+      "summary": {}
+    }
+  },
+  "agentBackgroundPausedStatus": "Paused - {summary}",
+  "@agentBackgroundNeedsAttentionStatus": {
+    "placeholders": {
+      "summary": {}
+    }
+  },
+  "agentBackgroundNeedsAttentionStatus": "Needs attention - {summary}",
+  "settings": "Settings",
+  "languageSettings": "Language",
+  "languageSettingsDesc": "Change the app display language",
+  "noPendingActionsToast": "No pending actions",
+  "knowledgeNewDiscovery": "Knowledge new discovery",
+  "@discoveredNewInsightsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "discoveredNewInsightsCount": "Discovered {count} new insight(s)",
+  "@updatedExistingInsightsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "updatedExistingInsightsCount": "Updated {count} existing insight(s)",
+  "sectionNewInsights": "New insights",
+  "sectionUpdatedInsights": "Updated insights",
+  "unnamedInsight": "Unnamed insight",
+  "copiedToClipboard": "Copied to clipboard",
+  "copy": "Copy",
+  "selectedLocation": "Selected location",
+  "confirmLocationName": "Confirm location name",
+  "confirmLocationNameHint": "You can edit the name (coordinates stay the same)",
+  "nameLabel": "Name",
+  "inputPlaceNameHint": "Enter place name...",
+  "@currentCoordinates": {
+    "placeholders": {
+      "lat": {},
+      "lng": {}
+    }
+  },
+  "currentCoordinates": "Coordinates: {lat}, {lng}",
+  "confirmLocation": "Confirm location",
+  "welcomeToColor": "Welcome to C.O.L.O.R.",
+  "createUserIdToStart": "Create your profile",
+  "userIdLabel": "Your Name / Nickname",
+  "userIdHint": "Enter your name or nickname",
+  "pleaseEnterUserId": "Please enter your name",
+  "userIdMaxLength": "Name must not exceed 50 characters",
+  "startUsing": "Continue",
+  "userIdTip": "This will be used to personalize your experience.",
+  "setupModelConfigTitle": "Set up an AI model",
+  "setupModelConfigSubtitle": "C.O.L.O.R. needs a frontier AI model to organize records, analyze images, and generate insights. Choose one connection method.",
+  "setupModelConfigComplete": "Complete & Go",
+  "aiService": "C.O.L.O.R. Model Service",
+  "aiModelHubTitle": "AI models and services",
+  "aiModelHubSubtitle": "Choose C.O.L.O.R.'s official service or bring your own provider. Advanced model routing stays available when you need it.",
+  "aiSetupCurrentStatusTitle": "Current setup",
+  "aiSetupStatusNotConfiguredTitle": "AI service is not configured",
+  "aiSetupStatusNotConfiguredDescription": "Choose one connection method to enable AI organization for records, media, and insights.",
+  "aiSetupStatusColorTitle": "Using C.O.L.O.R. official service",
+  "aiSetupStatusColorDescription": "C.O.L.O.R. will use the official connection and API credentials managed by your C.O.L.O.R. account.",
+  "aiSetupStatusCustomTitle": "Using custom provider settings",
+  "aiSetupStatusCustomDescription": "C.O.L.O.R. will use your configured provider credentials and model role selections.",
+  "aiSetupChooseConnectionTitle": "Choose a connection method",
+  "aiSetupChooseConnectionDescription": "Start with the path that matches how you want C.O.L.O.R. to access AI models.",
+  "aiSetupOfficialRouteDescription": "Sign in to C.O.L.O.R. to use the official AI service.",
+  "aiSetupCustomRouteDescription": "Add your own provider and API key.",
+  "aiSetupCustomPageTitle": "Custom AI service",
+  "aiSetupCustomPageSubtitle": "Configure provider credentials first, then choose the model C.O.L.O.R. should use.",
+  "aiSetupProviderCredentialsTitle": "Provider and API keys",
+  "aiSetupProviderCredentialsDescription": "Add or edit OpenAI, Anthropic, DeepSeek, Gemini, OpenRouter, Ollama, or another compatible provider.",
+  "modelRolesTitle": "Choose primary model",
+  "modelRolesDescription": "Super Agent uses one model for text and image inputs. Advanced agent overrides stay available below.",
+  "textModelRoleTitle": "Primary model",
+  "textModelRoleDescription": "Used by Super Agent for text, images, cards, knowledge, insights, chat, comments, and memory.",
+  "modelConnectionsTitle": "Model providers and API keys",
+  "modelConnectionsDescription": "Connect C.O.L.O.R.'s official service or add your own provider credentials.",
+  "relatedAiCapabilitiesTitle": "Advanced and related capabilities",
+  "relatedAiCapabilitiesDescription": "Fine-tune agent assignments, location provider, and speech transcription behavior.",
+  "aiSetupServiceCapabilitiesTitle": "Service capabilities",
+  "aiSetupServiceCapabilitiesDescription": "Choose the providers C.O.L.O.R. uses for adjacent AI-powered capabilities such as speech and reverse geocoding.",
+  "aiSetupAdvancedCustomizationTitle": "Advanced model routing",
+  "aiSetupAdvancedCustomizationDescription": "For power users who want individual agents to use different providers or model configs.",
+  "locationProviderSettings": "Location provider",
+  "speechProviderSettings": "Speech transcription",
+  "advancedAgentModelAssignments": "Agent model assignments",
+  "openAdvancedAgentModelAssignments": "Override individual agents",
+  "noConfiguredModelOptions": "Add a provider or API key before choosing model roles.",
+  "modelSlotUpdated": "Model role updated",
+  "aiServiceColorRouteTitle": "Connect through C.O.L.O.R.",
+  "aiServiceLongDescription": "C.O.L.O.R. uses a multi-agent system to organize life records, knowledge notes, and social context, discover deeper insights, and provide AI companionship with persistent memory. Your data is stored as plain-text Markdown, preserving data freedom and portability.",
+  "aiServiceCustomApiRouteTitle": "I have an API key",
+  "aiServiceCustomModelDescription": "Choose this first if you already have an API key from OpenAI, Anthropic, DeepSeek, Gemini, or another provider.",
+  "enableAiService": "Connect with C.O.L.O.R.",
+  "aiServiceReadyToast": "AI organization is on",
+  "aiServiceSettingsDescription": "If you do not have an API key, use a C.O.L.O.R. account to connect to mainstream model services.",
+  "advancedModelConfiguration": "Configure API key",
+  "skipForNow": "Skip for now",
+  "clearAuth": "Clear auth",
+  "authorizing": "Authorizing...",
+  "@authFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "authFailed": "Auth failed: {error}",
+  "authorized": "Authorized",
+  "@authorizedAs": {
+    "placeholders": {
+      "email": {}
+    }
+  },
+  "authorizedAs": "Authorized as {email}",
+  "authorizedSuccessfully": "Authorized successfully",
+  "reAuthorize": "Re-authorize",
+  "authorizeWithOpenAi": "Authorize with OpenAI",
+  "authorizeWithGoogle": "Authorize with Google",
+  "config": "Config",
+  "calendar": "Calendar",
+  "reminders": "Reminders",
+  "writeToSystemFailed": "Failed to write to system",
+  "@permissionRequired": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "permissionRequired": "{name} permission required",
+  "@permissionRationale": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "permissionRationale": "Please allow the app to access your {name} in Settings so we can create it for you.",
+  "goToSettings": "Go to Settings",
+  "unknownAction": "Unknown action",
+  "discoveredCalendarEvent": "Calendar event awaiting confirmation",
+  "discoveredReminder": "Reminder awaiting confirmation",
+  "addToCalendar": "Add to calendar",
+  "addToReminders": "Add to reminders",
+  "systemActionPendingExplanation": "Not added yet. Tap below to request permission and add it to your device.",
+  "@addedToSuccess": {
+    "placeholders": {
+      "target": {}
+    }
+  },
+  "addedToSuccess": "Successfully added to {target}",
+  "ignore": "Ignore",
+  "confirmDelete": "Confirm delete",
+  "confirmDeleteSessionMessage": "Delete this conversation? This cannot be undone.",
+  "delete": "Delete",
+  "deleteSuccess": "Deleted successfully",
+  "@deleteFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "deleteFailed": "Delete failed: {error}",
+  "daysAgo": "{count} days ago",
+  "chatHistory": "Chat history",
+  "enterFullScreenTooltip": "Enter full screen",
+  "exitFullScreenTooltip": "Exit full screen",
+  "noConversations": "No conversations",
+  "@loadSessionListFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "loadSessionListFailed": "Failed to load session list: {error}",
+  "@yesterdayAt": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "yesterdayAt": "Yesterday {time}",
+  "newChat": "New chat",
+  "@messageCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "messageCount": "{count} messages",
+  "organize": "Organize",
+  "pkmCategoryProject": "Project",
+  "pkmCategoryProjectSubtitle": "Short-term · Goals · Deadlines",
+  "pkmCategoryArea": "Area",
+  "pkmCategoryAreaSubtitle": "Long-term · Responsibility · Standards",
+  "pkmCategoryResource": "Resource",
+  "pkmCategoryResourceSubtitle": "Interests · Inspiration · Reserve",
+  "pkmCategoryArchive": "Archive",
+  "pkmCategoryArchiveSubtitle": "Done · Dormant · Reference",
+  "recentChanges": "Recent changes",
+  "noRecentChangesInThreeDays": "No changes in the last 3 days",
+  "unpinned": "Unpinned",
+  "pinnedStyle": "Style pinned",
+  "@operationFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "operationFailed": "Operation failed: {error}",
+  "refreshingInsightData": "Refreshing insight data, this may take a moment...",
+  "@refreshFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "refreshFailed": "Refresh failed: {error}",
+  "sortUpdated": "Sort order updated",
+  "@sortSaveFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "sortSaveFailed": "Failed to save sort: {error}",
+  "insightCardDeleted": "Insight card deleted",
+  "@deleteFailedShort": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "deleteFailedShort": "Delete failed: {error}",
+  "knowledgeInsight": "Knowledge insight",
+  "completeSort": "Complete sort",
+  "noKnowledgeInsight": "No knowledge insight",
+  "@insightProcessingBacklogMessage": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "insightProcessingBacklogMessage": "{count} background tasks are still processing.",
+  "insightUnavailableMessage": "This insight is still being generated or was updated. Refresh insights and try again later.",
+  "artifactOpen": "Open",
+  "updating": "Updating...",
+  "update": "Update",
+  "enabled": "Enabled",
+  "disabled": "Disabled",
+  "appLockCooldown": "Too many attempts. Try again in {seconds}s",
+  "@appLockCooldown": {
+    "placeholders": {
+      "seconds": {}
+    }
+  },
+  "appLockOn": "App lock enabled",
+  "appLockOff": "App lock disabled",
+  "enableAppLockFirst": "Please enable app lock first",
+  "enterFourDigitPassword": "Enter 4-digit password",
+  "passwordSetAndLockOn": "Password set and app lock enabled",
+  "appLockSettings": "App lock settings",
+  "enableAppLock": "Enable app lock",
+  "enableAppLockSubtitle": "Password required when launching the app",
+  "enableBiometrics": "Enable biometrics",
+  "biometricsSubtitle": "Use Face ID or Touch ID to unlock",
+  "changePassword": "Change password",
+  "setFourDigitPassword": "Set 4-digit password",
+  "reenterPasswordToConfirm": "Re-enter password to confirm",
+  "passwordMismatch": "Passwords do not match. Please try again.",
+  "@confirmDeleteCharacter": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "confirmDeleteCharacter": "Delete character \"{name}\"? This cannot be undone.",
+  "configureAiCharacter": "Configure AI character",
+  "addCharacter": "Add character",
+  "addCharacterSubtitle": "Choose AI characters to join your insight team. They will analyze your life data from different angles.",
+  "noCharacters": "No characters",
+  "@loadCharacterFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "loadCharacterFailed": "Failed to load characters: {error}",
+  "noTags": "No tags",
+  "createSuccess": "Created successfully",
+  "updateSuccess": "Updated successfully",
+  "@saveFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "saveFailed": "Save failed: {error}",
+  "newCharacter": "New character",
+  "editCharacter": "Edit character",
+  "save": "Save",
+  "characterName": "Character name",
+  "characterNameHint": "Give your character a name",
+  "pleaseEnterCharacterName": "Please enter character name",
+  "tagsLabel": "Tags",
+  "tagsHint": "e.g. wisdom, recognition, macro\nSeparate multiple tags with commas",
+  "characterPersonaLabel": "Character persona",
+  "characterPersonaHint": "Include persona, style guide, example dialogue, knowledge filters, etc.\nUse ## for section headers.",
+  "pleaseEnterCharacterPersona": "Please enter character persona",
+  "@permissionRequestError": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "permissionRequestError": "Permission request error: {error}",
+  "permissionRequiredTitle": "Permission required",
+  "permissionPermanentlyDeniedMessage": "You have permanently denied this permission or the system requires it. Please enable it in system settings.",
+  "getting": "Getting...",
+  "unauthorized": "Unauthorized",
+  "authorizedGoToSettings": "Authorized. Go to system settings to change.",
+  "location": "Location",
+  "locationPermissionReason": "For recording places and location-related features",
+  "photos": "Photos",
+  "photosPermissionReason": "For selecting photos, saving generated images, etc.",
+  "camera": "Camera",
+  "cameraPermissionReason": "For taking photos and videos",
+  "microphone": "Microphone",
+  "microphonePermissionReason": "For voice recognition, recording, etc.",
+  "calendarPermissionReason": "For recording schedule and reading calendar events",
+  "remindersPermissionReason": "For recording and reading your reminders",
+  "fitnessAndMotion": "Fitness & motion",
+  "fitnessPermissionReason": "For recording health and motion data",
+  "notification": "Notification",
+  "notificationPermissionReason": "For sending schedule and important reminders",
+  "colorAgentNotificationPermissionTitle": "Keep C.O.L.O.R. Agent running in the background",
+  "colorAgentNotificationPermissionMessage": "C.O.L.O.R. Agent runs locally on your device. Notifications let C.O.L.O.R. show progress and keep processing after you leave the app or turn off the screen. If notifications are off, keep C.O.L.O.R. open in the foreground until the task finishes.",
+  "loadDetailFailedRetryShort": "Load detail failed, please retry later.",
+  "total": "Total",
+  "estimatedCost": "Estimated cost",
+  "byAgent": "By Agent",
+  "timeUpdated": "Time updated",
+  "@updateFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "updateFailed": "Update failed: {error}",
+  "locationUpdated": "Location updated",
+  "confirmDeleteCardMessage": "Delete this card? This cannot be undone.",
+  "cardDetailNotFound": "Card detail not found",
+  "saySomething": "Say something...",
+  "relatedMemories": "Related memories",
+  "viewMore": "View more",
+  "relatedRecords": "Related records",
+  "reply": "Reply",
+  "replySent": "Reply sent",
+  "insightTemplateGalleryTitle": "Insight card templates",
+  "timelineTemplateGalleryTitle": "Timeline card templates",
+  "categoryTextual": "Textual",
+  "timelineFilterAll": "ALL",
+  "insights": "Insights",
+  "memoryTitle": "Memory",
+  "longTermProfile": "Long-term Profile",
+  "recentBuffer": "Recent Buffer",
+  "@errorLoadingMemory": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "errorLoadingMemory": "Error loading memory: {error}",
+  "agentConfiguration": "Agent Configuration",
+  "resetToDefaults": "Reset to Defaults",
+  "resetAllAgentConfigurationsTitle": "Reset All Agent Configurations",
+  "resetAllAgentConfigurationsMessage": "Are you sure you want to reset all agent configurations to their default values? This action cannot be undone.",
+  "resetButton": "Reset",
+  "@loadDataFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "loadDataFailed": "Failed to load data: {error}",
+  "@saveConfigFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "saveConfigFailed": "Failed to save config: {error}",
+  "selectLlmClient": "Select LLM Client:",
+  "agentConfigurationsReset": "Agent configurations reset",
+  "@resetFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "resetFailed": "Failed to reset: {error}",
+  "modelConfiguration": "Model Configuration",
+  "resetAllConfigurationsTitle": "Reset All Configurations",
+  "resetAllModelConfigurationsMessage": "Are you sure you want to reset all model configurations to their default values? This action cannot be undone.",
+  "modelConfigurationsReset": "Model configurations reset",
+  "cannotDeleteDefaultConfiguration": "Cannot delete default configuration",
+  "cannotDeleteConfigurationTitle": "Cannot Delete Configuration",
+  "@configUsedByAgentsMessage": {
+    "placeholders": {
+      "agentList": {}
+    }
+  },
+  "configUsedByAgentsMessage": "This configuration is currently used by the following agents:\n\n{agentList}\n\nPlease reassign these agents before deleting.",
+  "ok": "OK",
+  "deleteConfigurationTitle": "Delete Configuration",
+  "@confirmDeleteConfigMessage": {
+    "placeholders": {
+      "key": {}
+    }
+  },
+  "confirmDeleteConfigMessage": "Are you sure you want to delete \"{key}\"?",
+  "defaultLabel": "Default",
+  "setAsDefault": "Set as default",
+  "invalidJsonInExtraField": "Invalid JSON in Extra field",
+  "keyAlreadyExists": "Key already exists",
+  "resetConfigurationTitle": "Reset Configuration",
+  "resetConfigurationMessage": "Reset this configuration to its initial default values? Current changes will be lost.",
+  "configurationResetPressSave": "Configuration reset. Press Save to apply.",
+  "addConfiguration": "Add Configuration",
+  "editConfiguration": "Edit Configuration",
+  "duplicateConfiguration": "Duplicate Configuration",
+  "duplicate": "Duplicate",
+  "keyIdLabel": "Config ID",
+  "keyIdHelper": "Name this setup, such as deepseek or work-gpt.",
+  "required": "Required",
+  "clientLabel": "Model provider",
+  "providerGroupOpenAi": "OpenAI",
+  "providerGroupAnthropic": "Anthropic",
+  "providerGroupGoogle": "Google",
+  "providerGroupOthers": "Popular",
+  "providerOpenAiApiKey": "API Key",
+  "providerOpenAiResponses": "API Key (Responses)",
+  "providerChatGptOauth": "ChatGPT Pro/Plus",
+  "providerClaudeApiKey": "API Key",
+  "providerBedrockSecret": "Bedrock Secret",
+  "providerGemini": "Gemini",
+  "providerGeminiOauth": "Gemini (Google OAuth)",
+  "providerKimi": "Kimi (Moonshot)",
+  "providerQwen": "Aliyun",
+  "providerSeed": "Volcengine",
+  "providerZhipu": "Zhipu GLM",
+  "providerDeepSeek": "DeepSeek",
+  "providerMinimax": "MiniMax",
+  "providerOpenRouter": "OpenRouter",
+  "providerOllama": "Ollama (Local)",
+  "providerMimo": "Xiaomi MIMO",
+  "providerColor": "C.O.L.O.R. proxy service",
+  "providerCustom": "Custom Model API",
+  "providerGroupCustom": "Custom",
+  "customProviderBaseUrlHelper": "OpenAI-compatible API endpoint, e.g. https://api.example.com/v1",
+  "customProviderBaseUrlInvalid": "Enter a valid http(s) URL",
+  "colorSignIn": "Sign In",
+  "colorCreateAccount": "Create Account",
+  "colorUsername": "Username",
+  "colorPassword": "Password",
+  "colorCreateAccountLink": "Create account",
+  "colorSignInLink": "Sign in instead",
+  "colorTopUp": "Top up to start using C.O.L.O.R. AI",
+  "colorTopUpSuccess": "Top up successful!",
+  "colorFillAllFields": "Please fill in all fields",
+  "colorUsernameTooShort": "Username must be at least 6 characters",
+  "colorAuthFailed": "Authentication failed",
+  "colorPaymentFailed": "Failed to create payment",
+  "colorLogout": "Logout",
+  "colorTopUpButton": "Top up",
+  "colorTopUpChooseAmount": "Choose an amount",
+  "colorTopUpEstimatedRecords": "About {range} records",
+  "@colorTopUpEstimatedRecords": {
+    "placeholders": {
+      "range": {}
+    }
+  },
+  "colorTopUpPlanStarter": "Starter",
+  "colorTopUpPlanEveryday": "Everyday",
+  "colorTopUpPlanHighVolume": "High volume",
+  "colorTopUpPlanCustom": "Custom credits",
+  "colorTopUpPlanStarterSubtitle": "Good for trying C.O.L.O.R. AI",
+  "colorTopUpPlanEverydaySubtitle": "Good for regular organizing",
+  "colorTopUpPlanHighVolumeSubtitle": "Good for larger batches",
+  "colorTopUpPlanCustomSubtitle": "Enter USD 1-10,000",
+  "colorTopUpCustomEstimate": "Estimate is based on the amount entered",
+  "colorCustomAmount": "Custom Amount",
+  "colorViewHistory": "Usage History",
+  "colorBalanceLabel": "Balance: {amount}",
+  "@colorBalanceLabel": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "colorConfirmPassword": "Confirm Password",
+  "colorPasswordMismatch": "Passwords do not match",
+  "colorPayAmount": "Top up {amount}",
+  "@colorPayAmount": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "modelIdLabel": "Model",
+  "modelIdHelper": "e.g. gemini-3.1-pro-preview, gpt-4o",
+  "fetchingModels": "Fetching models...",
+  "fetchModelsButton": "Fetch Models",
+  "enterApiKeyFirst": "Enter API Key first to fetch models",
+  "apiKeyLabel": "API Key",
+  "baseUrlLabel": "API endpoint",
+  "advancedSettings": "Advanced Settings",
+  "testConnectionSuccess": "Connection Successful",
+  "testConnectionFailed": "Connection Failed",
+  "testTypeText": "Text",
+  "testTypeVision": "Vision",
+  "testButton": "Test",
+  "testing": "Testing...",
+  "proxyUrlOptional": "Proxy URL (Optional)",
+  "proxyUrlHelper": "e.g. http://127.0.0.1:7890",
+  "temperatureLabel": "Temperature",
+  "topPLabel": "Top P",
+  "maxTokensLabel": "Max Tokens",
+  "extraParamsJson": "Extra Params (JSON)",
+  "invalidJson": "Invalid JSON",
+  "warning": "Incomplete Setup",
+  "invalidConfigurationWarning": "The configuration is not complete yet (e.g., API Key or Model ID is missing). You can still save and configure it later. Continue?",
+  "invalidModelConfigDetailed": "AI Agent \"{agentId}\" needs a valid model configuration (key: \"{configKey}\") to operate. Please check the model settings.",
+  "invalidModelConfigPlain": "You can keep recording without AI. Turn AI on when you want it to organize and summarize what you save.",
+  "keepRecording": "Keep recording",
+  "turnOnAi": "Turn on AI",
+  "discardChangesTitle": "Leave this page?",
+  "discardChangesMessage": "If you made any changes, please save them before leaving.",
+  "discardButton": "Discard",
+  "chooseLanguage": "Choose Language",
+  "chooseAvatar": "Choose Avatar",
+  "configureNow": "Configure Now",
+  "modelNotConfiguredBanner": "AI model not configured yet. Set it up to unlock all features.",
+  "modelNotConfiguredSubmitHint": "Please configure an AI model before publishing",
+  "processingStatus": "Processing",
+  "waitingForNetworkStatus": "Waiting for network",
+  "failedStatus": "Failed",
+  "failureReason": "Failure Reason",
+  "unknownError": "Unknown error occurred",
+  "enableFitness": "Enable Fitness",
+  "fitnessBannerMessage": "Allow fitness access to track your health and activity data.",
+  "fitnessDismissTitle": "Skip Fitness Access?",
+  "fitnessDismissMessage": "Without fitness permission, the app won't be able to automatically collect your health data for insights and auto-recording.",
+  "skipAnyway": "Skip Anyway",
+  "proModelHint": "This model requires a ChatGPT Pro/Plus subscription.",
+  "searchKnowledgeBase": "Search knowledge base...",
+  "searchKnowledgeHint": "Enter keyword to search file names or content",
+  "@noSearchResults": {
+    "placeholders": {
+      "query": {}
+    }
+  },
+  "noSearchResults": "No results found for \"{query}\"",
+  "onlyMarkdownPreview": "Only Markdown preview supported",
+  "backupAndRestore": "Backup & Restore",
+  "createBackup": "Create Backup",
+  "restoreBackup": "Restore Backup",
+  "backupDescription": "Pack all your data (cards, knowledge base, insights, settings) into a .color file. Save it to iCloud Drive, Google Drive, or any location via the share sheet.",
+  "restoreDescription": "Select a .color backup file to restore all data. This will overwrite current data.",
+  "selectBackupFile": "Select Backup File",
+  "estimatedSize": "Estimated size",
+  "backupComplete": "Backup created",
+  "@backupFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "backupFailed": "Backup failed: {error}",
+  "confirmRestore": "Confirm Restore",
+  "confirmRestoreMessage": "Restoring will overwrite all current data including cards, knowledge base, insights, and settings. This cannot be undone. Continue?",
+  "restoreComplete": "Restore complete",
+  "restoreAppliedHint": "Data restored and reloaded.",
+  "restoreRestartHint": "Data has been restored. Please restart the app for all changes to take effect.",
+  "@restoreFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "restoreFailed": "Restore failed: {error}",
+  "invalidBackupFile": "Invalid backup file. Please select a .color file.",
+  "automaticBackup": "Automatic Backup",
+  "autoBackupDescription": "When enabled, C.O.L.O.R. creates at most one local snapshot per day after startup or when returning to the foreground.",
+  "backupSensitiveSettingsHint": "API keys, sign-in tokens and app lock are not included by default.",
+  "backupIncludeAiConfigTitle": "Include AI configuration in backups",
+  "backupIncludeAiConfigSubtitle": "When on, model settings and API keys are written to the backup in plain text and restored with it. Keep backups somewhere you trust.",
+  "backupLocation": "Location",
+  "backupLocationDetails": "Location details",
+  "backupLocationSummary": "Shown in app",
+  "backupLocationFullPath": "Full path",
+  "backupLocationUri": "Folder access URI",
+  "copyBackupLocationPath": "Copy path",
+  "backupLocationCopied": "Backup location copied",
+  "androidBackupLocationSelected": "Selected folder: {folderName}",
+  "@androidBackupLocationSelected": {
+    "placeholders": {
+      "folderName": {}
+    }
+  },
+  "iosICloudBackupLocation": "iCloud Drive > C.O.L.O.R. > Backups",
+  "iosAppDocumentsBackupLocation": "Files > On My iPhone > C.O.L.O.R. > Backups",
+  "autoBackupStatus": "Status",
+  "noAutoBackupYet": "No automatic backup yet",
+  "@lastBackupAt": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "lastBackupAt": "Last backup: {time}",
+  "autoBackupRetention": "Retention",
+  "@autoBackupRetentionDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "autoBackupRetentionDays": "{days} days",
+  "autoBackupRetentionForever": "Keep forever",
+  "autoBackupMaxSize": "Storage cap",
+  "@autoBackupRetentionLimitHint": {
+    "placeholders": {
+      "size": {}
+    }
+  },
+  "autoBackupRetentionLimitHint": "Automatic cleanup keeps automatic snapshots under {size}. Safety snapshots and manual exports are kept separately.",
+  "createSnapshotNow": "Back up now",
+  "backupLocationMenu": "Change location",
+  "defaultBackupLocation": "Default backup folder",
+  "defaultBackupLocationAndroidDesc": "Use C.O.L.O.R.'s app-specific external files folder. No storage permission needed.",
+  "chooseBackupLocation": "Choose backup folder",
+  "chooseBackupLocationAndroidDesc": "Pick a folder with Android's system picker and grant C.O.L.O.R. persistent access.",
+  "storedBackups": "Stored Backups",
+  "noStoredBackups": "Automatic backups will appear here after the first snapshot.",
+  "backupTypeAutoSnapshot": "Automatic snapshot",
+  "backupTypeSafetySnapshot": "Safety snapshot",
+  "backupTypeManualBackup": "Manual backup",
+  "refresh": "Refresh",
+  "restoreThisBackup": "Restore this backup",
+  "deleteThisBackup": "Delete this backup",
+  "confirmDeleteBackup": "Delete backup?",
+  "@confirmDeleteBackupMessage": {
+    "placeholders": {
+      "fileName": {}
+    }
+  },
+  "confirmDeleteBackupMessage": "Delete {fileName}? This removes the stored backup file and cannot be undone.",
+  "@backupDeleted": {
+    "placeholders": {
+      "fileName": {}
+    }
+  },
+  "backupDeleted": "Backup deleted: {fileName}",
+  "@backupDeleteFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "backupDeleteFailed": "Could not delete backup: {error}",
+  "creatingSafetySnapshot": "Creating safety snapshot...",
+  "@autoBackupCreated": {
+    "placeholders": {
+      "fileName": {}
+    }
+  },
+  "autoBackupCreated": "Snapshot created: {fileName}",
+  "@backupLocationFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "backupLocationFailed": "Could not update backup location: {error}",
+  "backupImportCreatedAt": "Created",
+  "backupImportSourceVersion": "Source version",
+  "backupImportFlavor": "Build",
+  "backupLegacyFormat": "Legacy backup (no manifest)",
+  "restoreInProgress": "Restoring backup...",
+  "dataStorage": "Data Storage",
+  "dataStorageDescriptionAndroid": "Choose a custom folder to store your workspace. Data is kept when you reinstall the app.",
+  "dataStorageDescriptionIOS": "Turn on iCloud to sync your workspace across devices and keep data when you reinstall the app.",
+  "storageLocationApp": "App storage",
+  "storageLocationAppDesc": "Data is stored inside the app and will be removed when you uninstall.",
+  "storageLocationCustom": "Device storage (custom folder)",
+  "storageLocationCustomDesc": "Store data in a folder you choose. Data persists across reinstall if the folder remains.",
+  "storageLocationICloud": "Store in iCloud",
+  "storageLocationICloudDesc": "Sync your workspace across Apple devices. Data stays after reinstall.",
+  "storageLocationCurrent": "Current: {location}",
+  "icloudRequiresCapability": "Sign in to iCloud and turn on iCloud Drive to use iCloud storage.",
+  "loadingFromICloud": "Restoring data from iCloud…",
+  "switchingToICloud": "Switching to iCloud storage…",
+  "switchingStorage": "Switching storage…",
+  "customFolderAccessDenied": "Cannot read or write this folder. Please grant storage permission or choose another location.",
+  "@storageLocationCurrent": {
+    "placeholders": {
+      "location": {}
+    }
+  },
+  "configured": "Configured",
+  "apiKeyNotSet": "API Key not set — tap to configure",
+  "bottomNavTimeline": "Timeline",
+  "bottomNavLibrary": "Library",
+  "aiGeneratedLabel": "AI Generated",
+  "@sourceTraceWithCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "sourceTraceWithCount": "SOURCE TRACE ({count})",
+  "deleteAccount": "Delete Account",
+  "deleteAccountDesc": "Permanently delete all local data and reset the app.",
+  "deleteAccountConfirmTitle": "Delete Account?",
+  "deleteAccountConfirmMessage": "This will permanently delete all your data including timeline cards, knowledge base, recordings, and settings. This action cannot be undone.",
+  "deleteAccountTypeName": "Type \"{name}\" to confirm",
+  "@deleteAccountTypeName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "deleteAccountTypeHint": "Enter your username to confirm",
+  "llmConsentTitle": "Data Sharing Consent",
+  "llmConsentMessage": "To enable AI features, C.O.L.O.R. needs to send your data to {provider} for processing. This includes:\n\n• Text you enter (notes, voice transcriptions)\n• Photo metadata and extracted text (OCR)\n• Health and fitness summaries\n• Timeline card content\n\nYour data is sent directly from your device to {provider}. C.O.L.O.R. does not store or relay your data through any other server.\n\nPlease review {provider}'s privacy policy for how they handle your data.\n\nDo you agree to send your data to {provider} for AI processing?",
+  "@llmConsentMessage": {
+    "placeholders": {
+      "provider": {}
+    }
+  },
+  "llmConsentAgree": "I Agree",
+  "llmConsentDecline": "Decline",
+  "customAgents": "Custom Agents",
+  "noCustomAgents": "No custom agents configured.",
+  "deleteAgent": "Delete Agent",
+  "deleteAgentConfirm": "Delete custom agent \"{name}\"?",
+  "@deleteAgentConfirm": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "deleted": "Deleted",
+  "saved": "Saved",
+  "newAgent": "New Agent",
+  "editAgent": "Edit Agent",
+  "agentName": "Agent Name",
+  "agentNameHint": "my-custom-agent",
+  "agentNameRequired": "Required",
+  "agentNameInvalid": "Only letters, digits, and hyphens",
+  "agentNameExists": "Name already exists",
+  "hostAgentType": "Host Agent Type",
+  "skillDirectory": "Skill Directory",
+  "skillDirInvalid": "Must be a relative path (no leading / or ..)",
+  "workingDirectory": "Working Directory (optional)",
+  "workingDirectoryHint": "Leave empty for workspace default",
+  "llmConfig": "LLM Config",
+  "eventType": "Event Type",
+  "executionMode": "Execution Mode",
+  "executionModeAsync": "Async",
+  "executionModeSync": "Sync",
+  "dependsOn": "Depends On",
+  "dependsOnHint": "Select dependencies",
+  "priority": "Priority",
+  "maxRetries": "Max Retries",
+  "systemPromptLabel": "System Prompt (optional)",
+  "systemPromptHint": "Additional instructions appended to host agent prompt",
+  "eventSerializer": "Event Serializer",
+  "eventSerializerDefault": "Default (XML)",
+  "enabledLabel": "Enabled",
+  "skillsManagement": "Skills Management",
+  "skillsManagementEmpty": "No skills yet",
+  "downloadSkill": "Download Skill",
+  "downloadFile": "Download file",
+  "downloading": "Downloading...",
+  "downloadSuccess": "Skill downloaded successfully",
+  "downloadFailed": "Download failed: {error}",
+  "@downloadFailed": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "deleteConfirm": "Confirm Delete",
+  "deleteConfirmMessage": "Are you sure you want to delete \"{name}\"?",
+  "@deleteConfirmMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "invalidUrl": "Please enter a valid URL",
+  "urlHint": "https://example.com/skill.zip",
+  "newFolder": "New Folder",
+  "newFile": "New File",
+  "folderName": "Folder Name",
+  "fileName": "File Name",
+  "nameRequired": "Name is required",
+  "nameInvalid": "Name cannot contain / or ..",
+  "createFailed": "Create failed: {error}",
+  "@createFailed": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "fileContent": "File Content",
+  "saveSuccess": "Saved successfully",
+  "downloadToCurrentDir": "The zip will be extracted to current directory: {dir}",
+  "@downloadToCurrentDir": {
+    "placeholders": {
+      "dir": {
+        "type": "String"
+      }
+    }
+  },
+  "privacyPolicy": "Privacy Policy",
+  "privacyPolicyDesc": "How C.O.L.O.R. handles your data",
+  "llmAuthError": "API authentication failed. Please check your LLM configuration in Settings.",
+  "llmBadRequestError": "The request was rejected by the LLM provider. The input format may not be supported by the current model.",
+  "llmRateLimitError": "API rate limit exceeded. Please try again later.",
+  "llmServerError": "LLM service is temporarily unavailable. Please try again later.",
+  "llmNetworkError": "Network connection failed. Please check your internet connection.",
+  "llmUnknownError": "An unexpected error occurred while processing your content.",
+  "llmErrorDialogTitle": "Processing Failed",
+  "goToModelConfig": "Go to Settings",
+  "speechModelDownloadTitle": "Download Speech Model",
+  "speechModelDownloadDesc": "A one-time model download (~{sizeMB}MB) is required.\n\nOnce downloaded, transcription runs entirely on-device.",
+  "@speechModelDownloadDesc": {
+    "placeholders": {
+      "sizeMB": {}
+    }
+  },
+  "speechModelStartDownload": "Start Download",
+  "speechModelChooseSource": "Choose download source:",
+  "speechModelChinaMirror": "🇨🇳 China Mirror (Faster in CN)",
+  "speechModelGithub": "🌐 GitHub (Global)",
+  "speechModelDownloading": "Downloading model...",
+  "speechModelConnecting": "Connecting...",
+  "deleteSpeechModel": "Delete speech model",
+  "confirmDeleteSpeechModelMessage": "Delete the downloaded local speech recognition model files? They will be downloaded again the next time local speech-to-text is used.",
+  "speechModelDeletedSuccess": "Speech model files deleted",
+  "speechModelNotDownloaded": "No downloaded speech model files found",
+  "speechModelDeleteFailed": "Failed to delete speech model files: {error}",
+  "@speechModelDeleteFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "speechNoResult": "No speech detected",
+  "useLocalSpeechToTextTitle": "Use local speech to text",
+  "useLocalSpeechToTextDesc": "When enabled, audio is transcribed on-device before sending — useful for models that do not support audio input. When disabled, audio is transcribed by your configured cloud model (requires audio input support).",
+  "localSpeechModelTitle": "Speech model",
+  "localSpeechModelSenseVoice": "SenseVoice",
+  "localSpeechModelWhisper": "Multilingual",
+  "localSpeechLanguageTitle": "Spoken language",
+  "localSpeechLanguageAuto": "Auto",
+  "localSpeechLanguageUnsupported": "This on-device model does not cover that language. Multilingual includes German and other European languages. SenseVoice covers Chinese, English, Japanese, Korean, and Cantonese.",
+  "analyzeVocalToneTitle": "Analyze vocal tone",
+  "analyzeVocalToneDesc": "Off by default. When on, a short note about mood and energy is added to the voice draft before you send it. An on device model stays on device. Audio goes to your configured model only when that on device model has no tone tag.",
+  "vocalToneLine": "Vocal tone: {mood}, {energy}.",
+  "@vocalToneLine": {
+    "placeholders": {
+      "mood": {
+        "type": "String"
+      },
+      "energy": {
+        "type": "String"
+      }
+    }
+  },
+  "vocalToneMoodHappy": "happy",
+  "vocalToneMoodSad": "sad",
+  "vocalToneMoodAngry": "angry",
+  "vocalToneMoodCalm": "calm",
+  "vocalToneMoodTense": "tense",
+  "vocalToneMoodDispleased": "displeased",
+  "vocalToneMoodSurprised": "surprised",
+  "vocalToneMoodLaughter": "laughter",
+  "vocalToneMoodCrying": "crying",
+  "vocalToneEnergyLow": "low energy",
+  "vocalToneEnergySteady": "steady energy",
+  "vocalToneEnergyHigh": "high energy",
+  "pendingAiProcessingHint": "Set up AI model to process",
+  "visionBadge": "Vision",
+  "notMultimodalHint": "C.O.L.O.R. relies on multimodal model capabilities for media analysis. If your records contain images, please make sure the model you configured supports image input.",
+  "defaultModelPrefix": "Default",
+  "recommendedBadge": "Recommended",
+  "readOnlyBadge": "CHAT",
+  "switchCompanion": "Switch companion",
+  "personaChatInputHint": "Type a message...",
+  "today": "Today",
+  "tomorrow": "Tomorrow",
+  "yesterday": "Yesterday",
+  "showInsightTextTitle": "Show C.O.L.O.R. insight comment",
+  "showInsightTextDesc": "Whether to show the C.O.L.O.R. insight as a pinned comment in the card detail comment section.",
+  "enableCharacterAutonomyTitle": "Character perception and proactive contact",
+  "enableCharacterAutonomyDesc": "Let your companion remember new entries in the background and decide when to reach out.",
+  "enableCharacterCommentTitle": "Character auto-comment",
+  "enableCharacterCommentDesc": "Characters automatically comment on new records.",
+  "maxCommentCharactersTitle": "Max commenting characters",
+  "maxCommentCharactersDesc": "How many characters can comment on each record.",
+  "replyTo": "Reply to {name}",
+  "@replyTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "cdnSignalsComments": "New reply received",
+  "cdnSignalsInsight": "New insight generated",
+  "cdnSignalsBoth": "New reply and insight",
+  "untitledCard": "Untitled card",
+  "locationContextTitle": "Location Context",
+  "locationContextDescription": "Current city and neighborhood context for agent chat",
+  "locationContextAttachTitle": "Attach current location to chat",
+  "locationContextAttachDesc": "Uses device GPS and reverse geocoding to provide city, district, and neighborhood context to the agent.",
+  "reverseGeocodingProvider": "Reverse geocoding provider",
+  "amapProviderName": "Amap",
+  "amapApiKey": "Amap API Key",
+  "amapGcj02Note": "Amap uses GCJ-02 coordinates. Device GPS is converted before reverse geocoding.",
+  "contextGranularity": "Context granularity",
+  "granularityCity": "City",
+  "granularityDistrict": "District",
+  "granularityNeighborhood": "Neighborhood",
+  "granularityStreet": "Street",
+  "granularityFullAddress": "Full address candidate",
+  "locationFreshness": "Location freshness",
+  "minutesShort": "{minutes} minutes",
+  "@minutesShort": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "oneHour": "1 hour",
+  "testCurrentLocation": "Test current location",
+  "locationTestFailed": "Failed: {error}",
+  "@locationTestFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "locationDebugGps": "GPS",
+  "locationDebugReverseGeocode": "Reverse geocode",
+  "locationDebugProvider": "Provider",
+  "locationDebugAgentContext": "Agent context",
+  "locationDebugSource": "Source",
+  "locationDebugAddressSummary": "Address summary",
+  "locationDebugFullAddress": "Full address",
+  "locationDebugCoordinates": "Coordinates",
+  "locationDebugAccuracy": "Accuracy",
+  "locationDebugReason": "Reason",
+  "locationDebugOk": "OK",
+  "locationDebugUnavailable": "unavailable",
+  "locationDebugInjected": "injected",
+  "locationDebugNotInjected": "not injected",
+  "locationStatusUpdatedAt": "Updated",
+  "locationStatusSuccessTitle": "Current location is ready",
+  "locationStatusSuccessBody": "C.O.L.O.R. can attach this location summary when location context is relevant.",
+  "locationStatusApproximateTitle": "Approximate location only",
+  "locationStatusApproximateBody": "Accuracy looks city or area level. You can keep using it, or enable Precise Location in system settings for a tighter context.",
+  "locationStatusServiceDisabledTitle": "System location is off",
+  "locationStatusServiceDisabledBody": "C.O.L.O.R. only uses device GPS and will not infer location from network or IP. On Android, open Location settings; on iOS, enable Settings > Privacy & Security > Location Services.",
+  "locationStatusPermissionDeniedTitle": "Location permission is needed",
+  "locationStatusPermissionDeniedBody": "Allow C.O.L.O.R. to use location while testing or when location context is needed. Always access is not requested.",
+  "locationStatusPermissionForeverTitle": "Location permission is blocked",
+  "locationStatusPermissionForeverBody": "Open app settings and allow location for C.O.L.O.R.. On iOS, While Using the App is enough.",
+  "locationStatusDisabledTitle": "Location Context is off",
+  "locationStatusDisabledBody": "Turn on the switch above and save when you want C.O.L.O.R. to attach device location to agent context.",
+  "locationStatusGeocodeUnavailableTitle": "GPS works, address lookup failed",
+  "locationStatusGeocodeUnavailableBody": "C.O.L.O.R. has coordinates but will not inject GPS-only context into the agent. Check the reverse geocoding provider and try again.",
+  "locationStatusUnavailableTitle": "Location unavailable",
+  "locationStatusUnavailableBody": "Check system location services and app permission, then test again.",
+  "allowLocationPermissionButton": "Allow location permission",
+  "openAppSettingsButton": "Open app settings",
+  "openLocationSettingsButton": "Open location settings",
+  "locationSettingsOpenFailed": "Could not open system settings.",
+  "locationActionFailed": "Location action failed: {error}",
+  "@locationActionFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsSearchPlaceholder": "Search settings...",
+  "settingsSearchEmpty": "No matching settings found",
+  "importCharacterCard": "Import character / skill",
+  "firstMessageLabel": "First Message",
+  "firstMessageHint": "Greeting sent on first conversation (optional)",
+  "systemPromptOverrideLabel": "System Prompt Override",
+  "systemPromptOverrideHint": "Override default system prompt (advanced, optional)",
+  "postHistoryInstructionsLabel": "Post-History Instructions",
+  "postHistoryInstructionsHint": "Instructions injected after chat history, before reply (optional)",
+  "mesExampleLabel": "Message Examples",
+  "mesExampleHint": "Example dialogues showing character style (optional)",
+  "worldBookTitle": "World Book",
+  "worldBookSubtitle": "Background knowledge injected when keywords are triggered",
+  "characterMemoryTitle": "Character Memory",
+  "characterMemorySubtitle": "Relationship dynamics and interaction memories between character and user",
+  "addTooltip": "Add",
+  "constantBadge": "Constant",
+  "@worldEntryFallbackName": {
+    "placeholders": {
+      "index": {}
+    }
+  },
+  "worldEntryFallbackName": "Entry {index}",
+  "@keywordsPrefix": {
+    "placeholders": {
+      "keys": {}
+    }
+  },
+  "keywordsPrefix": "Keywords: {keys}",
+  "@memoryFallbackName": {
+    "placeholders": {
+      "index": {}
+    }
+  },
+  "memoryFallbackName": "Memory {index}",
+  "addWorldEntry": "Add World Book Entry",
+  "editWorldEntry": "Edit World Book Entry",
+  "commentTitleLabel": "Comment / Title",
+  "entryDescriptionHint": "Entry description (optional)",
+  "triggerKeywordsLabel": "Trigger Keywords",
+  "triggerKeywordsHint": "Comma-separated, e.g.: magic, spell",
+  "contentLabel": "Content",
+  "worldEntryContentHint": "Background knowledge injected when keywords trigger",
+  "enabledCheckbox": "Enabled",
+  "addMemory": "Add Memory",
+  "editMemory": "Edit Memory",
+  "memoryLabelField": "Label",
+  "memoryLabelHint": "Unique identifier, e.g.: name preference",
+  "memoryContentHint": "Memory content",
+  "salienceLabel": "Salience: ",
+  "labelCannotBeEmpty": "Label cannot be empty",
+  "@importSuccess": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "importSuccess": "{name} imported successfully",
+  "@importFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importFailed": "Import failed: {error}",
+  "skillDescriptionLabel": "Skill summary",
+  "skillReferencesCount": "{count} reference files (stored in the character workspace after import, read on demand)",
+  "@skillReferencesCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "supportedFormats": "Supported Formats",
+  "tavernImportDescription": "• SillyTavern V2 character cards (.json)\n• PNG images with embedded cards (.png)\n\nFields like persona, world book, etc. will be automatically mapped to C.O.L.O.R. character format.\n• Persona skills (.md / .zip containing SKILL.md)\n\nCharacter fields such as persona and world book are mapped to C.O.L.O.R. format automatically; skill files become a character and their reference files are stored in the character workspace.",
+  "pickCharacterFile": "Pick Character File",
+  "repickFile": "Pick Another File",
+  "personaSettingSection": "Persona",
+  "systemPromptSection": "System Prompt",
+  "@worldEntriesCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "worldEntriesCount": "World Book: {count} entries",
+  "@fileLabel": {
+    "placeholders": {
+      "filename": {}
+    }
+  },
+  "fileLabel": "File: {filename}",
+  "@conflictWarning": {
+    "placeholders": {
+      "names": {}
+    }
+  },
+  "conflictWarning": "Character with same name already exists: {names}. Importing will create a new character without overwriting existing ones.",
+  "setPrimaryCompanionTitle": "Set as Primary Companion",
+  "setPrimaryCompanionSubtitle": "Automatically set as your primary companion after import",
+  "confirmImport": "Confirm Import",
+  "chatBackground": "Chat Background",
+  "chooseChatBackgroundImage": "Choose background image",
+  "earlyUpdateSettingsTitle": "Early access updates",
+  "earlyUpdateSettingsDesc": "Check GitHub pre-releases for the matching Early APK, download it, and hand it to Android's installer.",
+  "earlyUpdateUnsupported": "Early updates are only available in the Android Early build.",
+  "earlyUpdateAutoCheckTitle": "Auto check for updates",
+  "earlyUpdateAutoCheckDesc": "Check at startup at most once every 12 hours.",
+  "earlyUpdateWifiOnlyTitle": "Download on Wi-Fi only",
+  "earlyUpdateWifiOnlyDesc": "Skip update downloads while using mobile data.",
+  "earlyUpdateAutoInstallTitle": "Auto download and install",
+  "earlyUpdateAutoInstallDesc": "When a new build is found, download it and open the Android installer automatically.",
+  "earlyUpdateCheckNow": "Check now",
+  "earlyUpdateChecking": "Checking GitHub pre-releases...",
+  "earlyUpdateSkippedMobile": "Skipped because Wi-Fi-only downloads are enabled.",
+  "earlyUpdateNoUpdate": "You are already on the latest Early build.",
+  "@earlyUpdateFound": {
+    "placeholders": {
+      "version": {},
+      "build": {}
+    }
+  },
+  "earlyUpdateFound": "Early build {version}+{build} is available.",
+  "earlyUpdateDownloadAndInstall": "Download and install",
+  "earlyUpdateDownloadInProgress": "Downloading update...",
+  "@earlyUpdateDownloadingPercent": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "earlyUpdateDownloadingPercent": "Downloading update: {percent}%",
+  "earlyUpdateDownloadReadyToInstall": "Update package downloaded. Ready to install.",
+  "earlyUpdateInstallDownloadedPackage": "Install downloaded package",
+  "earlyUpdateClearDownloadedPackage": "Clear downloaded package",
+  "earlyUpdateClearDownloadedPackageSuccess": "Downloaded update package cleared.",
+  "earlyUpdateInstallStarted": "Android installer opened.",
+  "earlyUpdateInstallPermissionRequired": "Allow C.O.L.O.R. to install unknown apps, then tap download and install again.",
+  "@earlyUpdateLastChecked": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "earlyUpdateLastChecked": "Last checked: {time}",
+  "@earlyUpdateCheckFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "earlyUpdateCheckFailed": "Update check failed: {error}",
+  "earlyUpdateDialogTitle": "Early update available",
+  "earlyUpdateReleaseNotes": "Release notes",
+  "dismissAllNotifications": "Clear all",
+  "dismissByType": "Clear by type",
+  "dismissTypeSystemAction": "Reminders & events",
+  "dismissTypeClarification": "Clarifications",
+  "dismissTypeCardUpdate": "Card updates",
+  "dismissedCount": "{count} cleared",
+  "@dismissedCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "dataImportTitle": "Import files",
+  "dataImportSettingsDescription": "Bring old files into C.O.L.O.R., then decide whether to organize them.",
+  "dataImportDescription": "Choose old notes, exported records, documents, or ZIP archives. C.O.L.O.R. saves a copy first and leaves the original files untouched. After import, you can decide whether C.O.L.O.R. should help organize them.",
+  "dataImportSelectFiles": "Choose files to import",
+  "dataImportImporting": "Saving files...",
+  "dataImportSuccess": "Files saved in C.O.L.O.R.",
+  "dataImportOnlyStored": "Files saved. No organization started.",
+  "dataImportQueued": "C.O.L.O.R. will organize this import in the background.",
+  "dataImportResultTitle": "Import complete",
+  "dataImportResultSummary": "{count} files have been saved. You can organize them now or leave them as original source material.",
+  "@dataImportResultSummary": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "dataImportRenamedConflicts": "{count} item(s) had the same name and were renamed to avoid overwriting anything.",
+  "@dataImportRenamedConflicts": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "dataImportSkippedUnsafeEntries": "{count} unusual archive item(s) were skipped; the rest was imported normally.",
+  "@dataImportSkippedUnsafeEntries": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "dataImportChooseProcessing": "Organize these files",
+  "dataImportProcessTitle": "Organize this import?",
+  "dataImportProcessPrompt": "You imported {count} files. Choose whether C.O.L.O.R. should organize them now, or just keep the originals.",
+  "@dataImportProcessPrompt": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "dataImportProcessKnowledgeBase": "Organize into knowledge base",
+  "dataImportProcessKnowledgeBaseDesc": "Best for documents, notes, project material, and references. C.O.L.O.R. will extract useful information and group it for later use.",
+  "dataImportProcessTimelineCards": "Create timeline records",
+  "dataImportProcessTimelineCardsDesc": "Best for diaries, chat logs, activity history, and old exports. C.O.L.O.R. will turn time-based content into records when it makes sense.",
+  "dataImportImpactNone": "C.O.L.O.R. will only keep these original files. No AI organization will start.",
+  "dataImportImpactKnowledgeBase": "C.O.L.O.R. will read these files and organize useful long-term information into the knowledge base. It will not proactively create timeline records.",
+  "dataImportImpactTimelineCards": "C.O.L.O.R. will read these files and create timeline records for life events or dated history when appropriate. It will not proactively organize the knowledge base.",
+  "dataImportImpactBoth": "C.O.L.O.R. will try to create timeline records and organize reusable information into the knowledge base. This is best for a complete personal archive.",
+  "dataImportFinish": "Just save them",
+  "noImages": "No images",
+  "noMessages": "No messages",
+  "sketchContent": "Sketch content",
+  "emptyFolder": "Empty folder",
+  "usernameAlreadyTaken": "Username already taken",
+  "registrationFailed": "Registration failed",
+  "loginFailed": "Login failed",
+  "paymentCreationFailed": "Could not start payment",
+  "completePayment": "Complete payment",
+  "commentReplyToYou": "You",
+  "commentAuthorUser": "User",
+  "commentAuthorAi": "AI",
+  "authorizationCancelled": "Authorization cancelled",
+  "@timelineWeekNumberLabel": {
+    "placeholders": {
+      "week": {}
+    }
+  },
+  "timelineWeekNumberLabel": "Week {week}",
+  "timelineWeekLabel": "Week",
+  "eventCardDefaultTitle": "Event",
+  "memoryNoLongTermYet": "No long-term memories yet.",
+  "memoryNoRecentBuffer": "No recent memories in buffer.",
+  "memoryGeneralSubject": "General",
+  "debugging": "Debugging",
+  "agentStates": "Agent States",
+  "logLevel": "Level: ",
+  "@taskIdLabel": {
+    "placeholders": {
+      "id": {}
+    }
+  },
+  "taskIdLabel": "ID: {id}",
+  "@taskBizIdLabel": {
+    "placeholders": {
+      "bizId": {}
+    }
+  },
+  "taskBizIdLabel": "BizID: {bizId}",
+  "@taskStatusLabel": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "taskStatusLabel": "Status: {status}",
+  "@taskScheduledLabel": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "taskScheduledLabel": "Scheduled: {date}",
+  "@taskCompletedLabel": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "taskCompletedLabel": "Completed: {date}",
+  "oauthCouldNotLaunchBrowser": "Could not launch browser for OAuth",
+  "authorizationTimedOut": "Authorization timed out",
+  "libraryImportant": "Important documents",
+  "libraryTopics": "Browse by topic",
+  "libraryOriginals": "Original documents",
+  "libraryImport": "Import",
+  "libraryPin": "Pin to home",
+  "libraryUnpin": "Unpin",
+  "libraryHide": "Hide from home",
+  "libraryShow": "Show on home again",
+  "libraryOpen": "Open document",
+  "libraryOrganize": "Organize this document",
+  "libraryOrganizeDraft": "Help me organize the following knowledge file. First ask what I want to change, then show the proposed changes for my confirmation.",
+  "libraryDocCount": "{count} Markdown files",
+  "@libraryDocCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "libraryTaskProgress": "{done}/{total} complete",
+  "@libraryTaskProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "libraryTopicCount": "{count} documents",
+  "@libraryTopicCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "libraryMove": "Move or rename",
+  "hourlyCheckInNotificationTitle": "What did you do this hour?",
+  "hourlyCheckInNotificationBody": "Tap and jot it down — a few words is enough.",
+  "dailyReviewNotificationTitle": "Time to review today",
+  "dailyReviewNotificationBody": "See where your hours went today.",
+  "recordModeTitle": "How should this record be saved?",
+  "recordModeDescription": "Save it directly as a plain card, or let AI organize it. Both still run automatic classification.",
+  "recordModeDirectCard": "Direct card",
+  "recordModeAiOrganize": "AI organize",
+  "directRecordSaved": "Saved as a card.",
+  "libraryManageCategories": "Manage categories",
+  "libraryAddCategory": "Add category",
+  "libraryDeleteCategory": "Delete category",
+  "libraryCategoryName": "Category name",
+  "libraryDeleteCategoryConfirm": "Delete category \"{name}\"?",
+  "@libraryDeleteCategoryConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "pkmCategoryBuiltIn": "Built-in",
+  "libraryDeleteOrganizedCard": "Delete organized card",
+  "libraryDeleteOrganizedCardConfirm": "Delete this organized card? Your original records are kept.",
+  "saveToDevice": "Save to device",
+  "shareAttachment": "Share attachment",
+  "scheduledSummaryTitle": "Scheduled summaries",
+  "scheduledSummaryIntro": "At the scheduled time AI reads your records from that period and creates an editable summary card.",
+  "scheduledSummaryCostNote": "Generating a summary calls your configured AI model, uses tokens, and needs a network connection.",
+  "scheduledSummaryPlatformNote": "Android generates summaries in the background at the scheduled time; iOS catches up when the app is opened.",
+  "scheduledSummaryModelHint": "AI model is not configured yet. Scheduled summaries will fail until you configure one.",
+  "scheduledSummaryAddCustom": "Add custom summary",
+  "scheduledSummarySave": "Save settings",
+  "scheduledSummarySaving": "Saving…",
+  "scheduledSummarySaved": "Saved. Scheduled summaries will use the new settings.",
+  "scheduledSummarySaveFailed": "Save failed: {error}",
+  "@scheduledSummarySaveFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "scheduledSummaryTime": "Time",
+  "scheduledSummaryWeekday": "Weekday",
+  "scheduledSummaryMonthDay": "Day of month",
+  "scheduledSummaryLastDay": "Last day of month",
+  "scheduledSummaryInterval": "Interval",
+  "scheduledSummaryUnit": "Period",
+  "scheduledSummaryCustomTitle": "Custom summary",
+  "scheduledSummaryNameLabel": "Name",
+  "scheduledSummaryNameHint": "e.g. Quarterly review",
+  "scheduledSummaryDelete": "Delete",
+  "scheduledSummaryDeleteConfirm": "Delete this custom summary?",
+  "scheduledSummaryCancel": "Cancel",
+  "scheduledSummaryConfirm": "OK",
+  "scheduledSummaryDay": "day(s)",
+  "scheduledSummaryWeek": "week(s)",
+  "scheduledSummaryMonth": "month(s)",
+  "scheduledSummaryEvery": "Every {count} {unit}",
+  "@scheduledSummaryEvery": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "scheduledSummaryDaily": "Daily summary",
+  "scheduledSummaryWeekly": "Weekly summary",
+  "scheduledSummaryMonthly": "Monthly summary",
+  "scheduledSummaryTagNote": "Generated cards use the #{tag} tag.",
+  "@scheduledSummaryTagNote": {
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      }
+    }
+  },
+  "scheduledSummaryAtDaily": "Every day at {time}",
+  "@scheduledSummaryAtDaily": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "scheduledSummaryAtWeekly": "Every {weekday} at {time}",
+  "@scheduledSummaryAtWeekly": {
+    "placeholders": {
+      "weekday": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "scheduledSummaryAtMonthly": "Every month on {day} at {time}",
+  "@scheduledSummaryAtMonthly": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "scheduledSummaryAtInterval": "Every {count} {unit} at {time}",
+  "@scheduledSummaryAtInterval": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "unit": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "bottomNavSummary": "Summary",
+  "bottomNavAi": "AI",
+  "quickNoteDraftRestored": "Restored your unsaved draft",
+  "recordImageTitle": "Image note",
+  "recordDefaultTitle": "Note",
+  "quickNoteTitle": "Quick note",
+  "quickNoteHint": "Jot down whatever comes to mind…",
+  "quickNotePolish": "AI polish",
+  "quickNotePolishing": "Polishing…",
+  "quickNotePolishNoText": "Write something before polishing",
+  "quickNotePolishFailed": "Polish failed: {error}",
+  "@quickNotePolishFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "quickNoteEmpty": "Write something, or add a photo or video",
+  "quickNoteAddAttachment": "Add",
+  "quickNoteChooseSource": "Choose source",
+  "quickNoteCamera": "Camera",
+  "quickNoteGallery": "Gallery",
+  "quickNoteFile": "File",
+  "summaryTabEmpty": "Your daily, weekly and monthly summaries will appear here",
+  "summaryTabSettings": "Scheduled summary settings",
+  "undo": "Undo",
+  "quickNoteMediaLimit": "At most {count} photos or videos per note",
+  "@quickNoteMediaLimit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quickNoteVideoTooLarge": "Video is too large (max 100 MB)",
+  "quickNoteAddImage": "Add image",
+  "quickNoteAddVideo": "Add video",
+  "summarySearchHint": "Search summaries…",
+  "summaryFilterAll": "All",
+  "summaryEmptySearch": "No matching summaries",
+  "summaryDetailTitle": "Summary details",
+  "summaryEdit": "Edit summary",
+  "summaryEditHint": "Edit summary content…",
+  "summaryEmptyContent": "Summary content cannot be empty",
+  "summarySaved": "Saved",
+  "summaryRegenerate": "Regenerate",
+  "summaryRegenerateConfirm": "Regenerate from this period's records? Manual edits will be replaced.",
+  "summaryRegenerated": "Regenerated",
+  "summaryGenerating": "Generating…",
+  "summaryGenerateFailed": "Generation failed: {error}",
+  "summaryDeleteConfirm": "Delete this summary? This cannot be undone.",
+  "summaryRuleDeleted": "The summary rule was deleted, so it cannot be regenerated.",
+  "summaryNoRecords": "No records in this period to summarize",
+  "scheduledSummaryStorageNote": "Summaries are stored on the Summary tab and are no longer added as card tags.",
+  "@summaryGenerateFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "scheduledSummaryDuplicateName": "A summary rule with this name already exists",
+  "summarySaveFailed": "Save failed. Please try again.",
+  "cardEditTitle": "Edit card",
+  "cardEditTitleHint": "Title",
+  "cardEditContentHint": "Write content… (Markdown supported)",
+  "cardEditAddTag": "Add tag",
+  "cardEditTagHint": "Tag name",
+  "cardEditAddMedia": "Add image or video",
+  "cardEditReplaceMedia": "Replace",
+  "cardEditSaved": "Saved automatically",
+  "cardEditSaving": "Saving…",
+  "cardEditSaveFailed": "Save failed, please try again",
+  "cardEditTitleEmpty": "Title cannot be empty",
+  "cardEditRedo": "Redo",
+  "cardEditDone": "Done",
+  "cardEditHeading": "Heading",
+  "cardEditBold": "Bold",
+  "cardEditItalic": "Italic",
+  "cardEditStrike": "Strikethrough",
+  "cardEditBulletList": "Bullet list",
+  "cardEditNumberedList": "Numbered list",
+  "cardEditChecklist": "Checklist",
+  "cardEditQuote": "Quote",
+  "cardEditIndent": "Indent",
+  "cardEditOutdent": "Outdent",
+  "cardEditUndo": "Undo",
+  "allowSelfSignedCert": "Allow self-signed certificate",
+  "allowSelfSignedCertHint": "Skip HTTPS certificate validation. Only enable for local or self-hosted services you trust.",
+  "aiPromptsTitle": "AI Prompts",
+  "aiPromptsDescription": "View and edit all built-in AI prompts",
+  "promptEditorHint": "Changes take effect on the next call. Keep any placeholder syntax shown by the app. Be careful with prompts that control tool calls or output format.",
+  "promptDynamicNotice": "This prompt receives runtime context. The content shown is the most recently captured default.",
+  "promptResetDone": "Prompt reset to default",
+  "promptSaved": "Prompt saved",
+  "promptCustomized": "Customized",
+  "promptSearchHint": "Search prompts...",
+  "promptNoResults": "No matching prompts",
+  "skinSectionTitle": "Skin",
+  "skinDefaultName": "Default",
+  "skinEyeCareName": "Eye Care",
+  "skinNightName": "Night",
+  "tagManagementTitle": "Manage tags",
+  "tagManagementNameRequired": "Enter a tag name",
+  "tagManagementDuplicate": "This tag already exists",
+  "tagManagementAddFailed": "Couldn't add tag: {error}",
+  "@tagManagementAddFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "tagManagementDeleteTitle": "Delete tag {tag}",
+  "@tagManagementDeleteTitle": {
+    "placeholders": {
+      "tag": {}
+    }
+  },
+  "tagManagementDeleteMessage": "Only the tag definition is removed. Existing cards keep this tag.",
+  "tagManagementDeleteFailed": "Couldn't delete tag: {error}",
+  "@tagManagementDeleteFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "tagManagementHint": "Enter a new tag, e.g. Daily summary",
+  "tagManagementAdd": "Add",
+  "tagManagementEmpty": "No tags yet. Enter one above to add it.",
+  "settingsWriteFailed": "Couldn't write settings to this device",
+  "hourlyCheckInSaveFailed": "Couldn't save: {error}",
+  "@hourlyCheckInSaveFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "hourlyCheckInApplyFailed": "Settings saved, but scheduling reminders failed: {error}",
+  "@hourlyCheckInApplyFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "hourlyCheckInUnsupported": "Saved, but scheduled reminders aren't supported on this platform",
+  "hourlyCheckInPermissionWarning": "Saved, but notifications are disabled. Reminders may not appear — allow notifications in system settings.",
+  "hourlyCheckInExactAlarmWarning": "Saved, but exact alarms are disabled. Reminders may arrive late.",
+  "hourlyCheckInSaved": "Saved. Reminders will follow the new schedule.",
+  "hourlyCheckInEnableTitle": "Enable scheduled check-ins",
+  "hourlyCheckInEnableSubtitle": "Remind me to jot down what I just did",
+  "hourlyCheckInIntervalTitle": "How often to remind",
+  "hourlyCheckInEveryHour": "Every hour",
+  "hourlyCheckInEveryNHours": "Every {hours} hours",
+  "@hourlyCheckInEveryNHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "hourlyCheckInWindowTitle": "Active hours",
+  "hourlyCheckInFrom": "From",
+  "hourlyCheckInTo": "To",
+  "hourlyCheckInActiveTimes": "Reminder times: {times}",
+  "@hourlyCheckInActiveTimes": {
+    "placeholders": {
+      "times": {}
+    }
+  },
+  "hourlyCheckInTimeSeparator": ", ",
+  "hourlyCheckInReviewTitle": "Evening review reminder",
+  "hourlyCheckInReviewSubtitle": "A daily nudge to look back",
+  "hourlyCheckInReviewTime": "Review time",
+  "hourlyCheckInSaving": "Saving…",
+  "hourlyCheckInSave": "Save settings",
+  "cardStillProcessing": "This card is still processing. Please edit it after it completes.",
+  "richNoteUnderline": "Underline",
+  "richNoteInlineCode": "Inline code",
+  "richNoteTextColor": "Text color",
+  "richNoteHighlight": "Highlight",
+  "richNoteLink": "Link",
+  "richNoteClearFormatting": "Clear formatting",
+  "richNoteCodeBlock": "Code block",
+  "richNoteParagraphNormal": "Normal",
+  "richNoteAlign": "Align",
+  "richNoteAlignLeft": "Left",
+  "richNoteAlignCenter": "Center",
+  "richNoteAlignRight": "Right",
+  "richNoteLinkTextLabel": "Text",
+  "@personaEmojiMessage": {
+    "placeholders": {
+      "emoji": {}
+    }
+  },
+  "personaEmojiMessage": "Emoji message: {emoji}",
+  "personaSendMessage": "Send message",
+  "agentStateEmptyHint": "No agent state files yet. Run an agent once, then refresh.",
+  "agentStateScrollToTop": "Top",
+  "agentStateScrollToBottom": "Bottom",
+  "agentStateFilterHint": "Filter inside this state...",
+  "logViewerSearchHint": "Search logs...",
+  "modelConfigRegionLabel": "Region",
+  "modelConfigAccessKeyIdLabel": "Access Key ID",
+  "modelConfigSecretAccessKeyLabel": "Secret Access Key",
+  "asyncTaskFailedHint": "Failed with error (tap to see details)",
+  "asyncTaskPayloadLabel": "Payload:",
+  "asyncTaskLastErrorLabel": "Last error:",
+  "asyncTaskResultLabel": "Result:",
+  "@asyncTaskDetailsTitle": {
+    "placeholders": {
+      "type": {}
+    }
+  },
+  "asyncTaskDetailsTitle": "{type} Details",
+  "relatedTimelines": "Related Timelines",
+  "cardTotalLabel": "TOTAL",
+  "cardCurrentStreakLabel": "CURRENT STREAK",
+  "cardDaysLabel": "DAYS",
+  "cardSnapshotLabel": "SNAPSHOT",
+  "videoDefaultTitle": "Video",
+  "richNoteHideKeyboard": "Hide keyboard",
+  "richNoteMoreFormats": "More formatting",
+  "richNoteList": "List",
+  "appTimePickerTitle": "Choose time",
+  "appTimePickerWheelMode": "Wheels",
+  "appTimePickerKeyboardMode": "Keyboard",
+  "appTimePickerManualHint": "HH:mm",
+  "appTimePickerInvalidTime": "Enter a time between 00:00 and 23:59",
+  "dayStartSettingTitle": "Day starts at",
+  "dayStartSettingSubtitle": "Earlier times still count as the previous day. Defaults to 1:00 AM.",
+  "dayStartExplanation": "For example, at 01:00, 00:30 still belongs to the previous day. Timeline, summaries, hourly stats and todos all use this boundary.",
+  "dayStartUpdated": "Day start updated",
+  "bottomNavTodo": "To-dos",
+  "quickNoteButtonTooltip": "Quick note",
+  "todoSegmentDaily": "Daily",
+  "todoSegmentWeekly": "Weekly",
+  "todoSegmentGoals": "Goals",
+  "todoAddItem": "New todo",
+  "todoAddGoal": "New goal",
+  "todoEditItem": "Edit todo",
+  "todoEditGoal": "Edit goal",
+  "todoEmptyDaily": "No todos for this day. Tap + to add one.",
+  "todoEmptyWeekly": "No todos for this week. Tap + to add one.",
+  "todoEmptyGoals": "No long-term goals. Tap + to add one.",
+  "todoTitleLabel": "Title",
+  "todoNoteLabel": "Note (optional)",
+  "todoKindLabel": "Type",
+  "todoKindDaily": "Daily todo",
+  "todoKindWeekly": "Weekly todo",
+  "todoKindOnce": "One-off",
+  "todoOnceWhenLabel": "Date & time",
+  "todoReminderSection": "Reminder",
+  "todoReminderEnable": "Enable reminder",
+  "todoReminderModeDaily": "Daily",
+  "todoReminderModeWeekly": "Weekly",
+  "todoReminderModeInterval": "Interval",
+  "todoReminderTimeLabel": "Reminder time",
+  "todoReminderWeekdaysLabel": "Days",
+  "todoIntervalEvery": "Every",
+  "todoIntervalUnitMinutes": "minutes",
+  "todoIntervalUnitHours": "hours",
+  "todoActiveWindowLabel": "Active hours",
+  "todoActiveWindowHint": "Only remind within this window",
+  "todoReminderAtDue": "Remind at due time",
+  "todoReminderPermissionOff": "Notifications are disabled. Reminders may not appear.",
+  "todoDecrease": "Decrease",
+  "todoIncrease": "Increase",
+  "todoValidationTitleRequired": "Enter a title",
+  "todoValidationOnceTime": "Choose a date and time",
+  "todoDeleteItemTitle": "Delete todo?",
+  "todoDeleteItemMessage": "Its completion history and reminders will be removed too.",
+  "todoDeleteGoalTitle": "Delete goal?",
+  "todoDeleteGoalMessage": "Its follow-up cards will be deleted as well. This cannot be undone.",
+  "todoDeleteFollowUpTitle": "Delete this follow-up?",
+  "todoDeleteFollowUpMessage": "This cannot be undone.",
+  "todoOverdueSection": "Overdue",
+  "todoCompletedSection": "Completed",
+  "todoHistoryReadOnly": "History is read-only",
+  "todoThisWeek": "This week",
+  "todoNoReminder": "No reminder",
+  "todoReminderSummaryDaily": "Daily at {time}",
+  "@todoReminderSummaryDaily": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "todoReminderSummaryWeekly": "Every {weekdays} at {time}",
+  "@todoReminderSummaryWeekly": {
+    "placeholders": {
+      "weekdays": {},
+      "time": {}
+    }
+  },
+  "todoReminderSummaryIntervalMinutes": "Every {minutes} min · {start}–{end}",
+  "@todoReminderSummaryIntervalMinutes": {
+    "placeholders": {
+      "minutes": {},
+      "start": {},
+      "end": {}
+    }
+  },
+  "todoReminderSummaryIntervalHours": "Every {hours} h · {start}–{end}",
+  "@todoReminderSummaryIntervalHours": {
+    "placeholders": {
+      "hours": {},
+      "start": {},
+      "end": {}
+    }
+  },
+  "todoGoalStatusActive": "In progress",
+  "todoGoalStatusAchieved": "Achieved",
+  "todoGoalStatusArchived": "Archived",
+  "todoGoalTarget": "Target date",
+  "todoGoalTargetNone": "No target date",
+  "todoGoalMarkAchieved": "Mark achieved",
+  "todoGoalReopen": "Reopen",
+  "todoGoalArchive": "Archive",
+  "todoGoalRestore": "Restore",
+  "todoGoalLogProgress": "Log progress",
+  "todoGoalDetailTitle": "Goal details",
+  "todoGoalFollowUpHint": "Write down where this goal stands…",
+  "todoGoalFollowUpSaved": "Progress saved",
+  "todoGoalFollowUpEmpty": "No follow-up cards yet. Log the first step.",
+  "todoGoalFollowUpsCount": "{count} updates",
+  "@todoGoalFollowUpsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "todoFollowUpSection": "Follow-ups",
+  "todoReminderNotificationBody": "Open C.O.L.O.R. to check off this todo",
+  "goalReminderNotificationBody": "Take a moment to log progress on your goal",
+  "todoNotificationComplete": "Complete",
+  "todoNotificationSnooze": "Snooze 10 min",
+  "todoCalendarPrevMonth": "Previous month",
+  "todoCalendarNextMonth": "Next month",
+  "todoCalendarBackToToday": "Back to today",
+  "todoItemDoneToast": "Done: {title}",
+  "@todoItemDoneToast": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+  "todoOpenGoalFailed": "Could not open that goal",
+  "todoOpenItemFailed": "This todo no longer exists",
+  "todoDescriptionLabel": "Description",
+  "todoLongTermLabel": "Long-term",
+  "todoLongTermHint": "Long-term repeats each cycle; off appears only once",
+  "todoDateLabel": "Date",
+  "todoStartDateLabel": "Start date",
+  "todoFutureNoComplete": "Future — can't complete early",
+  "todoListAddForDay": "Add a todo for this day",
+  "todoListAddForWeek": "Add a todo for this week",
+  "todoWeeklyEveryLabel": "Every {weekday}",
+  "@todoWeeklyEveryLabel": {
+    "placeholders": {
+      "weekday": {}
+    }
+  },
+  "todoCalendarPickTitle": "Jump to year & month",
+  "todoCalendarYearView": "Year view",
+  "todoCalendarPrevYear": "Previous year",
+  "todoCalendarNextYear": "Next year",
+  "todoCalendarBackToMonth": "Back to month view",
+  "hourlyCheckInNextDayTime": "Next day {time}",
+  "@hourlyCheckInNextDayTime": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "sidePanelMenuTooltip": "Open menu",
+  "moodDiary": "Mood diary",
+  "sidePanelAddTag": "Add tag",
+  "tagListEmpty": "No tags yet",
+  "tagRenameTitle": "Rename tag",
+  "tagRenameHint": "Enter a new tag name",
+  "tagRenameFailed": "Rename failed: {error}",
+  "@tagRenameFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "tagDeleteTitle": "Delete tag {tag}",
+  "@tagDeleteTitle": {
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      }
+    }
+  },
+  "tagDeleteMessage": "Removes this tag from all cards; the cards themselves stay.",
+  "moodAdd": "Add mood",
+  "moodPickerTitle": "How are you feeling right now?",
+  "moodCustomTitle": "Custom mood",
+  "moodCustomNameHint": "Give this mood a name",
+  "moodCustomNameRequired": "Give the mood a name first",
+  "moodCustomExisting": "My custom moods",
+  "moodCustomEmpty": "No custom moods yet",
+  "moodCustomDeleteTitle": "Delete custom mood {name}",
+  "@moodCustomDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "moodCustomDeleteMessage": "Moods you already recorded are not affected.",
+  "moodCustomEmojiLabel": "Pick an emoji",
+  "moodCustomCategoryLabel": "Which group does it belong to?",
+  "moodContentHint": "Write something (optional)",
+  "moodSubmit": "Save",
+  "moodEditTitle": "Edit mood",
+  "moodDayEmptyHint": "No moods yet. Tap \"Add mood\" below to record your first one.",
+  "moodMonthSummary": "Recorded {days} days this month · Most frequent: {mood}",
+  "@moodMonthSummary": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "mood": {
+        "type": "String"
+      }
+    }
+  },
+  "moodMonthSummaryNoMood": "No entries this month yet",
+  "moodDeleteTitle": "Delete this mood entry?",
+  "moodDayHeader": "{weekday}, {month}/{day}",
+  "@moodDayHeader": {
+    "placeholders": {
+      "month": {
+        "type": "int"
+      },
+      "day": {
+        "type": "int"
+      },
+      "weekday": {
+        "type": "String"
+      }
+    }
+  },
+  "moodCategoryHappy": "Happy",
+  "moodCategoryCalm": "Calm",
+  "moodCategorySad": "Sad",
+  "moodCategoryAngry": "Angry",
+  "moodCategoryFear": "Scared",
+  "moodCategoryTired": "Tired",
+  "moodDefaultHappy": "Happy,Excited,Content,Touched",
+  "moodDefaultCalm": "Calm,Relaxed,At ease,Hopeful",
+  "moodDefaultSad": "Sad,Down,Upset,Lonely",
+  "moodDefaultAngry": "Angry,Irritable,Displeased,Jealous",
+  "moodDefaultFear": "Scared,Anxious,Nervous,Uneasy",
+  "moodDefaultTired": "Tired,Sleepy,Bored,Spaced out",
+  "sidePanelAllCards": "Cards",
+  "sidePanelFriend": "Your Friend",
+  "timelineSearchHint": "Search cards…",
+  "timelineEmptyFilter": "No matching cards",
+  "calendarNoRecords": "No records on this day",
+  "calendarClearDate": "Clear date filter",
+  "widgetEditorTitle": "Home card",
+  "widgetTypeNote": "Note",
+  "widgetTypeTodo": "To-do list",
+  "widgetTypeGoal": "Goal progress",
+  "widgetTapToEdit": "Tap to edit",
+  "widgetEmptyTodo": "No to-dos today",
+  "widgetEmptyGoal": "No goal selected yet",
+  "widgetProgressLabel": "Progress",
+  "widgetNoteHint": "Write something…",
+  "widgetNoteSavedHint": "Saved as a card in your timeline",
+  "widgetSaveAndNew": "Write another",
+  "widgetClearContent": "Clear content",
+  "widgetClearContentConfirm": "This will empty the bound card. Clear its content?",
+  "widgetGoalSelectTitle": "Choose a goal",
+  "widgetNoActiveGoals": "No active goals",
+  "widgetTodoReadOnlyHint": "Shows today's to-dos only. Tap an item to open it in the app.",
+  "widgetGoalReadOnlyHint": "Shows the chosen goal's progress. Tap the goal to open its details.",
+  "widgetSavedToast": "Saved",
+  "widgetSaveEmptyNote": "Write something first",
+  "widgetGoalProgressText": "{count} follow-ups · target {target}",
+  "@widgetGoalProgressText": {
+    "placeholders": {
+      "count": {},
+      "target": {}
+    }
+  },
+  "widgetGoalProgressNoTarget": "{count} follow-ups",
+  "@widgetGoalProgressNoTarget": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "widgetEditorLoadFailed": "Could not save: {error}",
+  "@widgetEditorLoadFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "widgetNoteCardMissing": "The bound card no longer exists. Write something to save a new one.",
+  "featureNotAvailableYet": "Not available yet",
+  "checkForUpdates": "Check for Updates",
+  "checkForUpdatesDesc": "Check for a newer version",
+  "quickNoteTimeNow": "Now",
+  "quickNoteAiOrganize": "Organize with AI",
+  "quickNoteEnrichTemplate": "AI enrich template",
+  "quickNoteTemplate": "Card template",
+  "quickNoteTemplateAiOnlyHint": "Needs AI enrich template to fill this card",
+  "goalProgressTitle": "Goal progress",
+  "goalProgressLabel": "{percent}%",
+  "@goalProgressLabel": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "goalProgressAuto": "Auto",
+  "goalProgressEdit": "Adjust progress",
+  "goalProgressReset": "Use auto progress",
+  "goalMilestonesTitle": "Milestones",
+  "goalMilestoneAdd": "Add milestone",
+  "goalMilestoneEmpty": "No milestones yet. Break the goal into small steps.",
+  "goalMilestoneHint": "Milestone name",
+  "todoArchive": "Archive",
+  "todoUnarchive": "Unarchive",
+  "todoArchiveView": "Archived",
+  "todoArchiveEmpty": "No archived items yet.",
+  "todoSearchHint": "Search todos…",
+  "todoFilterAll": "All",
+  "todoFilterPending": "Open",
+  "todoFilterDone": "Done",
+  "todoSearchEmpty": "No matching todos",
+  "moodSearchHint": "Search moods or notes…",
+  "moodSearchEmpty": "No matching mood entries",
+  "moodTrendTitle": "Mood trend",
+  "moodTrendMonth": "Last 30 days",
+  "moodTrendYear": "Last 12 months",
+  "moodDistributionTitle": "Mood distribution",
+  "moodTrendTotal": "{count} entries",
+  "@moodTrendTotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "moodTrendEmpty": "No entries in this range",
+  "summaryManualGenerate": "Generate summary",
+  "summaryManualToday": "Today's summary",
+  "summaryManualWeek": "This week's summary",
+  "summaryManualCustom": "Custom range",
+  "summaryManualPickStart": "Pick start date",
+  "summaryManualPickEnd": "Pick end date",
+  "summaryManualDone": "Summary generated",
+  "personaChatCopy": "Copy",
+  "personaChatQuote": "Quote",
+  "personaChatCopied": "Copied",
+  "personaChatSearch": "Search chat",
+  "personaChatSearchHint": "Search messages…",
+  "personaChatSearchEmpty": "No matching messages",
+  "personaChatSearchCount": "{count} matches",
+  "@personaChatSearchCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "personaChatMenu": "More",
+  "personaChatCharacterSettings": "Character settings",
+  "personaChatManageCharacters": "Manage characters",
+  "personaChatSendImage": "Send image",
+  "personaChatImageFailed": "Could not send image",
+  "skillFilesTitle": "Skill files",
+  "skillFilesSubtitle": "Imported SKILL.md and references. Remove or add files.",
+  "skillFilesEmpty": "No skill files yet. Add a .md or .zip bundle to import.",
+  "skillFilesAdd": "Add skill file",
+  "skillFileDeleteConfirm": "Delete \"{name}\" from the character workspace?",
+  "@skillFileDeleteConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "skillFilesImportFailed": "Skill file operation failed: {error}",
+  "@skillFilesImportFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "skillFilesAdded": "Skill file added",
+  "skillFileDeleted": "Skill file deleted",
+  "skinFollowSystemName": "Follow system",
+  "welcomeEmptySubtitle": "Write your first note, or set up AI to organize things for you.",
+  "welcomeUseLocal": "Use locally",
+  "welcomeSetupAi": "Set up AI",
+  "welcomeFirstRecord": "Write first note",
+  "exportDataTitle": "Export data",
+  "exportDataSubtitle": "Export readable Markdown, images and todo / mood CSV files",
+  "exportRangeWeek": "Last 7 days",
+  "exportRangeMonth": "Last 30 days",
+  "exportRangeCustom": "Custom range",
+  "exportPickStart": "Pick start date",
+  "exportPickEnd": "Pick end date",
+  "exportDone": "Export complete",
+  "exportFailed": "Export failed: {error}",
+  "@exportFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  }
+}

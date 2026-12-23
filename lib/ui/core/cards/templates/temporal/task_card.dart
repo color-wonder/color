@@ -1,0 +1,243 @@
+import 'package:flutter/material.dart';
+import 'package:intl/intl.dart';
+import 'package:color/ui/core/cards/ui/glass_card.dart';
+import 'package:color/utils/date_util.dart';
+import 'package:color/utils/user_storage.dart';
+import 'package:color/ui/core/themes/app_colors.dart';
+import 'package:color/ui/core/themes/app_text_styles.dart';
+import 'package:color/ui/core/themes/app_tokens.dart';
+
+class TaskCard extends StatefulWidget {
+  final Map<String, dynamic> data;
+  final VoidCallback? onTap;
+  final String? cardId;
+  final int? configIndex;
+  final Function(String cardId, int configIndex, Map<String, dynamic> data)?
+      onUpdate;
+
+  const TaskCard({
+    super.key,
+    required this.data,
+    this.onTap,
+    this.cardId,
+    this.configIndex,
+    this.onUpdate,
+  });
+
+  @override
+  State<TaskCard> createState() => _TaskCardState();
+}
+
+class _TaskCardState extends State<TaskCard> {
+  late bool _isCompleted;
+  late List<dynamic> _subtasks;
+
+  @override
+  void initState() {
+    super.initState();
+    _initializeState();
+  }
+
+  @override
+  void didUpdateWidget(TaskCard oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (widget.data != oldWidget.data) {
+      _initializeState();
+    }
+  }
+
+  void _initializeState() {
+    _subtasks = (widget.data['subtasks'] as List? ?? const [])
+        .whereType<Map>()
+        .map((task) => Map<String, dynamic>.from(task))
+        .toList();
+    _isCompleted = _parseCompletedBool(widget.data['is_completed']) ||
+        (_subtasks.isNotEmpty &&
+            _subtasks.every((task) => _parseCompletedBool(task['completed'])));
+    if (_isCompleted && _subtasks.isNotEmpty) {
+      _subtasks = _setSubtasksCompletion(_subtasks, completed: true);
+    }
+  }
+
+  void _toggleCompletion() {
+    setState(() {
+      _isCompleted = !_isCompleted;
+      if (_subtasks.isNotEmpty) {
+        _subtasks = _setSubtasksCompletion(_subtasks, completed: _isCompleted);
+      }
+    });
+    _updateData();
+  }
+
+  void _toggleSubtask(int index) {
+    setState(() {
+      final task = Map<String, dynamic>.from(_subtasks[index]);
+      task['completed'] = !_parseCompletedBool(task['completed']);
+      _subtasks[index] = task;
+      _isCompleted = _subtasks.isNotEmpty &&
+          _subtasks.every((task) => _parseCompletedBool(task['completed']));
+    });
+    _updateData();
+  }
+
+  void _updateData() {
+    if (widget.cardId != null &&
+        widget.configIndex != null &&
+        widget.onUpdate != null) {
+      widget.onUpdate!(widget.cardId!, widget.configIndex!, {
+        'is_completed': _isCompleted,
+        'subtasks': _subtasks,
+      });
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final String title = widget.data['title'] ?? 'Task';
+    final bool hasSubtasks = _subtasks.isNotEmpty;
+    final dueDate = parseLocalDateTime(widget.data['due_date']);
+    final dueDateLabel = dueDate == null
+        ? widget.data['due_date']?.toString()
+        : DateFormat.yMd(UserStorage.l10n.localeName).add_Hm().format(dueDate);
+
+    return GlassCard(
+      onTap: widget.onTap,
+      padding: const EdgeInsets.all(AppSpacing.s16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          // Header (Main Title)
+          Row(
+            children: [
+              GestureDetector(
+                key: widget.cardId == null
+                    ? null
+                    : ValueKey('task_card_toggle_${widget.cardId}'),
+                onTap: _toggleCompletion,
+                child: Container(
+                  width: 20,
+                  height: 20,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    border: Border.all(
+                      color: AppColors.primary,
+                      width: 2,
+                    ),
+                    color:
+                        _isCompleted ? AppColors.primary : Colors.transparent,
+                  ),
+                  child: _isCompleted
+                      ? Icon(Icons.check,
+                          size: AppControlSizes.s12, color: AppColors.onPrimary)
+                      : null,
+                ),
+              ),
+              const SizedBox(width: AppSpacing.s12),
+              Expanded(
+                child: Text(
+                  title,
+                  style: AppTextStyles.size17.copyWith(
+                      fontWeight: FontWeight.bold,
+                      color: AppColors.textPrimary,
+                      decoration:
+                          _isCompleted ? TextDecoration.lineThrough : null,
+                      decorationColor: AppColors.textTertiary),
+                ),
+              ),
+              if (widget.data['priority'] == 'high')
+                Icon(
+                  Icons.priority_high,
+                  size: AppControlSizes.iconSm,
+                  color: AppColors.danger,
+                ),
+            ],
+          ),
+          if (hasSubtasks) ...[
+            const SizedBox(height: AppSpacing.s12),
+            const Divider(height: 1),
+            const SizedBox(height: AppSpacing.s8),
+            ..._subtasks.asMap().entries.map((entry) {
+              final int index = entry.key;
+              final Map<String, dynamic> task = entry.value;
+              final bool done = _parseCompletedBool(task['completed']);
+              return Padding(
+                padding: const EdgeInsets.symmetric(vertical: AppSpacing.s4),
+                child: Row(
+                  children: [
+                    GestureDetector(
+                      key: widget.cardId == null
+                          ? null
+                          : ValueKey(
+                              'task_card_subtask_${widget.cardId}_$index',
+                            ),
+                      onTap: () => _toggleSubtask(index),
+                      behavior: HitTestBehavior.opaque,
+                      child: Padding(
+                        padding: const EdgeInsets.only(right: AppSpacing.s8),
+                        child: Icon(
+                          done
+                              ? Icons.check_box
+                              : Icons.check_box_outline_blank,
+                          size: AppControlSizes.s18,
+                          color: done
+                              ? AppColors.textTertiary
+                              : AppColors.textSecondary,
+                        ),
+                      ),
+                    ),
+                    Expanded(
+                      child: Text(
+                        task['title'] ?? '',
+                        style: AppTextStyles.size13.copyWith(
+                            color: done
+                                ? AppColors.textTertiary
+                                : AppColors.textPrimary,
+                            decoration:
+                                done ? TextDecoration.lineThrough : null),
+                      ),
+                    ),
+                  ],
+                ),
+              );
+            }),
+          ] else ...[
+            if (dueDateLabel != null && dueDateLabel.isNotEmpty)
+              Padding(
+                padding: const EdgeInsets.only(
+                    top: AppSpacing.s8, left: AppSpacing.s32),
+                child: Text(
+                  dueDateLabel,
+                  style: AppTextStyles.size11
+                      .copyWith(color: AppColors.textTertiary),
+                ),
+              ),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+List<Map<String, dynamic>> _setSubtasksCompletion(
+  List<dynamic> subtasks, {
+  required bool completed,
+}) {
+  return subtasks
+      .whereType<Map>()
+      .map(
+        (task) => {...Map<String, dynamic>.from(task), 'completed': completed},
+      )
+      .toList();
+}
+
+bool _parseCompletedBool(dynamic value) {
+  if (value is bool) return value;
+  if (value is num) return value != 0;
+  if (value is String) {
+    return switch (value.toLowerCase().trim()) {
+      'true' || 'yes' || 'y' || '1' || 'done' || 'completed' => true,
+      _ => false,
+    };
+  }
+  return false;
+}

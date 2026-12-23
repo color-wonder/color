@@ -1,0 +1,572 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_markdown/flutter_markdown.dart';
+import 'package:flutter_svg/flutter_svg.dart';
+import 'package:google_fonts/google_fonts.dart';
+import 'package:color/data/repositories/get_knowledge_insight_detail.dart';
+import 'package:color/data/repositories/color_router.dart';
+import 'package:color/domain/models/insight_detail_model.dart';
+import 'package:color/ui/core/cards/native_card_factory.dart';
+import 'package:color/ui/core/cards/native_widget_factory.dart';
+import 'package:color/ui/chat/widgets/open_super_agent_dialog.dart';
+import 'package:color/ui/chat/widgets/reference_asset_formatter.dart';
+import 'package:color/ui/timeline/widgets/timeline_card_detail_screen.dart';
+import 'package:color/utils/toast_helper.dart';
+import 'package:color/ui/core/widgets/detail_page_layout.dart';
+import 'package:color/utils/user_storage.dart';
+import 'package:color/utils/share_service.dart';
+import 'package:color/ui/core/widgets/agent_logo_loading.dart';
+import 'package:color/ui/core/widgets/back_button.dart';
+import 'package:color/ui/core/themes/app_colors.dart';
+import 'package:color/ui/core/themes/app_text_styles.dart';
+import 'package:color/ui/core/themes/app_tokens.dart';
+import 'package:color/ui/core/widgets/app_surface.dart';
+
+/// Unified AI Insight detail page
+class InsightDetailPage extends StatefulWidget {
+  final String id;
+  final Future<InsightDetailModel> Function(String id)? detailLoader;
+
+  const InsightDetailPage({
+    super.key,
+    required this.id,
+    this.detailLoader,
+  });
+
+  /// Factory constructor for insight
+  factory InsightDetailPage.insight({required String insightId}) {
+    return InsightDetailPage(
+      id: insightId,
+    );
+  }
+
+  @override
+  State<InsightDetailPage> createState() => _InsightDetailPageState();
+}
+
+class _InsightDetailPageState extends State<InsightDetailPage> {
+  InsightDetailModel? _insightDetail;
+  bool _isLoading = true;
+  String? _errorMessage;
+  late final ColorRouter _colorRouter;
+
+  @override
+  void initState() {
+    super.initState();
+    _colorRouter = ColorRouter();
+    _fetchDetail();
+  }
+
+  Future<void> _fetchDetail() async {
+    setState(() {
+      _isLoading = true;
+      _errorMessage = null;
+    });
+
+    try {
+      final detailLoader =
+          widget.detailLoader ?? _colorRouter.fetchInsightDetail;
+      final detail = await detailLoader(widget.id);
+      if (!mounted) return;
+      setState(() {
+        _insightDetail = detail;
+      });
+    } catch (e) {
+      if (!mounted) return;
+      final message = e is KnowledgeInsightNotFoundException
+          ? UserStorage.l10n.insightUnavailableMessage
+          : UserStorage.l10n.loadDetailFailedRetry;
+      setState(() {
+        _errorMessage = message;
+      });
+      ToastHelper.showError(context, message);
+    } finally {
+      if (mounted) {
+        setState(() {
+          _isLoading = false;
+        });
+      }
+    }
+  }
+
+  // Get metadata
+  InsightMetadataModel? get _metadata {
+    return _insightDetail?.insight;
+  }
+
+  // Get content
+  String get _content {
+    return _insightDetail?.content ?? '';
+  }
+
+  Widget _buildInsightMarkdown(String content, TextStyle style) {
+    return MarkdownBody(
+      data: content,
+      softLineBreak: true,
+      styleSheet: MarkdownStyleSheet(
+        p: style,
+        strong: style.copyWith(
+          fontWeight: FontWeight.w700,
+          color: AppColors.textPrimary,
+        ),
+        em: style.copyWith(fontStyle: FontStyle.italic),
+        listBullet: style.copyWith(color: AppColors.primary),
+        code: AppTextStyles.plain.copyWith(
+          fontSize: (style.fontSize ?? 14) - 1,
+          color: AppColors.textPrimary,
+          backgroundColor: AppColors.background,
+          fontFamily: 'monospace',
+        ),
+        codeblockDecoration: BoxDecoration(
+          color: AppColors.background,
+          borderRadius: BorderRadius.circular(AppRadius.s8),
+        ),
+      ),
+    );
+  }
+
+  // Get related cards
+  List<RelatedCardModel> get _relatedCards {
+    return _insightDetail?.relatedCards ?? [];
+  }
+
+  Future<void> _shareInsight() async {
+    if (_metadata == null) return;
+    ToastHelper.showInfo(context, UserStorage.l10n.processingEllipsis);
+
+    final shareWidget = Container(
+      width: 400,
+      padding: const EdgeInsets.fromLTRB(
+          AppSpacing.s16, AppSpacing.s24, AppSpacing.s16, AppSpacing.s16),
+      child: Center(
+        child: FittedBox(
+          fit: BoxFit.scaleDown,
+          child: SizedBox(
+            width: AppSpacing.s390, // Standard mobile width to ensure matching layout
+            child: _insightDetail?.widgetType == 'native' &&
+                    _insightDetail?.widgetTemplate != null
+                ? NativeWidgetFactory.build(
+                    _insightDetail!.widgetTemplate!,
+                    Map<String, dynamic>.from(_insightDetail!.widgetData ?? {})
+                      ..addAll({
+                        'title': _metadata?.title,
+                        'insight': _content,
+                        if (_relatedCards.isNotEmpty)
+                          'related_fact_ids':
+                              _relatedCards.map((c) => c.id).toList(),
+                      }),
+                  )
+                : const SizedBox.shrink(),
+          ),
+        ),
+      ),
+    );
+
+    // Build detail-style widget mirroring the insight detail page layout
+    final detailWidget = _buildShareDetailWidget();
+
+    await ShareService.shareWidgetAsPoster(
+      context,
+      shareWidget,
+      detailContent: detailWidget,
+    );
+  }
+
+  void _showChatDialog() {
+    if (_metadata == null || _insightDetail == null) return;
+
+    final metadata = _metadata!;
+
+    openSuperAgentDialog(
+      context,
+      sceneId: widget.id,
+      initialRefs: [
+        {
+          'title': metadata.title,
+          'content': _buildInsightReferenceContent(_insightDetail!),
+          'type': 'knowledge_insight_card',
+        }
+      ],
+    );
+  }
+
+  String _buildInsightReferenceContent(InsightDetailModel detail) {
+    final metadata = detail.insight;
+    final buffer = StringBuffer()
+      ..writeln('Reference Type: knowledge_insight_card')
+      ..writeln(
+          'Target Insight ID: ${metadata.id.isNotEmpty ? metadata.id : widget.id}')
+      ..writeln('Title: ${metadata.title}')
+      ..writeln('Insight Type: ${metadata.type}');
+
+    if (detail.content.isNotEmpty) {
+      buffer.writeln('Insight Content:\n${detail.content}');
+    }
+    if (detail.widgetTemplate != null) {
+      buffer.writeln('Widget Template ID: ${detail.widgetTemplate}');
+    }
+    if (detail.widgetData != null) {
+      buffer.writeln('Widget Data: ${detail.widgetData}');
+    }
+    if (detail.relatedCards.isNotEmpty) {
+      buffer.writeln('Related Timeline Cards:');
+      for (final card in detail.relatedCards) {
+        buffer.writeln(_buildRelatedCardReference(card));
+      }
+    }
+
+    return buffer.toString();
+  }
+
+  String _buildRelatedCardReference(RelatedCardModel card) {
+    final buffer = StringBuffer()
+      ..writeln('- Card ID: ${card.id}')
+      ..writeln('  Title: ${card.title ?? ''}');
+
+    if (card.rawText != null && card.rawText!.isNotEmpty) {
+      buffer.writeln('  Record Content: ${card.rawText}');
+    }
+    if (card.tags.isNotEmpty) {
+      buffer.writeln('  Tags: ${card.tags.join(', ')}');
+    }
+    if (card.assets != null && card.assets!.isNotEmpty) {
+      buffer.writeln('  Assets:');
+      for (final asset in card.assets!) {
+        buffer.writeln(
+          '    - ${asset.type}: ${formatAssetReferenceForAgent(asset)}',
+        );
+      }
+    }
+
+    return buffer.toString().trimRight();
+  }
+
+  /// Builds a long-form detail widget for the "detail style" share image.
+  /// Mirrors the insight detail page layout: native widget card → insight
+  /// comment → related cards.
+  Widget _buildShareDetailWidget() {
+    return Container(
+      width: 400,
+      padding: const EdgeInsets.fromLTRB(
+          AppSpacing.s24, AppSpacing.s24, AppSpacing.s24, AppSpacing.s20),
+      color: AppColors.background,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          // 1. Native widget card (detail view)
+          if (_insightDetail?.widgetType == 'native' &&
+              _insightDetail?.widgetTemplate != null &&
+              _insightDetail?.widgetData != null) ...[
+            NativeWidgetFactory.buildDetail(
+                  _insightDetail!.widgetTemplate!,
+                  _insightDetail!.widgetData!,
+                ) ??
+                const SizedBox.shrink(),
+
+            // 2. Insight comment below card (same as detail page)
+            if (_content.isNotEmpty) ...[
+              const SizedBox(height: AppSpacing.s16),
+              AppSurface(
+                width: double.infinity,
+                padding: const EdgeInsets.all(AppSpacing.s16),
+                color: AppColors.background,
+                radius: BorderRadius.circular(AppRadius.s16),
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Padding(
+                      padding: EdgeInsets.only(top: AppSpacing.s1),
+                      child: Icon(
+                        Icons.auto_awesome,
+                        size: AppControlSizes.iconSm,
+                        color: AppColors.primary,
+                      ),
+                    ),
+                    const SizedBox(width: AppSpacing.s10),
+                    Expanded(
+                      child: Text(
+                        _content,
+                        style: GoogleFonts.inter(
+                          fontSize: 14,
+                          fontWeight: FontWeight.w400,
+                          color: AppColors.textSecondary,
+                          height: 1.6,
+                          letterSpacing: 0,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+
+            const SizedBox(height: AppSpacing.s32),
+          ] else if (_content.isNotEmpty) ...[
+            // Fallback: plain text content
+            Text(
+              _content,
+              style: AppTextStyles.size17.copyWith(
+                  color: AppColors.textPrimary, height: 1.7, letterSpacing: 0),
+            ),
+            const SizedBox(height: AppSpacing.s32),
+          ],
+
+          // 3. Related cards section (same as detail page)
+          if (_relatedCards.isNotEmpty) ...[
+            Text(
+              UserStorage.l10n.relatedRecordsCount(_relatedCards.length),
+              style: AppTextStyles.size16.copyWith(
+                  fontWeight: FontWeight.bold, color: AppColors.textPrimary),
+            ),
+            const SizedBox(height: AppSpacing.s16),
+            ..._relatedCards.map((card) {
+              final displayConfigs = card.uiConfigs;
+              if (displayConfigs.isEmpty) {
+                return const SizedBox.shrink();
+              }
+              return Padding(
+                padding: const EdgeInsets.only(bottom: AppSpacing.s12),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: displayConfigs.map((config) {
+                    if (config.templateId == 'legacy_html') {
+                      return const SizedBox.shrink();
+                    }
+                    return Padding(
+                      padding: const EdgeInsets.only(bottom: AppSpacing.s8),
+                      child: NativeCardFactory.build(
+                        status: card.status,
+                        templateId: config.templateId,
+                        data: config.data,
+                        title: card.title ?? '',
+                        tags: card.tags,
+                      ),
+                    );
+                  }).toList(),
+                ),
+              );
+            }),
+          ],
+        ],
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (_isLoading) {
+      return Scaffold(
+        backgroundColor: AppColors.background,
+        body: Center(child: AgentLogoLoading()),
+      );
+    }
+
+    if (_errorMessage != null || _metadata == null) {
+      return Scaffold(
+        backgroundColor: AppColors.background,
+        appBar: AppBar(
+          backgroundColor: AppColors.background,
+          elevation: 0,
+          leading: const AppBackButton(),
+        ),
+        body: Center(
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Icon(Icons.error_outline,
+                  size: AppControlSizes.s48, color: AppColors.textTertiary),
+              const SizedBox(height: AppSpacing.s12),
+              Text(
+                _errorMessage ?? UserStorage.l10n.loadFailed,
+                style: AppTextStyles.size14
+                    .copyWith(color: AppColors.textTertiary),
+              ),
+              const SizedBox(height: AppSpacing.s16),
+              ElevatedButton(
+                onPressed: _fetchDetail,
+                child: Text(UserStorage.l10n.reload),
+              ),
+            ],
+          ),
+        ),
+      );
+    }
+
+    final metadata = _metadata!;
+
+    return DetailPageLayout(
+      title: metadata.title,
+      icon: metadata.icon,
+      type: metadata.type,
+      subTitle: UserStorage.l10n.aiInsightDetail,
+      actions: [
+        GestureDetector(
+          onTap: _shareInsight,
+          child: SvgPicture.asset(
+            'assets/icons/btn_share.svg',
+            width: 36,
+            height: 36,
+          ),
+        ),
+        const SizedBox(width: AppSpacing.s4),
+        GestureDetector(
+          onTap: _showChatDialog,
+          child: SizedBox(
+            width: AppSpacing.s36,
+            height: AppSpacing.s36,
+            child: Center(
+              child: SvgPicture.asset(
+                'assets/icons/chat_add.svg',
+                width: 22,
+                height: 20,
+              ),
+            ),
+          ),
+        ),
+      ],
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          // Content text
+          if (_insightDetail?.widgetType == 'native' &&
+              _insightDetail?.widgetTemplate != null &&
+              _insightDetail?.widgetData != null) ...[
+            NativeWidgetFactory.buildDetail(
+                  _insightDetail!.widgetTemplate!,
+                  _insightDetail!.widgetData!,
+                ) ??
+                const SizedBox.shrink(),
+
+            // Insight comment below card
+            if (_content.isNotEmpty) ...[
+              const SizedBox(height: AppSpacing.s16),
+              AppSurface(
+                width: double.infinity,
+                padding: const EdgeInsets.all(AppSpacing.s16),
+                color: AppColors.background,
+                radius: BorderRadius.circular(AppRadius.s16),
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Padding(
+                      padding: EdgeInsets.only(top: AppSpacing.s1),
+                      child: Icon(
+                        Icons.auto_awesome,
+                        size: AppControlSizes.iconSm,
+                        color: AppColors.primary,
+                      ),
+                    ),
+                    const SizedBox(width: AppSpacing.s10),
+                    Expanded(
+                      child: _buildInsightMarkdown(
+                        _content,
+                        GoogleFonts.inter(
+                          fontSize: 14,
+                          fontWeight: FontWeight.w400,
+                          color: AppColors.textSecondary,
+                          height: 1.6,
+                          letterSpacing: 0,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+
+            const SizedBox(height: AppSpacing.s32),
+          ] else if (_content.isNotEmpty) ...[
+            _buildInsightMarkdown(
+              _content,
+              AppTextStyles.size17.copyWith(
+                  color: AppColors.textPrimary, height: 1.7, letterSpacing: 0),
+            ),
+            const SizedBox(height: AppSpacing.s32),
+          ],
+
+          // Related cards section
+          if (_relatedCards.isNotEmpty) ...[
+            Text(
+              UserStorage.l10n.relatedRecordsCount(_relatedCards.length),
+              style: AppTextStyles.size16.copyWith(
+                  fontWeight: FontWeight.bold, color: AppColors.textPrimary),
+            ),
+            const SizedBox(height: AppSpacing.s16),
+            ..._relatedCards.map((card) {
+              void onTap() {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (_) => TimelineCardDetailScreen(
+                      cardId: card.id,
+                    ),
+                  ),
+                );
+              }
+
+              return _RelatedCardItem(
+                card: card,
+                onTap: onTap,
+              );
+            }),
+          ] else ...[
+            Center(
+              child: Padding(
+                padding: const EdgeInsets.all(AppSpacing.s32),
+                child: Text(
+                  UserStorage.l10n.noRelatedRecords,
+                  style: AppTextStyles.size14
+                      .copyWith(color: AppColors.textTertiary),
+                ),
+              ),
+            ),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+class _RelatedCardItem extends StatelessWidget {
+  final RelatedCardModel card;
+  final VoidCallback onTap;
+
+  const _RelatedCardItem({
+    required this.card,
+    required this.onTap,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    // Only show native cards
+    final displayConfigs = card.uiConfigs;
+
+    if (displayConfigs.isEmpty) {
+      return const SizedBox.shrink();
+    }
+
+    return Padding(
+      padding: const EdgeInsets.only(bottom: AppSpacing.s12),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: displayConfigs.map((config) {
+          if (config.templateId == 'legacy_html') {
+            return const SizedBox.shrink();
+          }
+
+          return Padding(
+            padding: const EdgeInsets.only(bottom: AppSpacing.s8),
+            child: NativeCardFactory.build(
+              status: card.status,
+              templateId: config.templateId,
+              data: config.data,
+              title: card.title ?? '',
+              tags: card.tags,
+              onTap: onTap,
+            ),
+          );
+        }).toList(),
+      ),
+    );
+  }
+}

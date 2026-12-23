@@ -1,0 +1,2065 @@
+{
+  "chatThinkingMessage": "Обдумывание…",
+  "preparingSelectedPhotos": "Подготовка фотографий…",
+  "selectedPhotosPreparationFailed": "Не удалось подготовить некоторые фотографии. Повторите попытку или удалите отмеченные фотографии.",
+  "@@locale": "ru",
+  "timesLabel": "Раз",
+  "@modelSetAsDefault": {
+    "placeholders": {
+      "modelId": {}
+    }
+  },
+  "modelSetAsDefault": "Сделать {modelId} моделью по умолчанию",
+  "retry": "Повторить",
+  "unknownModel": "Неизвестная модель",
+  "notSet": "Не задано",
+  "confirmClear": "Подтвердить очистку",
+  "confirmClearTokenMessage": "Очистить текущего пользователя? Нужно будет снова ввести ID пользователя.",
+  "cancel": "Отмена",
+  "confirm": "Подтвердить",
+  "tokenCleared": "Пользователь очищен",
+  "@clearTokenFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "clearTokenFailed": "Не удалось очистить пользователя: {error}",
+  "selectDateRangeOptional": "Выберите диапазон дат (необязательно):",
+  "startDate": "Дата начала",
+  "endDate": "Дата окончания",
+  "select": "Выбрать",
+  "processLimitOptional": "Лимит обработки (необязательно)",
+  "leaveEmptyForAll": "Оставьте пустым, чтобы обработать все",
+  "startProcessing": "Начать обработку",
+  "userIdNotFound": "ID пользователя не найден",
+  "@createTaskFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "createTaskFailed": "Не удалось создать задачу: {error}",
+  "reprocessCards": "Повторно обработать карточки",
+  "reprocessCardsTaskCreated": "Запрос на повторную обработку поставлен в очередь Super Agent",
+  "reprocessCardsDownstreamMode": "Область",
+  "reprocessCardsCardOnly": "Только карточки",
+  "reprocessCardsCardOnlyDesc": "Попросить Super Agent проверить и заново создать выбранные карточки ленты.",
+  "reprocessCardsRerunDownstream": "Карточки и связанные продолжения",
+  "reprocessCardsRerunDownstreamDesc": "Попросить Super Agent при необходимости также учесть связанные обновления PKM и инсайтов.",
+  "reanalyzeMediaAssets": "Повторно прочитать медиа-вложения",
+  "reanalyzeMediaAssetsDesc": "Попросить Super Agent снова проверить прикрепленные медиа при пересоздании карточек.",
+  "regenerateComments": "Сгенерировать комментарии заново",
+  "regenerateCommentsTaskCreated": "Задача повторной генерации комментариев создана и выполняется в фоне",
+  "rebuildSearchIndex": "Перестроить поисковый индекс",
+  "rebuildSearchIndexSuccess": "Поисковый индекс успешно перестроен",
+  "rebuildSearchIndexFailed": "Не удалось перестроить поисковый индекс",
+  "clearData": "Очистить данные",
+  "confirmClearDataMessage": "Очистить данные?",
+  "confirmClearDataDeletesWorkspaceMessage": "Все локальные данные workspace текущего пользователя будут удалены, включая карточки, медиа, файлы знаний, инсайты, память, историю чатов и состояние системы.\\n\\nЭто действие нельзя отменить!",
+  "clearFailedAgentContexts": "Очистить сбойный контекст разговора",
+  "confirmClearFailedAgentContextsMessage": "Очистить сохраненный контекст разговора для агентов Insight и Schedule? Это полезно после смены моделей, когда предыдущие сообщения агента больше несовместимы. Факты, карточки, знания, воспоминания и настройки модели не будут удалены.",
+  "failedAgentContextsCleared": "Очищено сохраненных контекстов разговора: {count}",
+  "@failedAgentContextsCleared": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "clearFailedAgentContextsFailed": "Не удалось очистить контекст разговора: {error}",
+  "@clearFailedAgentContextsFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "cloneToTestUser": "Клонировать в тестового пользователя",
+  "confirmCloneToTestUserMessage": "Скопировать текущий workspace в нового локального тестового пользователя и переключиться на него. Runtime-состояние агентов не копируется. Данные текущего пользователя не будут изменены.",
+  "testUserIdLabel": "ID тестового пользователя",
+  "testUserIdHelper": "Используйте буквы, цифры, дефис или нижнее подчеркивание.",
+  "testUserIdInvalid": "Используйте только буквы, цифры, дефис или нижнее подчеркивание.",
+  "overwriteExistingTestUser": "Заменить существующего тестового пользователя с тем же ID",
+  "testUserCloneSuccess": "Переключено на тестового пользователя {userId}",
+  "@testUserCloneSuccess": {
+    "placeholders": {
+      "userId": {}
+    }
+  },
+  "testUserCloneFailed": "Не удалось клонировать тестового пользователя: {error}",
+  "@testUserCloneFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "dataClearedSuccess": "Данные успешно очищены",
+  "@clearDataFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "clearDataFailed": "Не удалось очистить данные: {error}",
+  "personalCenter": "Личный центр",
+  "personalSignature": "Личная подпись",
+  "personalSignaturePlaceholder": "Нажмите, чтобы добавить личную подпись",
+  "personalSignatureHint": "Напишите короткую фразу о себе",
+  "viewLogs": "Просмотр логов",
+  "systemAuthorization": "Системная авторизация",
+  "aiCharacterConfig": "Настройка AI-персонажа",
+  "modelConfig": "Настройка модели",
+  "agentConfig": "Настройка агента",
+  "experimentalLab": "Лаборатории",
+  "experimentalLabDescription": "Экспериментальные функции, которые позже могут измениться или переместиться.",
+  "modelUsageStats": "Статистика использования моделей",
+  "asyncTaskList": "Список асинхронных задач",
+  "clearLocalToken": "Очистить пользователя",
+  "insightCardTemplates": "Шаблоны карточек инсайтов",
+  "timelineCardTemplates": "Шаблоны карточек ленты",
+  "logViewer": "Просмотр логов",
+  "autoRefresh": "Автообновление",
+  "lineCount": "Строк: ",
+  "all": "Все",
+  "schedule": "Расписание",
+  "appLockConfig": "Настройка блокировки приложения",
+  "@loadStatsFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "loadStatsFailed": "Не удалось загрузить статистику: {error}",
+  "overview": "Обзор",
+  "daily": "По дням",
+  "modelStatsByAgent": "По агентам",
+  "detail": "Детали",
+  "date": "Дата",
+  "agent": "Агент",
+  "noData": "Нет данных",
+  "totalCalls": "Всего вызовов",
+  "calls": "Вызовы",
+  "@callsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "callsCount": "{count} вызовов",
+  "selectDateRange": "Выберите диапазон дат",
+  "totalTokens": "Всего токенов",
+  "cacheRate": "Доля кэша",
+  "promptTokens": "Токены промпта",
+  "completionTokens": "Токены ответа",
+  "cachedTokens": "Кэшированные токены",
+  "thoughtTokens": "Токены рассуждений",
+  "prompt": "Промпт",
+  "completion": "Ответ",
+  "cached": "Кэшировано",
+  "thought": "Рассуждение",
+  "model": "Модель",
+  "scene": "Сценарий",
+  "sceneId": "ID сценария",
+  "tokenUsage": "Использование токенов",
+  "handler": "Обработчик",
+  "modelBreakdown": "Разбивка по моделям",
+  "callDetails": "Детали вызова",
+  "@recordDetailsTitle": {
+    "placeholders": {
+      "scene": {}
+    }
+  },
+  "recordDetailsTitle": "Детали записи: {scene}",
+  "@saveLlmConfigFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "saveLlmConfigFailed": "Не удалось сохранить конфигурацию LLM: {error}",
+  "webHtmlPreviewUnavailable": "Предпросмотр HTML недоступен в веб-версии. Посмотрите на мобильном устройстве.",
+  "@saveUserInfoFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "saveUserInfoFailed": "Не удалось сохранить данные пользователя: {error}",
+  "totalEstimatedCost": "Общая примерная стоимость",
+  "close": "Закрыть",
+  "totalTokenConsumption": "Общее потребление токенов",
+  "dataLoadFailedRetry": "Не удалось загрузить данные, повторите позже.",
+  "timelineLoadFailedRetry": "Не удалось загрузить ленту, повторите позже.",
+  "newPerspective": "Новый взгляд",
+  "startPoint": "Начало",
+  "endPoint": "Конец",
+  "originalInput": "Исходный ввод",
+  "referenceContent": "Справочный контент",
+  "@referenceWithTitle": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+  "referenceWithTitle": "Справка: {title}",
+  "actionCenterTitle": "Ожидающие действия",
+  "noPendingActions": "Нет ожидающих действий",
+  "clarificationNeeded": "C.O.L.O.R. хочет уточнить",
+  "clarificationTextHint": "Введите короткий ответ",
+  "clarificationTextRequired": "Сначала добавьте короткий ответ",
+  "clarificationAnswered": "Отвечено",
+  "@clarificationAnswerPrefix": {
+    "placeholders": {
+      "answer": {}
+    }
+  },
+  "clarificationAnswerPrefix": "Ответ: {answer}",
+  "answerSaved": "Ответ сохранен",
+  "clarificationOtherAnswer": "Ручной ввод",
+  "clarificationNotSure": "Не уверен / предпочитаю не отвечать",
+  "yes": "Да",
+  "no": "Нет",
+  "footprintMap": "Карта следов",
+  "waypointPlaces": "Промежуточные места",
+  "unknownPlace": "Неизвестное место",
+  "selectFromAlbum": "Выбрать из альбома",
+  "tellAiWhatHappened": "Расскажите AI, что произошло...",
+  "@recordingWithDuration": {
+    "placeholders": {
+      "duration": {}
+    }
+  },
+  "recordingWithDuration": "Запись: {duration}",
+  "playing": "Воспроизведение...",
+  "sendLabel": "Отправить",
+  "attachedImagesMessage": "Отправлено изображений: {count}",
+  "@attachedImagesMessage": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "noTaskData": "Нет данных задачи",
+  "@createdAtDate": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "createdAtDate": "Создано: {date}",
+  "@updatedAtDate": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "updatedAtDate": "Обновлено: {date}",
+  "@durationLabel": {
+    "placeholders": {
+      "duration": {}
+    }
+  },
+  "durationLabel": "Длительность: {duration}",
+  "@retryCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "retryCount": "Повтор: {count}",
+  "loadDetailFailedRetry": "Не удалось загрузить детали, повторите позже.",
+  "loadFailed": "Загрузка не удалась",
+  "@loadHistoryFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "loadHistoryFailed": "Не удалось загрузить историю: {error}",
+  "reload": "Перезагрузить",
+  "aiInsightDetail": "Детали инсайта",
+  "@relatedRecordsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "relatedRecordsCount": "Связанные записи ({count})",
+  "noRelatedRecords": "Связанных записей нет",
+  "useFingerprintToUnlock": "Разблокировать отпечатком пальца",
+  "locked": "Заблокировано",
+  "wrongPassword": "Неверный пароль",
+  "enterPassword": "Введите пароль",
+  "colorLocked": "C.O.L.O.R. заблокирован",
+  "calendarShortSun": "Вс",
+  "calendarShortMon": "Пн",
+  "calendarShortTue": "Вт",
+  "calendarShortWed": "Ср",
+  "calendarShortThu": "Чт",
+  "calendarShortFri": "Пт",
+  "calendarShortSat": "Сб",
+  "@noRecordsOnDate": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "noRecordsOnDate": "Нет записей за {date}",
+  "footprintPath": "Маршрут следов",
+  "lifeCompositionTable": "Состав жизни",
+  "emotionReframe": "Переосмысление эмоций",
+  "chronicleOfThings": "Хроника вещей",
+  "goalProgress": "Прогресс целей",
+  "trendChart": "График тренда",
+  "comparisonChart": "Сравнительный график",
+  "todayTimeFlow": "Поток времени сегодня",
+  "aiInputHint": "Будь то воспоминания или настоящее, я здесь...",
+  "refreshSuperAgentStateTooltip": "Очистить контекст C.O.L.O.R. Agent",
+  "refreshSuperAgentStateTitle": "Очистить исторический контекст C.O.L.O.R. Agent?",
+  "refreshSuperAgentStateMessage": "Видимая история чата останется, но исторический runtime-контекст C.O.L.O.R. Agent будет очищен, и будущие ответы начнутся с чистого контекста. Постоянная память, файлы базы знаний, карточки и другие сохраненные данные не затрагиваются. Используйте это, если C.O.L.O.R. Agent продолжает вести себя ненормально. Продолжить?",
+  "refreshSuperAgentStateActiveRunMessage": "Дождитесь завершения текущего сообщения C.O.L.O.R. Agent перед очисткой контекста.",
+  "refreshSuperAgentStateSuccess": "Контекст C.O.L.O.R. Agent очищен",
+  "@refreshSuperAgentStateFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "refreshSuperAgentStateFailed": "Не удалось очистить контекст C.O.L.O.R. Agent: {error}",
+  "nothingHere": "Здесь пока ничего нет",
+  "nothingHereHint": "Нажмите кнопку ниже, чтобы создать первую карточку",
+  "activityDetail": "Детали активности",
+  "noAgentActivityYet": "Активности агента пока нет",
+  "processingEllipsis": "Обработка...",
+  "agentBackgroundTitle": "C.O.L.O.R. Agent",
+  "agentBackgroundPausedTitle": "C.O.L.O.R. Agent приостановлен",
+  "agentBackgroundNeedsAttentionTitle": "C.O.L.O.R. Agent требует внимания",
+  "agentBackgroundStageIdle": "Ожидание",
+  "agentBackgroundStageProcessing": "Обработка",
+  "agentBackgroundStageQueued": "В очереди",
+  "agentBackgroundStageRetrying": "Ожидание повтора",
+  "agentBackgroundStagePaused": "Приостановлено",
+  "agentBackgroundStageCompleted": "Завершено",
+  "agentBackgroundStageNeedsAttention": "Требует внимания",
+  "agentBackgroundStageAnalyzingMedia": "Анализ медиа",
+  "agentBackgroundStageGeneratingCard": "Создание карточки",
+  "agentBackgroundStageUpdatingKnowledge": "Обновление знаний",
+  "agentBackgroundStagePreparingComment": "Подготовка комментария",
+  "agentBackgroundStageRoutingFollowUps": "Маршрутизация продолжений",
+  "@agentBackgroundTaskSummary": {
+    "placeholders": {
+      "running": {},
+      "pending": {},
+      "retrying": {}
+    }
+  },
+  "agentBackgroundTaskSummary": "Выполняется {running}, ожидает {pending}, повтор {retrying}",
+  "@agentBackgroundTaskDetail": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "agentBackgroundTaskDetail": "Обрабатывается задач в очереди: {count}.",
+  "agentBackgroundNoTasks": "Нет фоновых задач.",
+  "agentBackgroundStarting": "Обработка запускается.",
+  "agentBackgroundCompletedDetail": "Все фоновые задачи завершены.",
+  "agentBackgroundFailedDetail": "Обработка остановилась с ошибкой.",
+  "agentBackgroundPausedDetail": "Обработка приостановлена и продолжится позже.",
+  "agentBackgroundQueuedDetail": "Ожидание следующего шага обработки.",
+  "agentBackgroundRetryingDetail": "Текущий шаг будет автоматически повторен.",
+  "agentBackgroundAnalyzeMediaDetail": "Чтение вложений и локального контекста.",
+  "agentBackgroundGeneratingCardDetail": "Преобразование записи в карточку ленты.",
+  "agentBackgroundUpdatingKnowledgeDetail": "Обновление локальных знаний и памяти.",
+  "agentBackgroundPreparingCommentDetail": "Подготовка ответа-последствия от ассистента.",
+  "agentBackgroundRoutingFollowUpsDetail": "Проверка последующих действий для этой карточки.",
+  "@agentBackgroundPausedStatus": {
+    "placeholders": {
+      "summary": {}
+    }
+  },
+  "agentBackgroundPausedStatus": "Приостановлено - {summary}",
+  "@agentBackgroundNeedsAttentionStatus": {
+    "placeholders": {
+      "summary": {}
+    }
+  },
+  "agentBackgroundNeedsAttentionStatus": "Требует внимания - {summary}",
+  "settings": "Настройки",
+  "languageSettings": "Язык",
+  "languageSettingsDesc": "Изменить язык интерфейса приложения",
+  "noPendingActionsToast": "Нет ожидающих действий",
+  "knowledgeNewDiscovery": "Новое открытие в знаниях",
+  "@discoveredNewInsightsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "discoveredNewInsightsCount": "Найдено новых инсайтов: {count}",
+  "@updatedExistingInsightsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "updatedExistingInsightsCount": "Обновлено существующих инсайтов: {count}",
+  "sectionNewInsights": "Новые инсайты",
+  "sectionUpdatedInsights": "Обновленные инсайты",
+  "unnamedInsight": "Инсайт без названия",
+  "copiedToClipboard": "Скопировано в буфер обмена",
+  "copy": "Копировать",
+  "selectedLocation": "Выбранное место",
+  "confirmLocationName": "Подтвердите название места",
+  "confirmLocationNameHint": "Название можно изменить (координаты останутся прежними)",
+  "nameLabel": "Название",
+  "inputPlaceNameHint": "Введите название места...",
+  "@currentCoordinates": {
+    "placeholders": {
+      "lat": {},
+      "lng": {}
+    }
+  },
+  "currentCoordinates": "Координаты: {lat}, {lng}",
+  "confirmLocation": "Подтвердить место",
+  "welcomeToColor": "Добро пожаловать в C.O.L.O.R.",
+  "createUserIdToStart": "Создайте профиль",
+  "userIdLabel": "Ваше имя / никнейм",
+  "userIdHint": "Введите имя или никнейм",
+  "pleaseEnterUserId": "Введите имя",
+  "userIdMaxLength": "Имя не должно превышать 50 символов",
+  "startUsing": "Продолжить",
+  "userIdTip": "Это будет использоваться для персонализации опыта.",
+  "setupModelConfigTitle": "Настройте AI-модель",
+  "setupModelConfigSubtitle": "C.O.L.O.R. нужна frontier AI-модель, чтобы организовывать записи, анализировать изображения и генерировать инсайты. Выберите один способ подключения.",
+  "setupModelConfigComplete": "Готово и перейти",
+  "aiService": "Сервис моделей C.O.L.O.R.",
+  "aiModelHubTitle": "AI-модели и сервисы",
+  "aiModelHubSubtitle": "Выберите официальный сервис C.O.L.O.R. или подключите своего провайдера. Расширенная маршрутизация моделей останется доступной при необходимости.",
+  "aiSetupCurrentStatusTitle": "Текущая настройка",
+  "aiSetupStatusNotConfiguredTitle": "AI-сервис не настроен",
+  "aiSetupStatusNotConfiguredDescription": "Выберите один способ подключения, чтобы включить AI-организацию записей, медиа и инсайтов.",
+  "aiSetupStatusColorTitle": "Используется официальный сервис C.O.L.O.R.",
+  "aiSetupStatusColorDescription": "C.O.L.O.R. будет использовать официальное подключение и API-учетные данные, управляемые вашим аккаунтом C.O.L.O.R..",
+  "aiSetupStatusCustomTitle": "Используются настройки своего провайдера",
+  "aiSetupStatusCustomDescription": "C.O.L.O.R. будет использовать настроенные учетные данные провайдера и выбранные роли моделей.",
+  "aiSetupChooseConnectionTitle": "Выберите способ подключения",
+  "aiSetupChooseConnectionDescription": "Начните с варианта, который соответствует тому, как C.O.L.O.R. должен получать доступ к AI-моделям.",
+  "aiSetupOfficialRouteDescription": "Войдите в C.O.L.O.R., чтобы использовать официальный ИИ-сервис.",
+  "aiSetupCustomRouteDescription": "Добавьте своего провайдера и API-ключ.",
+  "aiSetupCustomPageTitle": "Свой AI-сервис",
+  "aiSetupCustomPageSubtitle": "Сначала настройте учетные данные провайдера, затем выберите модель, которую должен использовать C.O.L.O.R..",
+  "aiSetupProviderCredentialsTitle": "Провайдеры и API-ключи",
+  "aiSetupProviderCredentialsDescription": "Добавьте или измените OpenAI, Anthropic, DeepSeek, Gemini, OpenRouter, Ollama или другого совместимого провайдера.",
+  "modelRolesTitle": "Выберите основную модель",
+  "modelRolesDescription": "Super Agent использует одну модель для текстового и графического ввода. Расширенные переопределения агентов доступны ниже.",
+  "textModelRoleTitle": "Основная модель",
+  "textModelRoleDescription": "Используется Super Agent для текста, изображений, карточек, знаний, инсайтов, чата, комментариев и памяти.",
+  "modelConnectionsTitle": "Провайдеры моделей и API-ключи",
+  "modelConnectionsDescription": "Подключите официальный сервис C.O.L.O.R. или добавьте учетные данные своего провайдера.",
+  "relatedAiCapabilitiesTitle": "Расширенные и связанные возможности",
+  "relatedAiCapabilitiesDescription": "Настройте назначения агентов, провайдера геолокации и поведение распознавания речи.",
+  "aiSetupServiceCapabilitiesTitle": "Возможности сервиса",
+  "aiSetupServiceCapabilitiesDescription": "Выберите провайдеров, которых C.O.L.O.R. использует для смежных AI-возможностей, например речи и обратного геокодирования.",
+  "aiSetupAdvancedCustomizationTitle": "Расширенная маршрутизация моделей",
+  "aiSetupAdvancedCustomizationDescription": "Для опытных пользователей, которым нужно, чтобы разные агенты использовали разных провайдеров или конфигурации моделей.",
+  "locationProviderSettings": "Провайдер геолокации",
+  "speechProviderSettings": "Распознавание речи",
+  "advancedAgentModelAssignments": "Назначения моделей агентам",
+  "openAdvancedAgentModelAssignments": "Переопределить отдельных агентов",
+  "noConfiguredModelOptions": "Добавьте провайдера или API-ключ перед выбором ролей моделей.",
+  "modelSlotUpdated": "Роль модели обновлена",
+  "aiServiceColorRouteTitle": "Подключиться через C.O.L.O.R.",
+  "aiServiceLongDescription": "C.O.L.O.R. использует многоагентную систему, чтобы организовывать жизненные записи, заметки знаний и социальный контекст, находить более глубокие инсайты и обеспечивать AI-компаньона с постоянной памятью. Ваши данные хранятся как обычный текст Markdown, сохраняя свободу и переносимость данных.",
+  "aiServiceCustomApiRouteTitle": "У меня есть API-ключ",
+  "aiServiceCustomModelDescription": "Выберите это сначала, если у вас уже есть API-ключ OpenAI, Anthropic, DeepSeek, Gemini или другого провайдера.",
+  "enableAiService": "Подключить через C.O.L.O.R.",
+  "aiServiceReadyToast": "AI-организация включена",
+  "aiServiceSettingsDescription": "Если у вас нет API-ключа, используйте аккаунт C.O.L.O.R. для подключения к основным сервисам моделей.",
+  "advancedModelConfiguration": "Настроить API-ключ",
+  "skipForNow": "Пропустить сейчас",
+  "clearAuth": "Очистить авторизацию",
+  "authorizing": "Авторизация...",
+  "@authFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "authFailed": "Авторизация не удалась: {error}",
+  "authorized": "Авторизовано",
+  "@authorizedAs": {
+    "placeholders": {
+      "email": {}
+    }
+  },
+  "authorizedAs": "Авторизован как {email}",
+  "authorizedSuccessfully": "Авторизация успешна",
+  "reAuthorize": "Повторная авторизация",
+  "authorizeWithOpenAi": "Авторизовать через OpenAI",
+  "authorizeWithGoogle": "Авторизовать через Google",
+  "config": "Конфигурация",
+  "calendar": "Календарь",
+  "reminders": "Напоминания",
+  "writeToSystemFailed": "Не удалось записать в систему",
+  "@permissionRequired": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "permissionRequired": "Требуется разрешение: {name}",
+  "@permissionRationale": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "permissionRationale": "Разрешите приложению доступ к {name} в Настройках, чтобы мы могли создать это для вас.",
+  "goToSettings": "Перейти в настройки",
+  "unknownAction": "Неизвестное действие",
+  "discoveredCalendarEvent": "Найдено событие календаря",
+  "discoveredReminder": "Найдено напоминание",
+  "addToCalendar": "Добавить в календарь",
+  "addToReminders": "Добавить в напоминания",
+  "systemActionPendingExplanation": "Ещё не добавлено. Нажмите ниже, чтобы запросить разрешение и добавить на устройство.",
+  "@addedToSuccess": {
+    "placeholders": {
+      "target": {}
+    }
+  },
+  "addedToSuccess": "Успешно добавлено в {target}",
+  "ignore": "Игнорировать",
+  "confirmDelete": "Подтвердить удаление",
+  "confirmDeleteSessionMessage": "Удалить этот разговор? Это действие нельзя отменить.",
+  "delete": "Удалить",
+  "deleteSuccess": "Успешно удалено",
+  "@deleteFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "deleteFailed": "Удаление не удалось: {error}",
+  "daysAgo": "{count} дн. назад",
+  "chatHistory": "История чатов",
+  "enterFullScreenTooltip": "Открыть на весь экран",
+  "exitFullScreenTooltip": "Выйти из полноэкранного режима",
+  "noConversations": "Нет разговоров",
+  "@loadSessionListFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "loadSessionListFailed": "Не удалось загрузить список сессий: {error}",
+  "@yesterdayAt": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "yesterdayAt": "Вчера {time}",
+  "newChat": "Новый чат",
+  "@messageCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "messageCount": "Сообщений: {count}",
+  "organize": "Организовать",
+  "pkmCategoryProject": "Проект",
+  "pkmCategoryProjectSubtitle": "Краткосрочное · Цели · Дедлайны",
+  "pkmCategoryArea": "Область",
+  "pkmCategoryAreaSubtitle": "Долгосрочное · Ответственность · Стандарты",
+  "pkmCategoryResource": "Ресурс",
+  "pkmCategoryResourceSubtitle": "Интересы · Вдохновение · Запас",
+  "pkmCategoryArchive": "Архив",
+  "pkmCategoryArchiveSubtitle": "Готово · Неактивно · Справка",
+  "recentChanges": "Недавние изменения",
+  "noRecentChangesInThreeDays": "За последние 3 дня изменений нет",
+  "unpinned": "Не закреплено",
+  "pinnedStyle": "Стиль закреплен",
+  "@operationFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "operationFailed": "Операция не удалась: {error}",
+  "refreshingInsightData": "Обновление данных инсайтов, это может занять немного времени...",
+  "@refreshFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "refreshFailed": "Обновление не удалось: {error}",
+  "sortUpdated": "Порядок сортировки обновлен",
+  "@sortSaveFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "sortSaveFailed": "Не удалось сохранить сортировку: {error}",
+  "insightCardDeleted": "Карточка инсайта удалена",
+  "@deleteFailedShort": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "deleteFailedShort": "Удаление не удалось: {error}",
+  "knowledgeInsight": "Инсайт знаний",
+  "completeSort": "Завершить сортировку",
+  "noKnowledgeInsight": "Нет инсайтов знаний",
+  "@insightProcessingBacklogMessage": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "insightProcessingBacklogMessage": "Фоновые задачи все еще обрабатываются: {count}.",
+  "insightUnavailableMessage": "Этот инсайт еще генерируется или был обновлен. Обновите инсайты и повторите позже.",
+  "artifactOpen": "Открыть",
+  "updating": "Обновление...",
+  "update": "Обновить",
+  "enabled": "Включено",
+  "disabled": "Отключено",
+  "appLockCooldown": "Слишком много попыток. Повторите через {seconds} с",
+  "appLockOn": "Блокировка приложения включена",
+  "appLockOff": "Блокировка приложения отключена",
+  "enableAppLockFirst": "Сначала включите блокировку приложения",
+  "enterFourDigitPassword": "Введите 4-значный пароль",
+  "passwordSetAndLockOn": "Пароль задан, блокировка приложения включена",
+  "appLockSettings": "Настройки блокировки приложения",
+  "enableAppLock": "Включить блокировку приложения",
+  "enableAppLockSubtitle": "Пароль требуется при запуске приложения",
+  "enableBiometrics": "Включить биометрию",
+  "biometricsSubtitle": "Использовать Face ID или Touch ID для разблокировки",
+  "changePassword": "Изменить пароль",
+  "setFourDigitPassword": "Задать 4-значный пароль",
+  "reenterPasswordToConfirm": "Введите пароль еще раз для подтверждения",
+  "passwordMismatch": "Пароли не совпадают. Повторите попытку.",
+  "@confirmDeleteCharacter": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "confirmDeleteCharacter": "Удалить персонажа \"{name}\"? Это действие нельзя отменить.",
+  "configureAiCharacter": "Настроить AI-персонажа",
+  "addCharacter": "Добавить персонажа",
+  "addCharacterSubtitle": "Выберите AI-персонажей для вашей команды инсайтов. Они будут анализировать данные вашей жизни с разных углов.",
+  "noCharacters": "Нет персонажей",
+  "@loadCharacterFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "loadCharacterFailed": "Не удалось загрузить персонажей: {error}",
+  "noTags": "Нет тегов",
+  "createSuccess": "Успешно создано",
+  "updateSuccess": "Успешно обновлено",
+  "@saveFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "saveFailed": "Сохранение не удалось: {error}",
+  "newCharacter": "Новый персонаж",
+  "editCharacter": "Редактировать персонажа",
+  "save": "Сохранить",
+  "characterName": "Имя персонажа",
+  "characterNameHint": "Дайте персонажу имя",
+  "pleaseEnterCharacterName": "Введите имя персонажа",
+  "tagsLabel": "Теги",
+  "tagsHint": "например wisdom, recognition, macro\\nРазделяйте несколько тегов запятыми",
+  "characterPersonaLabel": "Персона персонажа",
+  "characterPersonaHint": "Включите персону, руководство по стилю, пример диалога, фильтры знаний и т. д.\\nИспользуйте ## для заголовков разделов.",
+  "pleaseEnterCharacterPersona": "Введите персону персонажа",
+  "@permissionRequestError": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "permissionRequestError": "Ошибка запроса разрешения: {error}",
+  "permissionRequiredTitle": "Требуется разрешение",
+  "permissionPermanentlyDeniedMessage": "Вы навсегда запретили это разрешение или оно требуется системой. Включите его в системных настройках.",
+  "getting": "Получение...",
+  "unauthorized": "Не авторизовано",
+  "authorizedGoToSettings": "Авторизовано. Перейдите в системные настройки, чтобы изменить.",
+  "location": "Геолокация",
+  "locationPermissionReason": "Для записи мест и функций, связанных с локацией",
+  "photos": "Фото",
+  "photosPermissionReason": "Для выбора фото, сохранения сгенерированных изображений и т. д.",
+  "camera": "Камера",
+  "cameraPermissionReason": "Для съемки фото и видео",
+  "microphone": "Микрофон",
+  "microphonePermissionReason": "Для распознавания речи, записи и т. д.",
+  "calendarPermissionReason": "Для записи расписания и чтения событий календаря",
+  "remindersPermissionReason": "Для записи и чтения ваших напоминаний",
+  "fitnessAndMotion": "Фитнес и движение",
+  "fitnessPermissionReason": "Для записи данных здоровья и движения",
+  "notification": "Уведомления",
+  "notificationPermissionReason": "Для отправки расписаний и важных напоминаний",
+  "colorAgentNotificationPermissionTitle": "Оставить C.O.L.O.R. Agent работать в фоне",
+  "colorAgentNotificationPermissionMessage": "C.O.L.O.R. Agent работает локально на вашем устройстве. Уведомления позволяют C.O.L.O.R. показывать прогресс и продолжать обработку после выхода из приложения или выключения экрана. Если уведомления отключены, держите C.O.L.O.R. открытым на переднем плане до завершения задачи.",
+  "loadDetailFailedRetryShort": "Не удалось загрузить детали, повторите позже.",
+  "total": "Всего",
+  "estimatedCost": "Примерная стоимость",
+  "byAgent": "По агентам",
+  "timeUpdated": "Время обновлено",
+  "@updateFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "updateFailed": "Обновление не удалось: {error}",
+  "locationUpdated": "Локация обновлена",
+  "confirmDeleteCardMessage": "Удалить эту карточку? Это действие нельзя отменить.",
+  "cardDetailNotFound": "Детали карточки не найдены",
+  "saySomething": "Напишите что-нибудь...",
+  "relatedMemories": "Связанные воспоминания",
+  "viewMore": "Показать еще",
+  "relatedRecords": "Связанные записи",
+  "reply": "Ответить",
+  "replySent": "Ответ отправлен",
+  "insightTemplateGalleryTitle": "Шаблоны карточек инсайтов",
+  "timelineTemplateGalleryTitle": "Шаблоны карточек ленты",
+  "categoryTextual": "Текстовые",
+  "timelineFilterAll": "ВСЕ",
+  "insights": "Инсайты",
+  "memoryTitle": "Память",
+  "longTermProfile": "Долгосрочный профиль",
+  "recentBuffer": "Недавний буфер",
+  "@errorLoadingMemory": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "errorLoadingMemory": "Ошибка загрузки памяти: {error}",
+  "agentConfiguration": "Конфигурация агента",
+  "resetToDefaults": "Сбросить к умолчаниям",
+  "resetAllAgentConfigurationsTitle": "Сбросить все конфигурации агентов",
+  "resetAllAgentConfigurationsMessage": "Вы уверены, что хотите сбросить все конфигурации агентов к значениям по умолчанию? Это действие нельзя отменить.",
+  "resetButton": "Сбросить",
+  "@loadDataFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "loadDataFailed": "Не удалось загрузить данные: {error}",
+  "@saveConfigFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "saveConfigFailed": "Не удалось сохранить конфигурацию: {error}",
+  "selectLlmClient": "Выберите LLM Client:",
+  "agentConfigurationsReset": "Конфигурации агентов сброшены",
+  "@resetFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "resetFailed": "Сброс не удался: {error}",
+  "modelConfiguration": "Конфигурация модели",
+  "resetAllConfigurationsTitle": "Сбросить все конфигурации",
+  "resetAllModelConfigurationsMessage": "Вы уверены, что хотите сбросить все конфигурации моделей к значениям по умолчанию? Это действие нельзя отменить.",
+  "modelConfigurationsReset": "Конфигурации моделей сброшены",
+  "cannotDeleteDefaultConfiguration": "Нельзя удалить конфигурацию по умолчанию",
+  "cannotDeleteConfigurationTitle": "Нельзя удалить конфигурацию",
+  "@configUsedByAgentsMessage": {
+    "placeholders": {
+      "agentList": {}
+    }
+  },
+  "configUsedByAgentsMessage": "Эта конфигурация сейчас используется следующими агентами:\\n\\n{agentList}\\n\\nПеред удалением переназначьте этих агентов.",
+  "ok": "OK",
+  "deleteConfigurationTitle": "Удалить конфигурацию",
+  "@confirmDeleteConfigMessage": {
+    "placeholders": {
+      "key": {}
+    }
+  },
+  "confirmDeleteConfigMessage": "Вы уверены, что хотите удалить \"{key}\"?",
+  "defaultLabel": "По умолчанию",
+  "setAsDefault": "Сделать по умолчанию",
+  "invalidJsonInExtraField": "Недопустимый JSON в поле Extra",
+  "keyAlreadyExists": "Ключ уже существует",
+  "resetConfigurationTitle": "Сбросить конфигурацию",
+  "resetConfigurationMessage": "Сбросить эту конфигурацию к начальным значениям по умолчанию? Текущие изменения будут потеряны.",
+  "configurationResetPressSave": "Конфигурация сброшена. Нажмите Сохранить, чтобы применить.",
+  "addConfiguration": "Добавить конфигурацию",
+  "editConfiguration": "Редактировать конфигурацию",
+  "duplicateConfiguration": "Дублировать конфигурацию",
+  "duplicate": "Дублировать",
+  "keyIdLabel": "ID конфигурации",
+  "keyIdHelper": "Назовите эту настройку, например deepseek или work-gpt.",
+  "required": "Обязательно",
+  "clientLabel": "Провайдер модели",
+  "providerGroupOpenAi": "OpenAI",
+  "providerGroupAnthropic": "Anthropic",
+  "providerGroupGoogle": "Google",
+  "providerGroupOthers": "Популярные",
+  "providerOpenAiApiKey": "API-ключ",
+  "providerOpenAiResponses": "API-ключ (Responses)",
+  "providerChatGptOauth": "ChatGPT Pro/Plus",
+  "providerClaudeApiKey": "API-ключ",
+  "providerBedrockSecret": "Bedrock Secret",
+  "providerGemini": "Gemini",
+  "providerGeminiOauth": "Gemini (Google OAuth)",
+  "providerKimi": "Kimi (Moonshot)",
+  "providerQwen": "Aliyun",
+  "providerSeed": "Volcengine",
+  "providerZhipu": "Zhipu GLM",
+  "providerDeepSeek": "DeepSeek",
+  "providerMinimax": "MiniMax",
+  "providerOpenRouter": "OpenRouter",
+  "providerOllama": "Ollama (локально)",
+  "providerMimo": "Xiaomi MIMO",
+  "providerColor": "Прокси-сервис C.O.L.O.R.",
+  "providerCustom": "Custom Model API",
+  "providerGroupCustom": "Custom",
+  "customProviderBaseUrlHelper": "OpenAI-compatible API endpoint, e.g. https://api.example.com/v1",
+  "customProviderBaseUrlInvalid": "Enter a valid http(s) URL",
+  "colorSignIn": "Войти",
+  "colorCreateAccount": "Создать аккаунт",
+  "colorUsername": "Имя пользователя",
+  "colorPassword": "Пароль",
+  "colorCreateAccountLink": "Создать аккаунт",
+  "colorSignInLink": "Уже есть аккаунт? Войти",
+  "colorTopUp": "Пополните баланс, чтобы начать использовать C.O.L.O.R. AI",
+  "colorTopUpSuccess": "Пополнение успешно!",
+  "colorFillAllFields": "Заполните все поля",
+  "colorUsernameTooShort": "Имя пользователя должно быть не короче 6 символов",
+  "colorAuthFailed": "Аутентификация не удалась",
+  "colorPaymentFailed": "Не удалось создать платеж",
+  "colorLogout": "Выйти",
+  "colorTopUpButton": "Пополнить",
+  "colorTopUpChooseAmount": "Выберите сумму",
+  "colorTopUpEstimatedRecords": "Около {range} записей",
+  "@colorTopUpEstimatedRecords": {
+    "placeholders": {
+      "range": {}
+    }
+  },
+  "colorTopUpPlanStarter": "Стартовый",
+  "colorTopUpPlanEveryday": "На каждый день",
+  "colorTopUpPlanHighVolume": "Большой объем",
+  "colorTopUpPlanCustom": "Свои кредиты",
+  "colorTopUpPlanStarterSubtitle": "Подходит, чтобы попробовать C.O.L.O.R. AI",
+  "colorTopUpPlanEverydaySubtitle": "Подходит для регулярной организации",
+  "colorTopUpPlanHighVolumeSubtitle": "Подходит для больших пакетов",
+  "colorTopUpPlanCustomSubtitle": "Введите USD 1-10 000",
+  "colorTopUpCustomEstimate": "Оценка основана на введенной сумме",
+  "colorCustomAmount": "Своя сумма",
+  "colorViewHistory": "История использования",
+  "colorBalanceLabel": "Баланс: {amount}",
+  "@colorBalanceLabel": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "colorConfirmPassword": "Подтвердите пароль",
+  "colorPasswordMismatch": "Пароли не совпадают",
+  "colorPayAmount": "Пополнить на {amount}",
+  "@colorPayAmount": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "modelIdLabel": "Модель",
+  "modelIdHelper": "например gemini-3.1-pro-preview, gpt-4o",
+  "fetchingModels": "Получение моделей...",
+  "fetchModelsButton": "Получить модели",
+  "enterApiKeyFirst": "Сначала введите API Key, чтобы получить модели",
+  "apiKeyLabel": "API-ключ",
+  "baseUrlLabel": "Конечная точка API",
+  "advancedSettings": "Расширенные настройки",
+  "testConnectionSuccess": "Подключение успешно",
+  "testConnectionFailed": "Подключение не удалось",
+  "testTypeText": "Текст",
+  "testTypeVision": "Зрение",
+  "testButton": "Тест",
+  "testing": "Тестирование...",
+  "proxyUrlOptional": "Proxy URL (необязательно)",
+  "proxyUrlHelper": "например http://127.0.0.1:7890",
+  "temperatureLabel": "Температура",
+  "topPLabel": "Top P",
+  "maxTokensLabel": "Макс. токенов",
+  "extraParamsJson": "Доп. параметры (JSON)",
+  "invalidJson": "Недопустимый JSON",
+  "warning": "Неполная настройка",
+  "invalidConfigurationWarning": "Конфигурация еще не завершена (например, отсутствует API Key или Model ID). Вы все равно можете сохранить ее и настроить позже. Продолжить?",
+  "invalidModelConfigDetailed": "AI Agent \"{agentId}\" нужна действительная конфигурация модели (ключ: \"{configKey}\") для работы. Проверьте настройки модели.",
+  "invalidModelConfigPlain": "Можно продолжать записи без ИИ. Включите ИИ, когда захотите, чтобы он упорядочивал и кратко пересказывал сохранённое.",
+  "keepRecording": "Продолжить запись",
+  "turnOnAi": "Включить ИИ",
+  "discardChangesTitle": "Покинуть эту страницу?",
+  "discardChangesMessage": "Если вы внесли изменения, сохраните их перед выходом.",
+  "discardButton": "Отбросить",
+  "chooseLanguage": "Выбрать язык",
+  "chooseAvatar": "Выбрать аватар",
+  "configureNow": "Настроить сейчас",
+  "modelNotConfiguredBanner": "AI-модель еще не настроена. Настройте ее, чтобы открыть все функции.",
+  "modelNotConfiguredSubmitHint": "Настройте AI-модель перед публикацией",
+  "processingStatus": "Обработка",
+  "waitingForNetworkStatus": "Ожидание сети",
+  "failedStatus": "Сбой",
+  "failureReason": "Причина сбоя",
+  "unknownError": "Произошла неизвестная ошибка",
+  "enableFitness": "Включить фитнес",
+  "fitnessBannerMessage": "Разрешите доступ к фитнесу, чтобы отслеживать здоровье и активность.",
+  "fitnessDismissTitle": "Пропустить доступ к фитнесу?",
+  "fitnessDismissMessage": "Без разрешения фитнеса приложение не сможет автоматически собирать данные здоровья для инсайтов и автозаписи.",
+  "skipAnyway": "Все равно пропустить",
+  "proModelHint": "Эта модель требует подписку ChatGPT Pro/Plus.",
+  "searchKnowledgeBase": "Поиск в базе знаний...",
+  "searchKnowledgeHint": "Введите ключевое слово для поиска по именам файлов или содержимому",
+  "@noSearchResults": {
+    "placeholders": {
+      "query": {}
+    }
+  },
+  "noSearchResults": "Нет результатов для \"{query}\"",
+  "onlyMarkdownPreview": "Поддерживается только предпросмотр Markdown",
+  "backupAndRestore": "Резервное копирование и восстановление",
+  "createBackup": "Создать резервную копию",
+  "restoreBackup": "Восстановить резервную копию",
+  "backupDescription": "Упакуйте все ваши данные (карточки, базу знаний, инсайты, настройки) в файл .color. Сохраните его в iCloud Drive, Google Drive или любое место через share sheet.",
+  "restoreDescription": "Выберите файл резервной копии .color для восстановления всех данных. Это перезапишет текущие данные.",
+  "selectBackupFile": "Выбрать файл резервной копии",
+  "estimatedSize": "Примерный размер",
+  "backupComplete": "Резервная копия создана",
+  "@backupFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "backupFailed": "Резервное копирование не удалось: {error}",
+  "confirmRestore": "Подтвердить восстановление",
+  "confirmRestoreMessage": "Восстановление перезапишет все текущие данные, включая карточки, базу знаний, инсайты и настройки. Это нельзя отменить. Продолжить?",
+  "restoreComplete": "Восстановление завершено",
+  "restoreAppliedHint": "Данные восстановлены и перезагружены.",
+  "restoreRestartHint": "Данные восстановлены. Перезапустите приложение, чтобы все изменения вступили в силу.",
+  "@restoreFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "restoreFailed": "Восстановление не удалось: {error}",
+  "invalidBackupFile": "Недопустимый файл резервной копии. Выберите файл .color.",
+  "automaticBackup": "Автоматическое резервное копирование",
+  "autoBackupDescription": "Когда включено, C.O.L.O.R. создает не более одного локального снимка в день после запуска или возвращения на передний план.",
+  "backupSensitiveSettingsHint": "Ключи API, токены входа и блокировка приложения по умолчанию не включаются.",
+  "backupIncludeAiConfigTitle": "Включать настройки ИИ в резервные копии",
+  "backupIncludeAiConfigSubtitle": "При включении настройки моделей и ключи API записываются в резервную копию в открытом виде и восстанавливаются вместе с ней. Храните копии только в надежном месте.",
+  "backupLocation": "Место",
+  "backupLocationDetails": "Сведения о месте",
+  "backupLocationSummary": "Показано в приложении",
+  "backupLocationFullPath": "Полный путь",
+  "backupLocationUri": "URI доступа к папке",
+  "copyBackupLocationPath": "Копировать путь",
+  "backupLocationCopied": "Место резервной копии скопировано",
+  "androidBackupLocationSelected": "Выбранная папка: {folderName}",
+  "@androidBackupLocationSelected": {
+    "placeholders": {
+      "folderName": {}
+    }
+  },
+  "iosICloudBackupLocation": "iCloud Drive > C.O.L.O.R. > Backups",
+  "iosAppDocumentsBackupLocation": "Files > On My iPhone > C.O.L.O.R. > Backups",
+  "autoBackupStatus": "Статус",
+  "noAutoBackupYet": "Автоматических резервных копий пока нет",
+  "@lastBackupAt": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "lastBackupAt": "Последняя копия: {time}",
+  "autoBackupRetention": "Хранение",
+  "@autoBackupRetentionDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "autoBackupRetentionDays": "{days} дн.",
+  "autoBackupRetentionForever": "Хранить всегда",
+  "autoBackupMaxSize": "Лимит хранилища",
+  "@autoBackupRetentionLimitHint": {
+    "placeholders": {
+      "size": {}
+    }
+  },
+  "autoBackupRetentionLimitHint": "Автоматическая очистка удерживает автоматические снимки в пределах {size}. Снимки безопасности и ручные экспорты хранятся отдельно.",
+  "createSnapshotNow": "Создать копию сейчас",
+  "backupLocationMenu": "Изменить место",
+  "defaultBackupLocation": "Папка резервных копий по умолчанию",
+  "defaultBackupLocationAndroidDesc": "Использовать внешнюю папку файлов C.O.L.O.R., специфичную для приложения. Разрешение на хранилище не нужно.",
+  "chooseBackupLocation": "Выбрать папку резервных копий",
+  "chooseBackupLocationAndroidDesc": "Выберите папку системным выборщиком Android и предоставьте C.O.L.O.R. постоянный доступ.",
+  "storedBackups": "Сохраненные резервные копии",
+  "noStoredBackups": "Автоматические копии появятся здесь после первого снимка.",
+  "backupTypeAutoSnapshot": "Автоматический снимок",
+  "backupTypeSafetySnapshot": "Снимок безопасности",
+  "backupTypeManualBackup": "Ручная резервная копия",
+  "refresh": "Обновить",
+  "restoreThisBackup": "Восстановить эту копию",
+  "deleteThisBackup": "Удалить эту копию",
+  "confirmDeleteBackup": "Удалить резервную копию?",
+  "@confirmDeleteBackupMessage": {
+    "placeholders": {
+      "fileName": {}
+    }
+  },
+  "confirmDeleteBackupMessage": "Удалить {fileName}? Это удалит сохраненный файл резервной копии, и действие нельзя отменить.",
+  "@backupDeleted": {
+    "placeholders": {
+      "fileName": {}
+    }
+  },
+  "backupDeleted": "Резервная копия удалена: {fileName}",
+  "@backupDeleteFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "backupDeleteFailed": "Не удалось удалить резервную копию: {error}",
+  "creatingSafetySnapshot": "Создание снимка безопасности...",
+  "@autoBackupCreated": {
+    "placeholders": {
+      "fileName": {}
+    }
+  },
+  "autoBackupCreated": "Снимок создан: {fileName}",
+  "@backupLocationFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "backupLocationFailed": "Не удалось обновить место резервной копии: {error}",
+  "backupImportCreatedAt": "Создано",
+  "backupImportSourceVersion": "Версия источника",
+  "backupImportFlavor": "Сборка",
+  "backupLegacyFormat": "Старая резервная копия (без manifest)",
+  "restoreInProgress": "Восстановление резервной копии...",
+  "dataStorage": "Хранилище данных",
+  "dataStorageDescriptionAndroid": "Выберите свою папку для хранения workspace. Данные сохраняются при переустановке приложения.",
+  "dataStorageDescriptionIOS": "Включите iCloud, чтобы синхронизировать workspace между устройствами и сохранить данные при переустановке приложения.",
+  "storageLocationApp": "Хранилище приложения",
+  "storageLocationAppDesc": "Данные хранятся внутри приложения и будут удалены при его удалении.",
+  "storageLocationCustom": "Хранилище устройства (своя папка)",
+  "storageLocationCustomDesc": "Храните данные в выбранной вами папке. Данные сохранятся после переустановки, если папка останется.",
+  "storageLocationICloud": "Хранить в iCloud",
+  "storageLocationICloudDesc": "Синхронизируйте workspace между устройствами Apple. Данные сохранятся после переустановки.",
+  "storageLocationCurrent": "Сейчас: {location}",
+  "icloudRequiresCapability": "Войдите в iCloud и включите iCloud Drive, чтобы использовать хранилище iCloud.",
+  "loadingFromICloud": "Восстановление данных из iCloud…",
+  "switchingToICloud": "Переключение на хранилище iCloud…",
+  "switchingStorage": "Переключение хранилища…",
+  "customFolderAccessDenied": "Не удается читать или писать в эту папку. Предоставьте разрешение на хранилище или выберите другое место.",
+  "@storageLocationCurrent": {
+    "placeholders": {
+      "location": {}
+    }
+  },
+  "configured": "Настроено",
+  "apiKeyNotSet": "API Key не задан — нажмите, чтобы настроить",
+  "bottomNavTimeline": "Лента",
+  "bottomNavLibrary": "Библиотека",
+  "aiGeneratedLabel": "Сгенерировано AI",
+  "@sourceTraceWithCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "sourceTraceWithCount": "СЛЕД ИСТОЧНИКОВ ({count})",
+  "deleteAccount": "Удалить аккаунт",
+  "deleteAccountDesc": "Навсегда удалить все локальные данные и сбросить приложение.",
+  "deleteAccountConfirmTitle": "Удалить аккаунт?",
+  "deleteAccountConfirmMessage": "Это навсегда удалит все ваши данные, включая карточки ленты, базу знаний, записи и настройки. Это действие нельзя отменить.",
+  "deleteAccountTypeName": "Введите \"{name}\" для подтверждения",
+  "@deleteAccountTypeName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "deleteAccountTypeHint": "Введите имя пользователя для подтверждения",
+  "llmConsentTitle": "Согласие на передачу данных",
+  "llmConsentMessage": "Чтобы включить AI-функции, C.O.L.O.R. должен отправлять ваши данные в {provider} для обработки. Это включает:\\n\\n• Введенный вами текст (заметки, расшифровки голоса)\\n• Метаданные фото и извлеченный текст (OCR)\\n• Сводки здоровья и фитнеса\\n• Содержимое карточек ленты\\n\\nВаши данные отправляются напрямую с вашего устройства в {provider}. C.O.L.O.R. не хранит и не передает ваши данные через какой-либо другой сервер.\\n\\nОзнакомьтесь с политикой конфиденциальности {provider}, чтобы узнать, как они обрабатывают ваши данные.\\n\\nВы согласны отправлять ваши данные в {provider} для AI-обработки?",
+  "@llmConsentMessage": {
+    "placeholders": {
+      "provider": {}
+    }
+  },
+  "llmConsentAgree": "Согласен",
+  "llmConsentDecline": "Отклонить",
+  "customAgents": "Пользовательские агенты",
+  "noCustomAgents": "Пользовательские агенты не настроены.",
+  "deleteAgent": "Удалить агента",
+  "deleteAgentConfirm": "Удалить пользовательского агента \"{name}\"?",
+  "@deleteAgentConfirm": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "deleted": "Удалено",
+  "saved": "Сохранено",
+  "newAgent": "Новый агент",
+  "editAgent": "Редактировать агента",
+  "agentName": "Имя агента",
+  "agentNameHint": "my-custom-agent",
+  "agentNameRequired": "Обязательно",
+  "agentNameInvalid": "Только буквы, цифры и дефисы",
+  "agentNameExists": "Имя уже существует",
+  "hostAgentType": "Тип host-агента",
+  "skillDirectory": "Каталог skill",
+  "skillDirInvalid": "Должен быть относительным путем (без начального / или ..)",
+  "workingDirectory": "Рабочий каталог (необязательно)",
+  "workingDirectoryHint": "Оставьте пустым для workspace по умолчанию",
+  "llmConfig": "Конфигурация LLM",
+  "eventType": "Тип события",
+  "executionMode": "Режим выполнения",
+  "executionModeAsync": "Async",
+  "executionModeSync": "Sync",
+  "dependsOn": "Зависит от",
+  "dependsOnHint": "Выберите зависимости",
+  "priority": "Приоритет",
+  "maxRetries": "Макс. повторов",
+  "systemPromptLabel": "System Prompt (необязательно)",
+  "systemPromptHint": "Дополнительные инструкции, добавляемые к промпту host-агента",
+  "eventSerializer": "Сериализатор событий",
+  "eventSerializerDefault": "По умолчанию (XML)",
+  "enabledLabel": "Включено",
+  "skillsManagement": "Управление skills",
+  "skillsManagementEmpty": "Skills пока нет",
+  "downloadSkill": "Скачать skill",
+  "downloadFile": "Скачать файл",
+  "downloading": "Загрузка...",
+  "downloadSuccess": "Skill успешно скачан",
+  "downloadFailed": "Загрузка не удалась: {error}",
+  "@downloadFailed": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "deleteConfirm": "Подтвердить удаление",
+  "deleteConfirmMessage": "Вы уверены, что хотите удалить \"{name}\"?",
+  "@deleteConfirmMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "invalidUrl": "Введите действительный URL",
+  "urlHint": "https://example.com/skill.zip",
+  "newFolder": "Новая папка",
+  "newFile": "Новый файл",
+  "folderName": "Имя папки",
+  "fileName": "Имя файла",
+  "nameRequired": "Имя обязательно",
+  "nameInvalid": "Имя не может содержать / или ..",
+  "createFailed": "Создание не удалось: {error}",
+  "@createFailed": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "fileContent": "Содержимое файла",
+  "saveSuccess": "Успешно сохранено",
+  "downloadToCurrentDir": "Zip будет распакован в текущий каталог: {dir}",
+  "@downloadToCurrentDir": {
+    "placeholders": {
+      "dir": {
+        "type": "String"
+      }
+    }
+  },
+  "privacyPolicy": "Политика конфиденциальности",
+  "privacyPolicyDesc": "Как C.O.L.O.R. обрабатывает ваши данные",
+  "llmAuthError": "Аутентификация API не удалась. Проверьте конфигурацию LLM в настройках.",
+  "llmBadRequestError": "Запрос был отклонен провайдером LLM. Текущий модель может не поддерживать формат ввода.",
+  "llmRateLimitError": "Превышен лимит API. Повторите позже.",
+  "llmServerError": "Сервис LLM временно недоступен. Повторите позже.",
+  "llmNetworkError": "Сетевое подключение не удалось. Проверьте интернет-соединение.",
+  "llmUnknownError": "При обработке вашего контента произошла непредвиденная ошибка.",
+  "llmErrorDialogTitle": "Обработка не удалась",
+  "goToModelConfig": "Перейти в настройки",
+  "speechModelDownloadTitle": "Скачать модель речи",
+  "speechModelDownloadDesc": "Требуется разовая загрузка модели (~{sizeMB} МБ).\\n\\nПосле загрузки транскрибация полностью выполняется на устройстве.",
+  "@speechModelDownloadDesc": {
+    "placeholders": {
+      "sizeMB": {}
+    }
+  },
+  "speechModelStartDownload": "Начать загрузку",
+  "speechModelChooseSource": "Выберите источник загрузки:",
+  "speechModelChinaMirror": "🇨🇳 China Mirror (быстрее в CN)",
+  "speechModelGithub": "🌐 GitHub (Global)",
+  "speechModelDownloading": "Загрузка модели...",
+  "speechModelConnecting": "Подключение...",
+  "deleteSpeechModel": "Удалить модель речи",
+  "confirmDeleteSpeechModelMessage": "Удалить загруженные файлы локальной модели распознавания речи? Они будут скачаны снова при следующем использовании локального speech-to-text.",
+  "speechModelDeletedSuccess": "Файлы модели речи удалены",
+  "speechModelNotDownloaded": "Загруженные файлы модели речи не найдены",
+  "speechModelDeleteFailed": "Не удалось удалить файлы модели речи: {error}",
+  "@speechModelDeleteFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "speechNoResult": "Речь не обнаружена",
+  "useLocalSpeechToTextTitle": "Использовать локальный speech-to-text",
+  "useLocalSpeechToTextDesc": "Когда включено, аудио транскрибируется на устройстве перед отправкой — полезно для моделей, которые не поддерживают аудиоввод. Когда отключено, исходное аудио отправляется напрямую в модель.",
+  "localSpeechModelTitle": "Речевая модель",
+  "localSpeechModelSenseVoice": "SenseVoice",
+  "localSpeechModelWhisper": "Многоязычная",
+  "localSpeechLanguageTitle": "Язык речи",
+  "localSpeechLanguageAuto": "Авто",
+  "localSpeechLanguageUnsupported": "Эта модель на устройстве не покрывает этот язык. Многоязычная включает немецкий и другие европейские языки. SenseVoice покрывает китайский, английский, японский, корейский и кантонский.",
+  "analyzeVocalToneTitle": "Анализировать тон голоса",
+  "analyzeVocalToneDesc": "По умолчанию выключено. Когда включено, короткая заметка о настроении и энергии добавляется в черновик перед отправкой. Модель на устройстве остается на устройстве. Аудио уходит в настроенную модель только если у модели на устройстве нет метки тона.",
+  "vocalToneLine": "Тон голоса: {mood}, {energy}.",
+  "@vocalToneLine": {
+    "placeholders": {
+      "mood": {
+        "type": "String"
+      },
+      "energy": {
+        "type": "String"
+      }
+    }
+  },
+  "vocalToneMoodHappy": "радостный",
+  "vocalToneMoodSad": "грустный",
+  "vocalToneMoodAngry": "злой",
+  "vocalToneMoodCalm": "спокойный",
+  "vocalToneMoodTense": "напряженный",
+  "vocalToneMoodDispleased": "недовольный",
+  "vocalToneMoodSurprised": "удивленный",
+  "vocalToneMoodLaughter": "смех",
+  "vocalToneMoodCrying": "плач",
+  "vocalToneEnergyLow": "низкая энергия",
+  "vocalToneEnergySteady": "ровная энергия",
+  "vocalToneEnergyHigh": "высокая энергия",
+  "pendingAiProcessingHint": "Настройте AI-модель для обработки",
+  "visionBadge": "Зрение",
+  "notMultimodalHint": "C.O.L.O.R. полагается на мультимодальные возможности модели для анализа медиа. Если ваши записи содержат изображения, убедитесь, что настроенная модель поддерживает ввод изображений.",
+  "defaultModelPrefix": "По умолчанию",
+  "recommendedBadge": "Рекомендуется",
+  "readOnlyBadge": "CHAT",
+  "switchCompanion": "Сменить компаньона",
+  "personaChatInputHint": "Введите сообщение...",
+  "today": "Сегодня",
+  "tomorrow": "Завтра",
+  "yesterday": "Вчера",
+  "showInsightTextTitle": "Показывать комментарий инсайта C.O.L.O.R.",
+  "showInsightTextDesc": "Показывать ли инсайт C.O.L.O.R. как закрепленный комментарий в разделе комментариев деталей карточки.",
+  "enableCharacterAutonomyTitle": "Восприятие и инициатива персонажа",
+  "enableCharacterAutonomyDesc": "Разрешите спутнику запоминать новые записи в фоновом режиме и решать, когда написать вам.",
+  "enableCharacterCommentTitle": "Автокомментарии персонажей",
+  "enableCharacterCommentDesc": "Персонажи автоматически комментируют новые записи.",
+  "maxCommentCharactersTitle": "Макс. персонажей для комментариев",
+  "maxCommentCharactersDesc": "Сколько персонажей могут комментировать каждую запись.",
+  "replyTo": "Ответить {name}",
+  "@replyTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "cdnSignalsComments": "Получен новый ответ",
+  "cdnSignalsInsight": "Сгенерирован новый инсайт",
+  "cdnSignalsBoth": "Новый ответ и инсайт",
+  "untitledCard": "Карточка без названия",
+  "locationContextTitle": "Контекст локации",
+  "locationContextDescription": "Текущий город и район для чата с агентом",
+  "locationContextAttachTitle": "Прикреплять текущую локацию к чату",
+  "locationContextAttachDesc": "Использует GPS устройства и обратное геокодирование, чтобы предоставить агенту контекст города, района и окрестностей.",
+  "reverseGeocodingProvider": "Провайдер обратного геокодирования",
+  "amapProviderName": "Amap",
+  "amapApiKey": "Amap API Key",
+  "amapGcj02Note": "Amap использует координаты GCJ-02. GPS устройства преобразуется перед обратным геокодированием.",
+  "contextGranularity": "Детализация контекста",
+  "granularityCity": "Город",
+  "granularityDistrict": "Район",
+  "granularityNeighborhood": "Окрестности",
+  "granularityStreet": "Улица",
+  "granularityFullAddress": "Кандидат полного адреса",
+  "locationFreshness": "Актуальность локации",
+  "minutesShort": "{minutes} мин.",
+  "@minutesShort": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "oneHour": "1 час",
+  "testCurrentLocation": "Проверить текущую локацию",
+  "locationTestFailed": "Сбой: {error}",
+  "@locationTestFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "locationDebugGps": "GPS",
+  "locationDebugReverseGeocode": "Обратное геокодирование",
+  "locationDebugProvider": "Провайдер",
+  "locationDebugAgentContext": "Контекст агента",
+  "locationDebugSource": "Источник",
+  "locationDebugAddressSummary": "Сводка адреса",
+  "locationDebugFullAddress": "Полный адрес",
+  "locationDebugCoordinates": "Координаты",
+  "locationDebugAccuracy": "Точность",
+  "locationDebugReason": "Причина",
+  "locationDebugOk": "OK",
+  "locationDebugUnavailable": "недоступно",
+  "locationDebugInjected": "внедрено",
+  "locationDebugNotInjected": "не внедрено",
+  "locationStatusUpdatedAt": "Обновлено",
+  "locationStatusSuccessTitle": "Текущая локация готова",
+  "locationStatusSuccessBody": "C.O.L.O.R. может прикрепить эту сводку локации, когда контекст локации уместен.",
+  "locationStatusApproximateTitle": "Только приблизительная локация",
+  "locationStatusApproximateBody": "Точность похожа на уровень города или района. Можно продолжать использовать ее или включить Точную геопозицию в системных настройках для более плотного контекста.",
+  "locationStatusServiceDisabledTitle": "Системная геолокация выключена",
+  "locationStatusServiceDisabledBody": "C.O.L.O.R. использует только GPS устройства и не выводит локацию из сети или IP. На Android откройте настройки Location; на iOS включите Settings > Privacy & Security > Location Services.",
+  "locationStatusPermissionDeniedTitle": "Нужно разрешение на локацию",
+  "locationStatusPermissionDeniedBody": "Разрешите C.O.L.O.R. использовать локацию при тестировании или когда нужен контекст локации. Постоянный доступ не запрашивается.",
+  "locationStatusPermissionForeverTitle": "Разрешение на локацию заблокировано",
+  "locationStatusPermissionForeverBody": "Откройте настройки приложения и разрешите локацию для C.O.L.O.R.. На iOS достаточно While Using the App.",
+  "locationStatusDisabledTitle": "Контекст локации выключен",
+  "locationStatusDisabledBody": "Включите переключатель выше и сохраните, когда хотите, чтобы C.O.L.O.R. прикреплял локацию устройства к контексту агента.",
+  "locationStatusGeocodeUnavailableTitle": "GPS работает, поиск адреса не удался",
+  "locationStatusGeocodeUnavailableBody": "У C.O.L.O.R. есть координаты, но GPS-only контекст не будет внедрен в агента. Проверьте провайдера обратного геокодирования и повторите.",
+  "locationStatusUnavailableTitle": "Локация недоступна",
+  "locationStatusUnavailableBody": "Проверьте системные службы геолокации и разрешение приложения, затем повторите тест.",
+  "allowLocationPermissionButton": "Разрешить доступ к локации",
+  "openAppSettingsButton": "Открыть настройки приложения",
+  "openLocationSettingsButton": "Открыть настройки локации",
+  "locationSettingsOpenFailed": "Не удалось открыть системные настройки.",
+  "locationActionFailed": "Действие с локацией не удалось: {error}",
+  "@locationActionFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsSearchPlaceholder": "Поиск настроек...",
+  "settingsSearchEmpty": "Подходящие настройки не найдены",
+  "importCharacterCard": "Импортировать персонажа / навык",
+  "firstMessageLabel": "Первое сообщение",
+  "firstMessageHint": "Приветствие в первом разговоре (необязательно)",
+  "systemPromptOverrideLabel": "Переопределение System Prompt",
+  "systemPromptOverrideHint": "Переопределить system prompt по умолчанию (расширенно, необязательно)",
+  "postHistoryInstructionsLabel": "Инструкции после истории",
+  "postHistoryInstructionsHint": "Инструкции, внедряемые после истории чата и перед ответом (необязательно)",
+  "mesExampleLabel": "Примеры сообщений",
+  "mesExampleHint": "Примеры диалогов, показывающие стиль персонажа (необязательно)",
+  "worldBookTitle": "World Book",
+  "worldBookSubtitle": "Фоновые знания, внедряемые при срабатывании ключевых слов",
+  "characterMemoryTitle": "Память персонажа",
+  "characterMemorySubtitle": "Динамика отношений и воспоминания взаимодействий между персонажем и пользователем",
+  "addTooltip": "Добавить",
+  "constantBadge": "Постоянно",
+  "@worldEntryFallbackName": {
+    "placeholders": {
+      "index": {}
+    }
+  },
+  "worldEntryFallbackName": "Запись {index}",
+  "@keywordsPrefix": {
+    "placeholders": {
+      "keys": {}
+    }
+  },
+  "keywordsPrefix": "Ключевые слова: {keys}",
+  "@memoryFallbackName": {
+    "placeholders": {
+      "index": {}
+    }
+  },
+  "memoryFallbackName": "Память {index}",
+  "addWorldEntry": "Добавить запись World Book",
+  "editWorldEntry": "Редактировать запись World Book",
+  "commentTitleLabel": "Комментарий / Заголовок",
+  "entryDescriptionHint": "Описание записи (необязательно)",
+  "triggerKeywordsLabel": "Ключевые слова-триггеры",
+  "triggerKeywordsHint": "Через запятую, например: magic, spell",
+  "contentLabel": "Содержимое",
+  "worldEntryContentHint": "Фоновые знания, внедряемые при срабатывании ключевых слов",
+  "enabledCheckbox": "Включено",
+  "addMemory": "Добавить память",
+  "editMemory": "Редактировать память",
+  "memoryLabelField": "Метка",
+  "memoryLabelHint": "Уникальный идентификатор, например: предпочтение имени",
+  "memoryContentHint": "Содержимое памяти",
+  "salienceLabel": "Значимость: ",
+  "labelCannotBeEmpty": "Метка не может быть пустой",
+  "@importSuccess": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "importSuccess": "{name} успешно импортирован",
+  "@importFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importFailed": "Импорт не удался: {error}",
+  "skillDescriptionLabel": "Описание навыка",
+  "skillReferencesCount": "Файлов справки: {count} (после импорта сохраняются в рабочей области персонажа и читаются по мере необходимости)",
+  "@skillReferencesCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "supportedFormats": "Поддерживаемые форматы",
+  "tavernImportDescription": "• Карточки персонажей SillyTavern V2 (.json)\\n• PNG-изображения со встроенными карточками (.png)\\n\\nПоля вроде persona, world book и т. д. будут автоматически сопоставлены с форматом персонажей C.O.L.O.R..\n• Навыки личности (.md / .zip с SKILL.md)\n\nПоля вроде persona и world book автоматически сопоставляются с форматом C.O.L.O.R.; файлы навыка становятся персонажем, а справочные материалы сохраняются в его рабочей области.",
+  "pickCharacterFile": "Выбрать файл персонажа",
+  "repickFile": "Выбрать другой файл",
+  "personaSettingSection": "Persona",
+  "systemPromptSection": "System Prompt",
+  "@worldEntriesCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "worldEntriesCount": "World Book: записей {count}",
+  "@fileLabel": {
+    "placeholders": {
+      "filename": {}
+    }
+  },
+  "fileLabel": "Файл: {filename}",
+  "@conflictWarning": {
+    "placeholders": {
+      "names": {}
+    }
+  },
+  "conflictWarning": "Персонаж с тем же именем уже существует: {names}. Импорт создаст нового персонажа, не перезаписывая существующих.",
+  "setPrimaryCompanionTitle": "Сделать основным компаньоном",
+  "setPrimaryCompanionSubtitle": "Автоматически сделать основным компаньоном после импорта",
+  "confirmImport": "Подтвердить импорт",
+  "chatBackground": "Фон чата",
+  "chooseChatBackgroundImage": "Выбрать фоновое изображение",
+  "earlyUpdateSettingsTitle": "Обновления раннего доступа",
+  "earlyUpdateSettingsDesc": "Проверять pre-release GitHub для подходящего Early APK, скачивать его и передавать установщику Android.",
+  "earlyUpdateUnsupported": "Ранние обновления доступны только в Android Early build.",
+  "earlyUpdateAutoCheckTitle": "Автоматически проверять обновления",
+  "earlyUpdateAutoCheckDesc": "Проверять при запуске не чаще одного раза в 12 часов.",
+  "earlyUpdateWifiOnlyTitle": "Скачивать только по Wi-Fi",
+  "earlyUpdateWifiOnlyDesc": "Пропускать загрузки обновлений при использовании мобильных данных.",
+  "earlyUpdateAutoInstallTitle": "Автоматически скачать и установить",
+  "earlyUpdateAutoInstallDesc": "Когда найдена новая сборка, скачать ее и автоматически открыть установщик Android.",
+  "earlyUpdateCheckNow": "Проверить сейчас",
+  "earlyUpdateChecking": "Проверка pre-release GitHub...",
+  "earlyUpdateSkippedMobile": "Пропущено, потому что включены загрузки только по Wi-Fi.",
+  "earlyUpdateNoUpdate": "У вас уже последняя Early build.",
+  "@earlyUpdateFound": {
+    "placeholders": {
+      "version": {},
+      "build": {}
+    }
+  },
+  "earlyUpdateFound": "Доступна Early build {version}+{build}.",
+  "earlyUpdateDownloadAndInstall": "Скачать и установить",
+  "earlyUpdateDownloadInProgress": "Загрузка обновления...",
+  "@earlyUpdateDownloadingPercent": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "earlyUpdateDownloadingPercent": "Загрузка обновления: {percent}%",
+  "earlyUpdateDownloadReadyToInstall": "Пакет обновления скачан. Готов к установке.",
+  "earlyUpdateInstallDownloadedPackage": "Установить скачанный пакет",
+  "earlyUpdateClearDownloadedPackage": "Очистить скачанный пакет",
+  "earlyUpdateClearDownloadedPackageSuccess": "Скачанный пакет обновления очищен.",
+  "earlyUpdateInstallStarted": "Установщик Android открыт.",
+  "earlyUpdateInstallPermissionRequired": "Разрешите C.O.L.O.R. устанавливать неизвестные приложения, затем снова нажмите скачать и установить.",
+  "@earlyUpdateLastChecked": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "earlyUpdateLastChecked": "Последняя проверка: {time}",
+  "@earlyUpdateCheckFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "earlyUpdateCheckFailed": "Проверка обновления не удалась: {error}",
+  "earlyUpdateDialogTitle": "Доступно Early-обновление",
+  "earlyUpdateReleaseNotes": "Примечания к выпуску",
+  "dismissAllNotifications": "Очистить все",
+  "dismissByType": "Очистить по типу",
+  "dismissTypeSystemAction": "Напоминания и события",
+  "dismissTypeClarification": "Уточнения",
+  "dismissTypeCardUpdate": "Обновления карточек",
+  "dismissedCount": "Очищено: {count}",
+  "@dismissedCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "dataImportTitle": "Импорт файлов",
+  "dataImportSettingsDescription": "Перенесите старые файлы в C.O.L.O.R., а затем решите, нужно ли их упорядочить.",
+  "dataImportDescription": "Выберите старые заметки, экспортированные записи, документы или ZIP-архивы. C.O.L.O.R. сначала сохранит копию и не изменит исходные файлы. После импорта вы сможете решить, должен ли C.O.L.O.R. помочь с организацией.",
+  "dataImportSelectFiles": "Выбрать файлы для импорта",
+  "dataImportImporting": "Сохранение файлов...",
+  "dataImportSuccess": "Файлы сохранены в C.O.L.O.R.",
+  "dataImportOnlyStored": "Файлы сохранены. Организация не запущена.",
+  "dataImportQueued": "C.O.L.O.R. упорядочит этот импорт в фоне.",
+  "dataImportResultTitle": "Импорт завершён",
+  "dataImportResultSummary": "Сохранено файлов: {count}. Вы можете упорядочить их сейчас или оставить как исходные материалы.",
+  "@dataImportResultSummary": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "dataImportRenamedConflicts": "Элементы с одинаковыми именами переименованы, чтобы ничего не перезаписать. Количество: {count}.",
+  "@dataImportRenamedConflicts": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "dataImportSkippedUnsafeEntries": "Необычные элементы архива пропущены, остальное импортировано обычным образом. Количество: {count}.",
+  "@dataImportSkippedUnsafeEntries": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "dataImportChooseProcessing": "Упорядочить эти файлы",
+  "dataImportProcessTitle": "Упорядочить этот импорт?",
+  "dataImportProcessPrompt": "Вы импортировали файлов: {count}. Выберите, должен ли C.O.L.O.R. упорядочить их сейчас или просто сохранить оригиналы.",
+  "@dataImportProcessPrompt": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "dataImportProcessKnowledgeBase": "Упорядочить в базе знаний",
+  "dataImportProcessKnowledgeBaseDesc": "Подходит для документов, заметок, проектных материалов и справок. C.O.L.O.R. извлечёт полезную информацию и сгруппирует её для дальнейшего использования.",
+  "dataImportProcessTimelineCards": "Создать записи таймлайна",
+  "dataImportProcessTimelineCardsDesc": "Подходит для дневников, переписок, истории активности и старых экспортов. C.O.L.O.R. превратит содержимое с временным смыслом в записи, когда это уместно.",
+  "dataImportImpactNone": "C.O.L.O.R. только сохранит эти исходные файлы. Организация с помощью ИИ не начнётся.",
+  "dataImportImpactKnowledgeBase": "C.O.L.O.R. прочитает эти файлы и упорядочит долгосрочно полезную информацию в базе знаний. Записи таймлайна не будут создаваться автоматически.",
+  "dataImportImpactTimelineCards": "C.O.L.O.R. прочитает эти файлы и создаст записи таймлайна для жизненных событий или датированной истории, когда это уместно. База знаний не будет упорядочиваться автоматически.",
+  "dataImportImpactBoth": "C.O.L.O.R. попробует создать записи таймлайна и упорядочить переиспользуемую информацию в базе знаний. Это лучше всего подходит для полного личного архива.",
+  "dataImportFinish": "Только сохранить",
+  "noImages": "Нет изображений",
+  "noMessages": "Нет сообщений",
+  "sketchContent": "Эскиз",
+  "emptyFolder": "Пустая папка",
+  "usernameAlreadyTaken": "Имя пользователя уже занято",
+  "registrationFailed": "Не удалось зарегистрироваться",
+  "loginFailed": "Не удалось войти",
+  "paymentCreationFailed": "Не удалось начать оплату",
+  "completePayment": "Завершить оплату",
+  "commentReplyToYou": "Вы",
+  "commentAuthorUser": "Пользователь",
+  "commentAuthorAi": "ИИ",
+  "authorizationCancelled": "Авторизация отменена",
+  "timelineWeekNumberLabel": "Неделя {week}",
+  "timelineWeekLabel": "Неделя",
+  "eventCardDefaultTitle": "Событие",
+  "memoryNoLongTermYet": "Долговременных воспоминаний пока нет.",
+  "memoryNoRecentBuffer": "В буфере пока нет недавних воспоминаний.",
+  "memoryGeneralSubject": "Общее",
+  "debugging": "Отладка",
+  "agentStates": "Состояния агента",
+  "logLevel": "Уровень: ",
+  "@taskIdLabel": {
+    "placeholders": {
+      "id": {}
+    }
+  },
+  "taskIdLabel": "ID: {id}",
+  "@taskBizIdLabel": {
+    "placeholders": {
+      "bizId": {}
+    }
+  },
+  "taskBizIdLabel": "BizID: {bizId}",
+  "@taskStatusLabel": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "taskStatusLabel": "Статус: {status}",
+  "@taskScheduledLabel": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "taskScheduledLabel": "Запланировано: {date}",
+  "@taskCompletedLabel": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "taskCompletedLabel": "Завершено: {date}",
+  "oauthCouldNotLaunchBrowser": "Не удалось запустить браузер для OAuth",
+  "authorizationTimedOut": "Время авторизации истекло",
+  "@timelineWeekNumberLabel": {
+    "placeholders": {
+      "week": {}
+    }
+  },
+  "libraryImportant": "Важные документы",
+  "libraryTopics": "Просмотр по темам",
+  "libraryOriginals": "Исходные документы",
+  "libraryImport": "Импорт",
+  "libraryPin": "Закрепить на главной",
+  "libraryUnpin": "Открепить",
+  "libraryHide": "Скрыть с главной",
+  "libraryShow": "Показать на главной",
+  "libraryOpen": "Открыть документ",
+  "libraryOrganize": "Упорядочить документ",
+  "libraryOrganizeDraft": "Помоги мне упорядочить этот файл. Уточни, что изменить, и покажи изменения для подтверждения.",
+  "libraryDocCount": "Файлы Markdown: {count}",
+  "libraryTaskProgress": "Выполнено {done} из {total}",
+  "libraryTopicCount": "Документы: {count}",
+  "libraryMove": "Переместить или переименовать",
+  "hourlyCheckInNotificationTitle": "What did you do this hour?",
+  "hourlyCheckInNotificationBody": "Tap and jot it down — a few words is enough.",
+  "dailyReviewNotificationTitle": "Time to review today",
+  "dailyReviewNotificationBody": "See where your hours went today.",
+  "recordModeTitle": "How should this record be saved?",
+  "recordModeDescription": "Save it directly as a plain card, or let AI organize it. Both still run automatic classification.",
+  "recordModeDirectCard": "Direct card",
+  "recordModeAiOrganize": "AI organize",
+  "directRecordSaved": "Saved as a card.",
+  "libraryManageCategories": "Manage categories",
+  "libraryAddCategory": "Add category",
+  "libraryDeleteCategory": "Delete category",
+  "libraryCategoryName": "Category name",
+  "libraryDeleteCategoryConfirm": "Delete category \"{name}\"?",
+  "pkmCategoryBuiltIn": "Built-in",
+  "libraryDeleteOrganizedCard": "Delete organized card",
+  "libraryDeleteOrganizedCardConfirm": "Delete this organized card? Your original records are kept.",
+  "saveToDevice": "Save to device",
+  "shareAttachment": "Share attachment",
+  "scheduledSummaryTitle": "Scheduled summaries",
+  "scheduledSummaryIntro": "At the scheduled time AI reads your records from that period and creates an editable summary card.",
+  "scheduledSummaryCostNote": "Generating a summary calls your configured AI model, uses tokens, and needs a network connection.",
+  "scheduledSummaryPlatformNote": "Android generates summaries in the background at the scheduled time; iOS catches up when the app is opened.",
+  "scheduledSummaryModelHint": "AI model is not configured yet. Scheduled summaries will fail until you configure one.",
+  "scheduledSummaryAddCustom": "Add custom summary",
+  "scheduledSummarySave": "Save settings",
+  "scheduledSummarySaving": "Saving…",
+  "scheduledSummarySaved": "Saved. Scheduled summaries will use the new settings.",
+  "scheduledSummarySaveFailed": "Save failed: {error}",
+  "scheduledSummaryTime": "Time",
+  "scheduledSummaryWeekday": "Weekday",
+  "scheduledSummaryMonthDay": "Day of month",
+  "scheduledSummaryLastDay": "Last day of month",
+  "scheduledSummaryInterval": "Interval",
+  "scheduledSummaryUnit": "Period",
+  "scheduledSummaryCustomTitle": "Custom summary",
+  "scheduledSummaryNameLabel": "Name",
+  "scheduledSummaryNameHint": "e.g. Quarterly review",
+  "scheduledSummaryDelete": "Delete",
+  "scheduledSummaryDeleteConfirm": "Delete this custom summary?",
+  "scheduledSummaryCancel": "Cancel",
+  "scheduledSummaryConfirm": "OK",
+  "scheduledSummaryDay": "day(s)",
+  "scheduledSummaryWeek": "week(s)",
+  "scheduledSummaryMonth": "month(s)",
+  "scheduledSummaryEvery": "Every {count} {unit}",
+  "scheduledSummaryDaily": "Daily summary",
+  "scheduledSummaryWeekly": "Weekly summary",
+  "scheduledSummaryMonthly": "Monthly summary",
+  "scheduledSummaryTagNote": "Generated cards use the #{tag} tag.",
+  "scheduledSummaryAtDaily": "Every day at {time}",
+  "scheduledSummaryAtWeekly": "Every {weekday} at {time}",
+  "scheduledSummaryAtMonthly": "Every month on {day} at {time}",
+  "scheduledSummaryAtInterval": "Every {count} {unit} at {time}",
+  "bottomNavSummary": "Summary",
+  "bottomNavAi": "AI",
+  "quickNoteDraftRestored": "Восстановлен несохранённый черновик",
+  "recordImageTitle": "Заметка с изображением",
+  "recordDefaultTitle": "Запись",
+  "quickNoteTitle": "Quick note",
+  "quickNoteHint": "Jot down whatever comes to mind…",
+  "quickNotePolish": "AI polish",
+  "quickNotePolishing": "Polishing…",
+  "quickNotePolishNoText": "Write something before polishing",
+  "quickNotePolishFailed": "Polish failed: {error}",
+  "@quickNotePolishFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "quickNoteEmpty": "Write something, or add a photo or video",
+  "quickNoteAddAttachment": "Add",
+  "quickNoteChooseSource": "Choose source",
+  "quickNoteCamera": "Camera",
+  "quickNoteGallery": "Gallery",
+  "quickNoteFile": "File",
+  "summaryTabEmpty": "Your daily, weekly and monthly summaries will appear here",
+  "summaryTabSettings": "Scheduled summary settings",
+  "undo": "Undo",
+  "quickNoteMediaLimit": "At most {count} photos or videos per note",
+  "@quickNoteMediaLimit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quickNoteVideoTooLarge": "Video is too large (max 100 MB)",
+  "quickNoteAddImage": "Add image",
+  "quickNoteAddVideo": "Add video",
+  "summarySearchHint": "Search summaries…",
+  "summaryFilterAll": "All",
+  "summaryEmptySearch": "No matching summaries",
+  "summaryDetailTitle": "Summary details",
+  "summaryEdit": "Edit summary",
+  "summaryEditHint": "Edit summary content…",
+  "summaryEmptyContent": "Summary content cannot be empty",
+  "summarySaved": "Saved",
+  "summaryRegenerate": "Regenerate",
+  "summaryRegenerateConfirm": "Regenerate from this period's records? Manual edits will be replaced.",
+  "summaryRegenerated": "Regenerated",
+  "summaryGenerating": "Generating…",
+  "summaryGenerateFailed": "Generation failed: {error}",
+  "summaryDeleteConfirm": "Delete this summary? This cannot be undone.",
+  "summaryRuleDeleted": "The summary rule was deleted, so it cannot be regenerated.",
+  "summaryNoRecords": "No records in this period to summarize",
+  "scheduledSummaryStorageNote": "Summaries are stored on the Summary tab and are no longer added as card tags.",
+  "scheduledSummaryDuplicateName": "A summary rule with this name already exists",
+  "summarySaveFailed": "Save failed. Please try again.",
+  "cardEditTitle": "Edit card",
+  "cardEditTitleHint": "Title",
+  "cardEditContentHint": "Write content… (Markdown supported)",
+  "cardEditAddTag": "Add tag",
+  "cardEditTagHint": "Tag name",
+  "cardEditAddMedia": "Add image or video",
+  "cardEditReplaceMedia": "Replace",
+  "cardEditSaved": "Saved automatically",
+  "cardEditSaving": "Saving…",
+  "cardEditSaveFailed": "Save failed, please try again",
+  "cardEditTitleEmpty": "Title cannot be empty",
+  "cardEditRedo": "Redo",
+  "cardEditDone": "Done",
+  "cardEditHeading": "Heading",
+  "cardEditBold": "Bold",
+  "cardEditItalic": "Italic",
+  "cardEditStrike": "Strikethrough",
+  "cardEditBulletList": "Bullet list",
+  "cardEditNumberedList": "Numbered list",
+  "cardEditChecklist": "Checklist",
+  "cardEditQuote": "Quote",
+  "cardEditIndent": "Indent",
+  "cardEditOutdent": "Outdent",
+  "cardEditUndo": "Undo",
+  "allowSelfSignedCert": "Allow self-signed certificate",
+  "allowSelfSignedCertHint": "Skip HTTPS certificate validation. Only enable for local or self-hosted services you trust.",
+  "aiPromptsTitle": "AI Prompts",
+  "aiPromptsDescription": "View and edit all built-in AI prompts",
+  "promptEditorHint": "Changes take effect on the next call. Keep any placeholder syntax shown by the app. Be careful with prompts that control tool calls or output format.",
+  "promptDynamicNotice": "This prompt receives runtime context. The content shown is the most recently captured default.",
+  "promptResetDone": "Prompt reset to default",
+  "promptSaved": "Prompt saved",
+  "promptCustomized": "Customized",
+  "promptSearchHint": "Search prompts...",
+  "promptNoResults": "No matching prompts",
+  "skinSectionTitle": "Тема",
+  "skinDefaultName": "По умолчанию",
+  "skinEyeCareName": "Для глаз",
+  "skinNightName": "Ночь",
+  "tagManagementTitle": "Управление тегами",
+  "tagManagementNameRequired": "Введите название тега",
+  "tagManagementDuplicate": "Этот тег уже существует",
+  "tagManagementAddFailed": "Не удалось добавить тег: {error}",
+  "tagManagementDeleteTitle": "Удалить тег {tag}",
+  "tagManagementDeleteMessage": "Удаляется только определение тега; на существующих карточках тег останется.",
+  "tagManagementDeleteFailed": "Не удалось удалить тег: {error}",
+  "tagManagementHint": "Введите новый тег, например «Итоги дня»",
+  "tagManagementAdd": "Добавить",
+  "tagManagementEmpty": "Тегов пока нет. Введите название выше, чтобы добавить.",
+  "settingsWriteFailed": "Не удалось сохранить настройки на устройстве",
+  "hourlyCheckInSaveFailed": "Не удалось сохранить: {error}",
+  "hourlyCheckInApplyFailed": "Настройки сохранены, но не удалось запланировать напоминания: {error}",
+  "hourlyCheckInUnsupported": "Сохранено, но запланированные напоминания не поддерживаются на этой платформе",
+  "hourlyCheckInPermissionWarning": "Сохранено, но уведомления отключены. Напоминания могут не появляться — разрешите уведомления в системных настройках.",
+  "hourlyCheckInExactAlarmWarning": "Сохранено, но точные будильники отключены. Напоминания могут приходить с задержкой.",
+  "hourlyCheckInSaved": "Сохранено. Напоминания будут работать по новому расписанию.",
+  "hourlyCheckInEnableTitle": "Включить регулярные напоминания",
+  "hourlyCheckInEnableSubtitle": "Напомнит записать, что я только что сделал",
+  "hourlyCheckInIntervalTitle": "Как часто напоминать",
+  "hourlyCheckInEveryHour": "Каждый час",
+  "hourlyCheckInEveryNHours": "Каждые {hours} ч",
+  "hourlyCheckInWindowTitle": "Активные часы",
+  "hourlyCheckInFrom": "С",
+  "hourlyCheckInTo": "До",
+  "hourlyCheckInActiveTimes": "Время напоминаний: {times}",
+  "hourlyCheckInTimeSeparator": ", ",
+  "hourlyCheckInReviewTitle": "Вечернее напоминание об итогах",
+  "hourlyCheckInReviewSubtitle": "Ежедневное напоминание оглянуться назад в заданное время",
+  "hourlyCheckInReviewTime": "Время итогов",
+  "hourlyCheckInSaving": "Сохранение…",
+  "hourlyCheckInSave": "Сохранить настройки",
+  "cardStillProcessing": "Эта карточка всё ещё обрабатывается. Отредактируйте её после завершения.",
+  "richNoteUnderline": "Подчёркнутый",
+  "richNoteInlineCode": "Встроенный код",
+  "richNoteTextColor": "Цвет текста",
+  "richNoteHighlight": "Выделение",
+  "richNoteLink": "Ссылка",
+  "richNoteClearFormatting": "Очистить форматирование",
+  "richNoteCodeBlock": "Блок кода",
+  "richNoteParagraphNormal": "Обычный",
+  "richNoteAlign": "Выравнивание",
+  "richNoteAlignLeft": "По левому краю",
+  "richNoteAlignCenter": "По центру",
+  "richNoteAlignRight": "По правому краю",
+  "richNoteLinkTextLabel": "Текст",
+  "personaEmojiMessage": "Сообщение с эмодзи: {emoji}",
+  "personaSendMessage": "Отправить сообщение",
+  "agentStateEmptyHint": "Файлов состояния агента пока нет. Запустите агента один раз, затем обновите.",
+  "agentStateScrollToTop": "Вверх",
+  "agentStateScrollToBottom": "Вниз",
+  "agentStateFilterHint": "Фильтр в этом состоянии...",
+  "logViewerSearchHint": "Поиск по логам...",
+  "modelConfigRegionLabel": "Регион",
+  "modelConfigAccessKeyIdLabel": "ID ключа доступа",
+  "modelConfigSecretAccessKeyLabel": "Секретный ключ доступа",
+  "asyncTaskFailedHint": "Ошибка обработки (нажмите для подробностей)",
+  "asyncTaskPayloadLabel": "Полезная нагрузка:",
+  "asyncTaskLastErrorLabel": "Последняя ошибка:",
+  "asyncTaskResultLabel": "Результат:",
+  "asyncTaskDetailsTitle": "Детали {type}",
+  "relatedTimelines": "Связанные хронологии",
+  "cardTotalLabel": "ИТОГО",
+  "cardCurrentStreakLabel": "ТЕКУЩАЯ СЕРИЯ",
+  "cardDaysLabel": "ДНИ",
+  "cardSnapshotLabel": "СНИМОК",
+  "videoDefaultTitle": "Видео",
+  "richNoteHideKeyboard": "Скрыть клавиатуру",
+  "richNoteMoreFormats": "Другие форматы",
+  "richNoteList": "Список",
+  "appTimePickerTitle": "Choose time",
+  "appTimePickerWheelMode": "Wheels",
+  "appTimePickerKeyboardMode": "Keyboard",
+  "appTimePickerManualHint": "HH:mm",
+  "appTimePickerInvalidTime": "Enter a time between 00:00 and 23:59",
+  "dayStartSettingTitle": "Day starts at",
+  "dayStartSettingSubtitle": "Earlier times still count as the previous day. Defaults to 1:00 AM.",
+  "dayStartExplanation": "For example, at 01:00, 00:30 still belongs to the previous day. Timeline, summaries, hourly stats and todos all use this boundary.",
+  "dayStartUpdated": "Day start updated",
+  "bottomNavTodo": "To-dos",
+  "quickNoteButtonTooltip": "Quick note",
+  "todoSegmentDaily": "Daily",
+  "todoSegmentWeekly": "Weekly",
+  "todoSegmentGoals": "Goals",
+  "todoAddItem": "New todo",
+  "todoAddGoal": "New goal",
+  "todoEditItem": "Edit todo",
+  "todoEditGoal": "Edit goal",
+  "todoEmptyDaily": "No todos for this day. Tap + to add one.",
+  "todoEmptyWeekly": "No todos for this week. Tap + to add one.",
+  "todoEmptyGoals": "No long-term goals. Tap + to add one.",
+  "todoTitleLabel": "Title",
+  "todoNoteLabel": "Note (optional)",
+  "todoKindLabel": "Type",
+  "todoKindDaily": "Daily todo",
+  "todoKindWeekly": "Weekly todo",
+  "todoKindOnce": "One-off",
+  "todoOnceWhenLabel": "Date & time",
+  "todoReminderSection": "Reminder",
+  "todoReminderEnable": "Enable reminder",
+  "todoReminderModeDaily": "Daily",
+  "todoReminderModeWeekly": "Weekly",
+  "todoReminderModeInterval": "Interval",
+  "todoReminderTimeLabel": "Reminder time",
+  "todoReminderWeekdaysLabel": "Days",
+  "todoIntervalEvery": "Every",
+  "todoIntervalUnitMinutes": "minutes",
+  "todoIntervalUnitHours": "hours",
+  "todoActiveWindowLabel": "Active hours",
+  "todoActiveWindowHint": "Only remind within this window",
+  "todoReminderAtDue": "Remind at due time",
+  "todoReminderPermissionOff": "Notifications are disabled. Reminders may not appear.",
+  "todoDecrease": "Decrease",
+  "todoIncrease": "Increase",
+  "todoValidationTitleRequired": "Enter a title",
+  "todoValidationOnceTime": "Choose a date and time",
+  "todoDeleteItemTitle": "Delete todo?",
+  "todoDeleteItemMessage": "Its completion history and reminders will be removed too.",
+  "todoDeleteGoalTitle": "Delete goal?",
+  "todoDeleteGoalMessage": "Its follow-up cards will be deleted as well. This cannot be undone.",
+  "todoDeleteFollowUpTitle": "Delete this follow-up?",
+  "todoDeleteFollowUpMessage": "This cannot be undone.",
+  "todoOverdueSection": "Overdue",
+  "todoCompletedSection": "Completed",
+  "todoHistoryReadOnly": "History is read-only",
+  "todoThisWeek": "This week",
+  "todoNoReminder": "No reminder",
+  "todoReminderSummaryDaily": "Daily at {time}",
+  "todoReminderSummaryWeekly": "Every {weekdays} at {time}",
+  "todoReminderSummaryIntervalMinutes": "Every {minutes} min · {start}–{end}",
+  "todoReminderSummaryIntervalHours": "Every {hours} h · {start}–{end}",
+  "todoGoalStatusActive": "In progress",
+  "todoGoalStatusAchieved": "Achieved",
+  "todoGoalStatusArchived": "Archived",
+  "todoGoalTarget": "Target date",
+  "todoGoalTargetNone": "No target date",
+  "todoGoalMarkAchieved": "Mark achieved",
+  "todoGoalReopen": "Reopen",
+  "todoGoalArchive": "Archive",
+  "todoGoalRestore": "Restore",
+  "todoGoalLogProgress": "Log progress",
+  "todoGoalDetailTitle": "Goal details",
+  "todoGoalFollowUpHint": "Write down where this goal stands…",
+  "todoGoalFollowUpSaved": "Progress saved",
+  "todoGoalFollowUpEmpty": "No follow-up cards yet. Log the first step.",
+  "todoGoalFollowUpsCount": "{count} updates",
+  "todoFollowUpSection": "Follow-ups",
+  "todoReminderNotificationBody": "Open C.O.L.O.R. to check off this todo",
+  "goalReminderNotificationBody": "Take a moment to log progress on your goal",
+  "todoNotificationComplete": "Complete",
+  "todoNotificationSnooze": "Snooze 10 min",
+  "todoCalendarPrevMonth": "Previous month",
+  "todoCalendarNextMonth": "Next month",
+  "todoCalendarBackToToday": "Back to today",
+  "todoItemDoneToast": "Done: {title}",
+  "todoOpenGoalFailed": "Could not open that goal",
+  "todoOpenItemFailed": "This todo no longer exists",
+  "todoDescriptionLabel": "Description",
+  "todoLongTermLabel": "Long-term",
+  "todoLongTermHint": "Long-term repeats each cycle; off appears only once",
+  "todoDateLabel": "Date",
+  "todoStartDateLabel": "Start date",
+  "todoFutureNoComplete": "Future — can't complete early",
+  "todoListAddForDay": "Add a todo for this day",
+  "todoListAddForWeek": "Add a todo for this week",
+  "todoWeeklyEveryLabel": "Every {weekday}",
+  "todoCalendarPickTitle": "Jump to year & month",
+  "todoCalendarYearView": "Year view",
+  "todoCalendarPrevYear": "Previous year",
+  "todoCalendarNextYear": "Next year",
+  "todoCalendarBackToMonth": "Back to month view",
+  "hourlyCheckInNextDayTime": "Next day {time}",
+  "sidePanelMenuTooltip": "Открыть меню",
+  "moodDiary": "Дневник настроения",
+  "sidePanelAddTag": "Добавить тег",
+  "tagListEmpty": "Тегов пока нет",
+  "tagRenameTitle": "Переименовать тег",
+  "tagRenameHint": "Введите новое название тега",
+  "tagRenameFailed": "Не удалось переименовать: {error}",
+  "tagDeleteTitle": "Удалить тег {tag}",
+  "tagDeleteMessage": "Уберёт этот тег со всех карточек; сами карточки останутся.",
+  "moodAdd": "Добавить настроение",
+  "moodPickerTitle": "Как вы себя чувствуете?",
+  "moodCustomTitle": "Своё настроение",
+  "moodCustomNameHint": "Дайте название этому настроению",
+  "moodCustomNameRequired": "Сначала введите название настроения",
+  "moodCustomExisting": "Мои настроения",
+  "moodCustomEmpty": "Своих настроений пока нет",
+  "moodCustomDeleteTitle": "Удалить настроение {name}",
+  "moodCustomDeleteMessage": "Уже записанные настроения не изменятся.",
+  "moodCustomEmojiLabel": "Выберите эмодзи",
+  "moodCustomCategoryLabel": "К какой группе относится?",
+  "moodContentHint": "Напишите что-нибудь (необязательно)",
+  "moodSubmit": "Сохранить",
+  "moodEditTitle": "Изменить настроение",
+  "moodDayEmptyHint": "Записей пока нет. Нажмите «Добавить настроение» ниже.",
+  "moodMonthSummary": "Записей за месяц: {days} дн. · Чаще всего: {mood}",
+  "moodMonthSummaryNoMood": "В этом месяце записей пока нет",
+  "moodDeleteTitle": "Удалить эту запись настроения?",
+  "moodDayHeader": "{weekday}, {day}.{month}",
+  "moodCategoryHappy": "Радость",
+  "moodCategoryCalm": "Спокойствие",
+  "moodCategorySad": "Грусть",
+  "moodCategoryAngry": "Злость",
+  "moodCategoryFear": "Страх",
+  "moodCategoryTired": "Усталость",
+  "moodDefaultHappy": "Радостно,Воодушевлённо,Довольно,Трогательно",
+  "moodDefaultCalm": "Спокойно,Расслабленно,Уверенно,С надеждой",
+  "moodDefaultSad": "Грустно,Подавленно,Обидно,Одиноко",
+  "moodDefaultAngry": "Злюсь,Раздражённо,Недовольно,Завидно",
+  "moodDefaultFear": "Страшно,Тревожно,Нервничаю,Неспокойно",
+  "moodDefaultTired": "Устал,Сонно,Скучно,Задумчиво",
+  "sidePanelAllCards": "Карточки",
+  "sidePanelFriend": "Твой друг",
+  "timelineSearchHint": "Поиск карточек…",
+  "timelineEmptyFilter": "Нет подходящих карточек",
+  "calendarNoRecords": "В этот день записей нет",
+  "calendarClearDate": "Сбросить фильтр по дате",
+  "widgetEditorTitle": "Карточка на главном экране",
+  "widgetTypeNote": "Заметка",
+  "widgetTypeTodo": "Список дел",
+  "widgetTypeGoal": "Прогресс цели",
+  "widgetTapToEdit": "Нажмите, чтобы изменить",
+  "widgetEmptyTodo": "На сегодня дел нет",
+  "widgetEmptyGoal": "Цель ещё не выбрана",
+  "widgetProgressLabel": "Прогресс",
+  "widgetNoteHint": "Напишите что-нибудь…",
+  "widgetNoteSavedHint": "Сохранится как карточка в вашей ленте",
+  "widgetSaveAndNew": "Написать ещё",
+  "widgetClearContent": "Очистить содержимое",
+  "widgetClearContentConfirm": "Привязанная карточка станет пустой. Очистить её содержимое?",
+  "widgetGoalSelectTitle": "Выберите цель",
+  "widgetNoActiveGoals": "Нет активных целей",
+  "widgetTodoReadOnlyHint": "Показывает только дела на сегодня. Нажмите на пункт, чтобы открыть его в приложении.",
+  "widgetGoalReadOnlyHint": "Показывает прогресс выбранной цели. Нажмите на цель, чтобы открыть подробности.",
+  "widgetSavedToast": "Сохранено",
+  "widgetSaveEmptyNote": "Сначала напишите что-нибудь",
+  "widgetGoalProgressText": "Отслеживаний: {count} · цель {target}",
+  "widgetGoalProgressNoTarget": "Отслеживаний: {count}",
+  "widgetEditorLoadFailed": "Не удалось сохранить: {error}",
+  "widgetNoteCardMissing": "Привязанная карточка больше не существует. Напишите что-нибудь, чтобы сохранить новую.",
+  "featureNotAvailableYet": "Пока недоступно",
+  "checkForUpdates": "Проверить обновления",
+  "checkForUpdatesDesc": "Проверить наличие новой версии",
+  "quickNoteTimeNow": "Сейчас",
+  "quickNoteAiOrganize": "Сортировка ИИ",
+  "quickNoteEnrichTemplate": "Обогатить шаблон ИИ",
+  "quickNoteTemplate": "Шаблон карточки",
+  "quickNoteTemplateAiOnlyHint": "Требуется включить обогащение ИИ",
+  "goalProgressTitle": "Прогресс цели",
+  "goalProgressLabel": "{percent}%",
+  "goalProgressAuto": "Авто",
+  "goalProgressEdit": "Изменить прогресс",
+  "goalProgressReset": "Вернуть авто",
+  "goalMilestonesTitle": "Этапы",
+  "goalMilestoneAdd": "Добавить этап",
+  "goalMilestoneEmpty": "Этапов пока нет. Разбейте цель на небольшие шаги.",
+  "goalMilestoneHint": "Название этапа",
+  "todoArchive": "В архив",
+  "todoUnarchive": "Убрать из архива",
+  "todoArchiveView": "В архиве",
+  "todoArchiveEmpty": "В архиве пока ничего нет.",
+  "todoSearchHint": "Поиск задач…",
+  "todoFilterAll": "Все",
+  "todoFilterPending": "Открытые",
+  "todoFilterDone": "Выполненные",
+  "todoSearchEmpty": "Нет подходящих задач",
+  "moodSearchHint": "Поиск настроений или заметок…",
+  "moodSearchEmpty": "Нет подходящих записей",
+  "moodTrendTitle": "Динамика настроения",
+  "moodTrendMonth": "Последние 30 дней",
+  "moodTrendYear": "Последние 12 месяцев",
+  "moodDistributionTitle": "Распределение настроения",
+  "moodTrendTotal": "Записей: {count}",
+  "moodTrendEmpty": "За этот период записей нет",
+  "summaryManualGenerate": "Создать сводку",
+  "summaryManualToday": "Сводка за сегодня",
+  "summaryManualWeek": "Сводка за неделю",
+  "summaryManualCustom": "Свой период",
+  "summaryManualPickStart": "Выбрать дату начала",
+  "summaryManualPickEnd": "Выбрать дату окончания",
+  "summaryManualDone": "Сводка создана",
+  "personaChatCopy": "Копировать",
+  "personaChatQuote": "Цитировать",
+  "personaChatCopied": "Скопировано",
+  "personaChatSearch": "Поиск по чату",
+  "personaChatSearchHint": "Поиск сообщений…",
+  "personaChatSearchEmpty": "Нет подходящих сообщений",
+  "personaChatSearchCount": "Совпадений: {count}",
+  "personaChatMenu": "Ещё",
+  "personaChatCharacterSettings": "Настройки персонажа",
+  "personaChatManageCharacters": "Управление персонажами",
+  "personaChatSendImage": "Отправить изображение",
+  "personaChatImageFailed": "Не удалось отправить изображение",
+  "skillFilesTitle": "Файлы навыка",
+  "skillFilesSubtitle": "Импортированные SKILL.md и материалы. Удаляйте или добавляйте файлы.",
+  "skillFilesEmpty": "Файлов навыка пока нет. Добавьте пакет .md или .zip.",
+  "skillFilesAdd": "Добавить файл",
+  "skillFileDeleteConfirm": "Удалить «{name}» из рабочей области персонажа?",
+  "skillFilesImportFailed": "Ошибка операции: {error}",
+  "skillFilesAdded": "Файл добавлен",
+  "skillFileDeleted": "Файл удалён",
+  "skinFollowSystemName": "Как в системе",
+  "welcomeEmptySubtitle": "Запишите первую заметку или настройте ИИ, чтобы он всё упорядочил.",
+  "welcomeUseLocal": "Использовать локально",
+  "welcomeSetupAi": "Настроить ИИ",
+  "welcomeFirstRecord": "Написать первую заметку",
+  "exportDataTitle": "Экспорт данных",
+  "exportDataSubtitle": "Экспорт читаемого Markdown, изображений и CSV задач / настроения",
+  "exportRangeWeek": "Последние 7 дней",
+  "exportRangeMonth": "Последние 30 дней",
+  "exportRangeCustom": "Свой период",
+  "exportPickStart": "Выбрать начальную дату",
+  "exportPickEnd": "Выбрать конечную дату",
+  "exportDone": "Экспорт завершён",
+  "exportFailed": "Ошибка экспорта: {error}"
+}

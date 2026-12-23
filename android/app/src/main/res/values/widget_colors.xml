@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paper-tone palette for the home-screen card widget. RemoteViews is
+         native XML and does not follow the in-app skin switch (see handoff
+         doc §7.3), so these stay fixed instead of using AppColors tokens. -->
+    <color name="widget_card_bg">#FCF8F1</color>
+    <color name="widget_card_stroke">#E8DECE</color>
+    <color name="widget_title_text">#2B2620</color>
+    <color name="widget_body_text">#4A433A</color>
+    <color name="widget_muted_text">#9C9182</color>
+    <color name="widget_accent">#C96F4A</color>
+    <color name="widget_progress_track">#EFE5D6</color>
+</resources>
