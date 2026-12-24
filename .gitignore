@@ -110,6 +110,11 @@ release-key-backup/
 # Local agent overrides & private machine paths
 AGENTS.local.md
 
+# Website build artifacts
+website/node_modules/
+website/dist/
+website/.tmp/
+
 # Local deploy scripts
 deploy_ios.sh
 deploy_android.sh

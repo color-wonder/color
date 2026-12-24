@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://color-wonder.github.io/color/">官网主页</a> ·
   <a href="README.md">English</a> | <a href="README_CN.md">简体中文</a>
 </p>
 

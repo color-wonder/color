@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   C.O.L.O.R. Real App Skins — Mirrored verbatim from lib/ui/core/themes/app_palettes.dart
+   1. eyeCare (default): Warm Archival Paper & Forest Ink
+   2. night: High-Contrast Obsidian Night with Luminous Iris & Gold Accents
+   3. classic: Crisp Indigo & Pure Gallery White
+   ========================================================================== */
+
+:root,
+[data-skin="eyeCare"] {
+  --bg: #F7F4EE;
+  --bg-elevated: #FFFDF9;
+  --bg-muted: #EFEAE0;
+  --bg-soft: #EBF1ED;
+  --bg-glass: rgba(255, 253, 249, 0.78);
+  --border: #E5DEC9;
+  --border-strong: #D5CBB0;
+  --text-primary: #1F1C18;
+  --text-secondary: #5C554C;
+  --text-tertiary: #968E83;
+  --primary: #2F5D4B;
+  --primary-dark: #214436;
+  --on-primary: #FFFDF9;
+  --warm-amber: #C87A3B;
+  --mineral-blue: #4A6B82;
+  --terracotta: #B85D43;
+  --accent-purple: #7A5C75;
+  --success: #2F6F55;
+  --success-bg: #EEF5F1;
+  --inverse-bg: #1F1C18;
+  --inverse-text: #FFFDF9;
+  --shadow-card: 0 18px 45px -18px rgba(42, 33, 24, 0.14), 0 2px 6px rgba(42, 33, 24, 0.05);
+  --shadow-glow: 0 0 80px rgba(47, 93, 75, 0.16);
+  --spotlight: rgba(47, 93, 75, 0.09);
+  --grid-line: rgba(42, 33, 24, 0.045);
+  --hero-orb-1: rgba(47, 93, 75, 0.15);
+  --hero-orb-2: rgba(200, 122, 59, 0.14);
+  --hero-orb-3: rgba(74, 107, 130, 0.13);
+}
+
+[data-skin="night"] {
+  --bg: #06080F;
+  --bg-elevated: #121927;
+  --bg-muted: #1A2335;
+  --bg-soft: #1E2A45;
+  --bg-glass: rgba(18, 25, 39, 0.76);
+  --border: #25324D;
+  --border-strong: #36476B;
+  --text-primary: #F7F9FF;
+  --text-secondary: #BCC8DE;
+  --text-tertiary: #8594B0;
+  --primary: #93A4FF;
+  --primary-dark: #C2CCFF;
+  --on-primary: #0A0E1A;
+  --warm-amber: #FFB454;
+  --mineral-blue: #7EC8FF;
+  --terracotta: #FF7F6E;
+  --accent-purple: #B593FF;
+  --success: #3DDC97;
+  --success-bg: #0E2A23;
+  --inverse-bg: #93A4FF;
+  --inverse-text: #0A0E1A;
+  --shadow-card: 0 24px 60px -20px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(147, 164, 255, 0.08);
+  --shadow-glow: 0 0 100px rgba(147, 164, 255, 0.22);
+  --spotlight: rgba(147, 164, 255, 0.13);
+  --grid-line: rgba(147, 164, 255, 0.06);
+  --hero-orb-1: rgba(147, 164, 255, 0.24);
+  --hero-orb-2: rgba(255, 180, 84, 0.14);
+  --hero-orb-3: rgba(126, 200, 255, 0.16);
+}
+
+[data-skin="classic"] {
+  --bg: #F7F8FA;
+  --bg-elevated: #FFFFFF;
+  --bg-muted: #F1F5F9;
+  --bg-soft: #F2F4FF;
+  --bg-glass: rgba(255, 255, 255, 0.8);
+  --border: #E2E8F0;
+  --border-strong: #CBD5E1;
+  --text-primary: #0A0A0A;
+  --text-secondary: #4A5565;
+  --text-tertiary: #99A1AF;
+  --primary: #5B6CFF;
+  --primary-dark: #3730A3;
+  --on-primary: #FFFFFF;
+  --warm-amber: #F97316;
+  --mineral-blue: #3B82F6;
+  --terracotta: #EF4444;
+  --accent-purple: #7C3AED;
+  --success: #10B981;
+  --success-bg: #F0FDF4;
+  --inverse-bg: #0A0A0A;
+  --inverse-text: #FFFFFF;
+  --shadow-card: 0 18px 45px -18px rgba(15, 23, 42, 0.12), 0 2px 6px rgba(15, 23, 42, 0.04);
+  --shadow-glow: 0 0 80px rgba(91, 108, 255, 0.16);
+  --spotlight: rgba(91, 108, 255, 0.09);
+  --grid-line: rgba(15, 23, 42, 0.045);
+  --hero-orb-1: rgba(91, 108, 255, 0.16);
+  --hero-orb-2: rgba(249, 115, 22, 0.12);
+  --hero-orb-3: rgba(6, 182, 212, 0.12);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg);
+    color: var(--text-primary);
+    font-family: "Inter", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  section[id] {
+    scroll-margin-top: 92px;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--text-primary);
+    transition: background-color 420ms cubic-bezier(0.22, 1, 0.36, 1),
+      color 320ms cubic-bezier(0.22, 1, 0.36, 1);
+    overflow-x: hidden;
+  }
+}
+
+.font-editorial {
+  font-family: "Newsreader", "Noto Serif SC", Georgia, serif;
+}
+
+.font-mono-code {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Subtle editorial grid + archival paper grain */
+.bg-editorial-grid {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Marquee animation for LLM ecosystem */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}
