@@ -8921,6 +8921,96 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Export failed: {error}'**
   String exportFailed(String error);
+
+  /// No description provided for @friendsTabChats.
+  ///
+  /// In en, this message translates to:
+  /// **'Chats'**
+  String get friendsTabChats;
+
+  /// No description provided for @friendsTabContacts.
+  ///
+  /// In en, this message translates to:
+  /// **'Contacts'**
+  String get friendsTabContacts;
+
+  /// No description provided for @friendsSearchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Search friends or messages'**
+  String get friendsSearchHint;
+
+  /// No description provided for @friendsPinChat.
+  ///
+  /// In en, this message translates to:
+  /// **'Pin chat'**
+  String get friendsPinChat;
+
+  /// No description provided for @friendsUnpinChat.
+  ///
+  /// In en, this message translates to:
+  /// **'Unpin chat'**
+  String get friendsUnpinChat;
+
+  /// No description provided for @friendsMuteChat.
+  ///
+  /// In en, this message translates to:
+  /// **'Mute notifications'**
+  String get friendsMuteChat;
+
+  /// No description provided for @friendsUnmuteChat.
+  ///
+  /// In en, this message translates to:
+  /// **'Unmute notifications'**
+  String get friendsUnmuteChat;
+
+  /// No description provided for @friendsClearChat.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear chat history'**
+  String get friendsClearChat;
+
+  /// No description provided for @friendsClearChatConfirmTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear chat history?'**
+  String get friendsClearChatConfirmTitle;
+
+  /// No description provided for @friendsClearChatConfirmBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove all messages with this friend? This cannot be undone.'**
+  String get friendsClearChatConfirmBody;
+
+  /// No description provided for @friendsChatCleared.
+  ///
+  /// In en, this message translates to:
+  /// **'Chat history cleared'**
+  String get friendsChatCleared;
+
+  /// No description provided for @friendsNoMessagesYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap to start chatting'**
+  String get friendsNoMessagesYet;
+
+  /// No description provided for @friendsImageMessagePreview.
+  ///
+  /// In en, this message translates to:
+  /// **'[Image]'**
+  String get friendsImageMessagePreview;
+
+  /// No description provided for @friendsDisabledSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Disabled'**
+  String get friendsDisabledSection;
+
+  /// No description provided for @friendsPrimaryBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Primary'**
+  String get friendsPrimaryBadge;
 }
 
 class _AppLocalizationsDelegate

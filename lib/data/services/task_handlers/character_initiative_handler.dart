@@ -96,8 +96,7 @@ class CharacterInitiativeTaskHandler {
               chatService ?? PersonaChatService.instance,
               eventBus ?? EventBusService.instance,
             ),
-        _wakeScheduler = wakeScheduler ??
-            CharacterInitiativeService.instance.scheduleNextWake,
+        _wakeScheduler = wakeScheduler,
         _latestMessageIdLoader = latestMessageIdLoader ??
             (messageSender == null
                 ? _buildLatestMessageIdLoader(
@@ -129,7 +128,7 @@ class CharacterInitiativeTaskHandler {
   final CharacterInitiativeContextLoader _contextLoader;
   final CharacterInitiativeDecider _decider;
   final CharacterInitiativeMessageSender _messageSender;
-  final CharacterInitiativeWakeScheduler _wakeScheduler;
+  final CharacterInitiativeWakeScheduler? _wakeScheduler;
   final CharacterLatestMessageIdLoader? _latestMessageIdLoader;
   final CharacterPendingUserMessagesLoader? _pendingUserMessagesLoader;
   final CharacterConversationReplyScheduler _conversationReplyScheduler;
@@ -155,8 +154,11 @@ class CharacterInitiativeTaskHandler {
             userId,
             requestedCharacterId,
           );
-    if (character == null || !character.enabled) {
-      _logger.info('No enabled primary companion for user $userId');
+    if (character == null || !character.enabled || character.muted) {
+      _logger.info(
+        'Skipping initiative for user $userId '
+        '(character=$requestedCharacterId unavailable or muted)',
+      );
       return;
     }
 
@@ -343,11 +345,21 @@ class CharacterInitiativeTaskHandler {
           resumedThought.id,
         );
       }
-      await _wakeScheduler(
-        userId: userId,
-        wakeAt: wakeAt,
-        reason: wakeReason,
-      );
+      final customWakeScheduler = _wakeScheduler;
+      if (customWakeScheduler != null) {
+        await customWakeScheduler(
+          userId: userId,
+          wakeAt: wakeAt,
+          reason: wakeReason,
+        );
+      } else {
+        await CharacterInitiativeService.instance.scheduleNextWake(
+          userId: userId,
+          characterId: character.id,
+          wakeAt: wakeAt,
+          reason: wakeReason,
+        );
+      }
       _logger.info(
         'Character ${character.id} will wake again at $wakeAt',
       );

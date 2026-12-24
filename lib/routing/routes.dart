@@ -33,6 +33,9 @@ abstract final class AppRoutes {
   /// Character editor (extra: optional CharacterModel).
   static const String characterEdit = '/character-edit';
 
+  /// Friends hub (WeChat-style chats + contacts).
+  static const String friendsHub = '/friends';
+
   /// Persona chat; push as '/persona-chat/$characterId'.
   static const String personaChat = '/persona-chat';
 

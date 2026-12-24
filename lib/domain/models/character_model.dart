@@ -20,6 +20,8 @@ class CharacterModel {
       postHistoryInstructions; // injected after history, before response
   final String? mesExample; // example dialogues for style reference
   final String? chatBackground; // custom chat background image path
+  final bool pinned; // pinned to top of chat list
+  final bool muted; // mute unread badge & notifications
 
   CharacterModel({
     required this.id,
@@ -36,6 +38,8 @@ class CharacterModel {
     this.postHistoryInstructions,
     this.mesExample,
     this.chatBackground,
+    this.pinned = false,
+    this.muted = false,
   });
 
   factory CharacterModel.fromJson(Map<String, dynamic> json) {
@@ -60,6 +64,8 @@ class CharacterModel {
       postHistoryInstructions: json['post_history_instructions'] as String?,
       mesExample: json['mes_example'] as String?,
       chatBackground: json['chat_background'] as String?,
+      pinned: json['pinned'] as bool? ?? false,
+      muted: json['muted'] as bool? ?? false,
     );
   }
 
@@ -81,6 +87,8 @@ class CharacterModel {
         'post_history_instructions': postHistoryInstructions,
       if (mesExample != null) 'mes_example': mesExample,
       if (chatBackground != null) 'chat_background': chatBackground,
+      if (pinned) 'pinned': pinned,
+      if (muted) 'muted': muted,
     };
   }
 
@@ -99,6 +107,8 @@ class CharacterModel {
     String? postHistoryInstructions,
     String? mesExample,
     String? chatBackground,
+    bool? pinned,
+    bool? muted,
   }) {
     return CharacterModel(
       id: id ?? this.id,
@@ -116,6 +126,8 @@ class CharacterModel {
           postHistoryInstructions ?? this.postHistoryInstructions,
       mesExample: mesExample ?? this.mesExample,
       chatBackground: chatBackground ?? this.chatBackground,
+      pinned: pinned ?? this.pinned,
+      muted: muted ?? this.muted,
     );
   }
 }

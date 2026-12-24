@@ -189,4 +189,16 @@ void main() {
     await tester.pump();
     expect(aiTaps, 1);
   });
+
+  testWidgets('floating quick-note button is hidden on AI tab', (tester) async {
+    await pumpBar(
+      tester,
+      currentTab: 4,
+      onTimelineTap: () {},
+      onLibraryTap: () {},
+      onQuickNoteTap: () {},
+    );
+
+    expect(find.byKey(quickNoteKey), findsNothing);
+  });
 }

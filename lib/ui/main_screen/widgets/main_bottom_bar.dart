@@ -52,6 +52,7 @@ class MainBottomBar extends StatelessWidget {
   Widget build(BuildContext context) {
     final bottomInset = MediaQuery.paddingOf(context).bottom;
     final l10n = UserStorage.l10n;
+    final showQuickNoteButton = currentTab != 4;
 
     return Column(
       mainAxisSize: MainAxisSize.min,
@@ -62,7 +63,7 @@ class MainBottomBar extends StatelessWidget {
           alignment: Alignment.bottomCenter,
           child: SizedBox(
             width: designWidth,
-            height: designHeight,
+            height: showQuickNoteButton ? designHeight : barHeight,
             child: Stack(
               clipBehavior: Clip.none,
               children: [
@@ -149,17 +150,18 @@ class MainBottomBar extends StatelessWidget {
                     ],
                   ),
                 ),
-                Positioned(
-                  top: 0,
-                  right: AppSpacing.s18,
-                  width: AppControlSizes.s44,
-                  height: AppControlSizes.s44,
-                  child: _QuickNoteButton(
-                    key: quickNoteButtonKey,
-                    semanticLabel: l10n.quickNoteButtonTooltip,
-                    onTap: onQuickNoteTap ?? () {},
+                if (showQuickNoteButton)
+                  Positioned(
+                    top: 0,
+                    right: AppSpacing.s18,
+                    width: AppControlSizes.s44,
+                    height: AppControlSizes.s44,
+                    child: _QuickNoteButton(
+                      key: quickNoteButtonKey,
+                      semanticLabel: l10n.quickNoteButtonTooltip,
+                      onTap: onQuickNoteTap ?? () {},
+                    ),
                   ),
-                ),
               ],
             ),
           ),

@@ -4788,6 +4788,51 @@ class AppLocalizationsZh extends AppLocalizations {
   String exportFailed(String error) {
     return '导出失败：$error';
   }
+
+  @override
+  String get friendsTabChats => '聊天';
+
+  @override
+  String get friendsTabContacts => '通讯录';
+
+  @override
+  String get friendsSearchHint => '搜索好友或最近消息';
+
+  @override
+  String get friendsPinChat => '置顶聊天';
+
+  @override
+  String get friendsUnpinChat => '取消置顶';
+
+  @override
+  String get friendsMuteChat => '消息免打扰';
+
+  @override
+  String get friendsUnmuteChat => '取消免打扰';
+
+  @override
+  String get friendsClearChat => '清空聊天记录';
+
+  @override
+  String get friendsClearChatConfirmTitle => '清空聊天记录';
+
+  @override
+  String get friendsClearChatConfirmBody => '确定要清空与该好友的所有聊天记录吗？此操作无法撤销。';
+
+  @override
+  String get friendsChatCleared => '聊天记录已清空';
+
+  @override
+  String get friendsNoMessagesYet => '点击开始聊天';
+
+  @override
+  String get friendsImageMessagePreview => '[图片]';
+
+  @override
+  String get friendsDisabledSection => '已停用';
+
+  @override
+  String get friendsPrimaryBadge => '主陪伴';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -9581,4 +9626,49 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String exportFailed(String error) {
     return '匯出失敗：$error';
   }
+
+  @override
+  String get friendsTabChats => '聊天';
+
+  @override
+  String get friendsTabContacts => '通訊錄';
+
+  @override
+  String get friendsSearchHint => '搜尋好友或最近訊息';
+
+  @override
+  String get friendsPinChat => '置頂聊天';
+
+  @override
+  String get friendsUnpinChat => '取消置頂';
+
+  @override
+  String get friendsMuteChat => '訊息免打擾';
+
+  @override
+  String get friendsUnmuteChat => '取消免打擾';
+
+  @override
+  String get friendsClearChat => '清空聊天紀錄';
+
+  @override
+  String get friendsClearChatConfirmTitle => '清空聊天紀錄';
+
+  @override
+  String get friendsClearChatConfirmBody => '確定要清空與該好友的所有聊天紀錄嗎？此操作無法復原。';
+
+  @override
+  String get friendsChatCleared => '聊天紀錄已清空';
+
+  @override
+  String get friendsNoMessagesYet => '點擊開始聊天';
+
+  @override
+  String get friendsImageMessagePreview => '[圖片]';
+
+  @override
+  String get friendsDisabledSection => '已停用';
+
+  @override
+  String get friendsPrimaryBadge => '主陪伴';
 }

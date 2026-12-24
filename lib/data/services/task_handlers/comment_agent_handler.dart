@@ -130,21 +130,30 @@ Future<void> handleCommentAgentImpl(
         return;
       }
 
-      // Process characters sequentially so later characters can see earlier comments
+      // Process characters sequentially so later characters can see earlier comments.
+      // Isolate individual character errors so one failure never blocks the rest.
       for (final char in selectedChars) {
         _logger.info(
           "Processing comment from character ${char.name} (${char.id})",
         );
-        await processAICommentReply(
-          cardId: factId,
-          userId: userId,
-          userContent: Prompts.commentAgentInitialCommentPrompt,
-          characterId: char.id,
-          rawInputContent: combinedText,
-          inputDateTime: inputDateTime,
-          locationContextReminder: locationContextReminder,
-          forceReply: false,
-        );
+        try {
+          await processAICommentReply(
+            cardId: factId,
+            userId: userId,
+            userContent: Prompts.commentAgentInitialCommentPrompt,
+            characterId: char.id,
+            rawInputContent: combinedText,
+            inputDateTime: inputDateTime,
+            locationContextReminder: locationContextReminder,
+            forceReply: true,
+          );
+        } catch (charError, charStack) {
+          _logger.warning(
+            'Comment failed for character ${char.id} on fact $factId: $charError',
+            charError,
+            charStack,
+          );
+        }
       }
     }
   } catch (e, stack) {

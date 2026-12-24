@@ -4981,4 +4981,50 @@ class AppLocalizationsPt extends AppLocalizations {
   String exportFailed(String error) {
     return 'Falha na exportação: $error';
   }
+
+  @override
+  String get friendsTabChats => 'Chats';
+
+  @override
+  String get friendsTabContacts => 'Contacts';
+
+  @override
+  String get friendsSearchHint => 'Search friends or messages';
+
+  @override
+  String get friendsPinChat => 'Pin chat';
+
+  @override
+  String get friendsUnpinChat => 'Unpin chat';
+
+  @override
+  String get friendsMuteChat => 'Mute notifications';
+
+  @override
+  String get friendsUnmuteChat => 'Unmute notifications';
+
+  @override
+  String get friendsClearChat => 'Clear chat history';
+
+  @override
+  String get friendsClearChatConfirmTitle => 'Clear chat history?';
+
+  @override
+  String get friendsClearChatConfirmBody =>
+      'Remove all messages with this friend? This cannot be undone.';
+
+  @override
+  String get friendsChatCleared => 'Chat history cleared';
+
+  @override
+  String get friendsNoMessagesYet => 'Tap to start chatting';
+
+  @override
+  String get friendsImageMessagePreview => '[Image]';
+
+  @override
+  String get friendsDisabledSection => 'Disabled';
+
+  @override
+  String get friendsPrimaryBadge => 'Primary';
 }

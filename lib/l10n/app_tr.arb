@@ -2061,5 +2061,20 @@
   "exportPickStart": "Başlangıç tarihi seç",
   "exportPickEnd": "Bitiş tarihi seç",
   "exportDone": "Dışa aktarma tamamlandı",
-  "exportFailed": "Dışa aktarma başarısız: {error}"
+  "exportFailed": "Dışa aktarma başarısız: {error}",
+  "friendsTabChats": "Chats",
+  "friendsTabContacts": "Contacts",
+  "friendsSearchHint": "Search friends or messages",
+  "friendsPinChat": "Pin chat",
+  "friendsUnpinChat": "Unpin chat",
+  "friendsMuteChat": "Mute notifications",
+  "friendsUnmuteChat": "Unmute notifications",
+  "friendsClearChat": "Clear chat history",
+  "friendsClearChatConfirmTitle": "Clear chat history?",
+  "friendsClearChatConfirmBody": "Remove all messages with this friend? This cannot be undone.",
+  "friendsChatCleared": "Chat history cleared",
+  "friendsNoMessagesYet": "Tap to start chatting",
+  "friendsImageMessagePreview": "[Image]",
+  "friendsDisabledSection": "Disabled",
+  "friendsPrimaryBadge": "Primary"
 }

@@ -91,7 +91,7 @@ void main() {
     final task = (await db.select(db.tasks).get()).single;
     final payload = jsonDecode(task.payload!) as Map<String, dynamic>;
     expect(task.type, CharacterInitiativeService.taskType);
-    expect(task.bizId, CharacterInitiativeService.taskBizId);
+    expect(task.bizId, CharacterInitiativeService.taskBizIdFor('auntie'));
     expect(task.scheduledAt, retryAt.millisecondsSinceEpoch ~/ 1000);
     expect(payload['character_id'], 'auntie');
     expect(payload['source_event_id'], 'initiative-due');

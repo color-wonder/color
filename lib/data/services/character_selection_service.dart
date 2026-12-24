@@ -383,10 +383,22 @@ class CharacterSelectionService {
       _logger.warning('LLM character selection failed, falling back: $e');
     }
 
-    // Fallback: pick the primary companion, or the first enabled character.
-    final primary = enabled.where((c) => c.isPrimaryCompanion).toList();
-    if (primary.isNotEmpty) return [primary.first];
-    return [enabled.first];
+    // Fallback: score all enabled characters and take up to maxCharacters
+    // so multi-character mode still produces multiple voices when LLM routing
+    // fails or returns unparseable output.
+    final scored = enabled
+        .map((c) => MapEntry(c, _scoreAffinity(c, inputContent)))
+        .toList()
+      ..sort((a, b) {
+        final cmp = b.value.compareTo(a.value);
+        if (cmp != 0) return cmp;
+        if (a.key.isPrimaryCompanion != b.key.isPrimaryCompanion) {
+          return a.key.isPrimaryCompanion ? -1 : 1;
+        }
+        return a.key.id.compareTo(b.key.id);
+      });
+    final fallbackCount = min(maxCharacters, scored.length);
+    return scored.take(fallbackCount).map((e) => e.key).toList();
   }
 
   /// One-shot LLM call to pick which characters should respond.
@@ -430,14 +442,14 @@ class CharacterSelectionService {
 
     final selectionConfig = ModelConfig(
       model: modelConfig.model,
-      maxTokens: 100,
+      maxTokens: 1024,
       extra: modelConfig.extra,
     );
 
     final response = await client.generate(
       [
         SystemMessage(
-            '你是角色路由助手，只回复逗号分隔的 ID。'),
+            '你是角色路由助手，只回复逗号分隔的角色 ID（例如 2,3,5），不要输出其他解释。'),
         UserMessage([TextPart(prompt)]),
       ],
       modelConfig: selectionConfig,
@@ -447,14 +459,18 @@ class CharacterSelectionService {
     final text = response.textOutput;
     if (text == null || text.isEmpty) return [];
 
-    // Parse comma-separated IDs
-    final ids = _parseIdList(text);
-    if (ids.isEmpty) return [];
+    // Parse comma-separated IDs (or names as fallback)
+    final tokens = _parseIdList(text);
+    if (tokens.isEmpty) return [];
 
-    // Map IDs back to character models, preserving order
+    // Map IDs (or character names) back to character models, preserving order
     final selected = <CharacterModel>[];
-    for (final id in ids) {
-      final match = characters.where((c) => c.id == id);
+    for (final token in tokens) {
+      final normalized = token.toLowerCase();
+      final byId = characters.where((c) => c.id.toLowerCase() == normalized);
+      final match = byId.isNotEmpty
+          ? byId
+          : characters.where((c) => c.name.toLowerCase() == normalized);
       if (match.isNotEmpty && !selected.contains(match.first)) {
         selected.add(match.first);
       }
@@ -463,8 +479,8 @@ class CharacterSelectionService {
     return selected.take(maxCharacters).toList();
   }
 
-  /// Parse comma-separated IDs from LLM output.
-  /// Tolerant of whitespace, quotes, and markdown fences.
+  /// Parse comma/newline/Chinese-punctuation separated IDs from LLM output.
+  /// Tolerant of whitespace, quotes, numbering prefixes, and markdown fences.
   static List<String> _parseIdList(String text) {
     var cleaned = text.trim();
     // Strip markdown code fences if present
@@ -472,11 +488,15 @@ class CharacterSelectionService {
     cleaned = cleaned.replaceAll(RegExp(r'\n?```$'), '');
     cleaned = cleaned.trim();
     // Strip surrounding brackets/quotes if the model wrapped them
-    cleaned = cleaned.replaceAll(RegExp(r'[\[\]"' ']'), '');
-    // Split by comma, trim each, drop empties
+    cleaned = cleaned.replaceAll(RegExp(r'[\[\]"`「」' "'" r']'), '');
+    // Split by English/Chinese commas, semicolons, pipes, or newlines
     return cleaned
-        .split(',')
-        .map((s) => s.trim())
+        .split(RegExp(r'[,，、;；|\n]+'))
+        .map((s) => s
+            .trim()
+            .replaceFirst(RegExp(r'^[-*•]\s*'), '')
+            .replaceFirst(RegExp(r'^id\s*[:：=]\s*', caseSensitive: false), '')
+            .trim())
         .where((s) => s.isNotEmpty)
         .toList();
   }

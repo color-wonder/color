@@ -27,11 +27,80 @@ class PersonaChatRepository {
 
   Future<PersonaAvatarSummary> loadAvatarSummary(String userId) async {
     final characterFuture = _characterService.getPrimaryCompanion(userId);
-    final unreadCountFuture = _chatService.getTotalUnreadCount(userId: userId);
+    final allCharacters = await _characterService.getAllCharacters(userId);
+    var unreadCount = 0;
+    for (final c in allCharacters) {
+      if (!c.enabled || c.muted) continue;
+      unreadCount += await _chatService.getUnreadCount(c.id, userId: userId);
+    }
     return PersonaAvatarSummary(
       character: await characterFuture,
-      unreadCount: await unreadCountFuture,
+      unreadCount: unreadCount,
     );
+  }
+
+  Future<List<FriendConversationSummary>> loadConversationSummaries(
+    String userId,
+  ) async {
+    final characters = await _characterService.getAllCharacters(userId);
+    final enabled = characters.where((c) => c.enabled).toList(growable: false);
+    final summaries = <FriendConversationSummary>[];
+    for (final character in enabled) {
+      final lastMsg = await _chatService.getLastMessage(
+        character.id,
+        userId: userId,
+      );
+      final unread = await _chatService.getUnreadCount(
+        character.id,
+        userId: userId,
+      );
+      summaries.add(
+        FriendConversationSummary(
+          character: character,
+          lastMessage: lastMsg == null ? null : _toDomain(lastMsg),
+          unreadCount: unread,
+        ),
+      );
+    }
+    summaries.sort((a, b) {
+      if (a.character.pinned != b.character.pinned) {
+        return a.character.pinned ? -1 : 1;
+      }
+      final aTime = a.lastMessage?.timestamp;
+      final bTime = b.lastMessage?.timestamp;
+      if (aTime != null && bTime != null) {
+        final cmp = bTime.compareTo(aTime);
+        if (cmp != 0) return cmp;
+      } else if (aTime != null || bTime != null) {
+        return aTime != null ? -1 : 1;
+      }
+      return a.character.name.compareTo(b.character.name);
+    });
+    return summaries;
+  }
+
+  Future<List<CharacterModel>> getAllCharacters(String userId) {
+    return _characterService.getAllCharacters(userId);
+  }
+
+  Future<int> clearMessages(String characterId, {String? userId}) {
+    return _chatService.clearMessages(characterId, userId: userId);
+  }
+
+  Future<CharacterModel?> setPinned(
+    String userId,
+    String characterId,
+    bool pinned,
+  ) {
+    return _characterService.setPinned(userId, characterId, pinned);
+  }
+
+  Future<CharacterModel?> setMuted(
+    String userId,
+    String characterId,
+    bool muted,
+  ) {
+    return _characterService.setMuted(userId, characterId, muted);
   }
 
   Future<PersonaChatThreadModel> loadThread({
@@ -76,6 +145,11 @@ class PersonaChatRepository {
         userId: userId,
       );
     }
+    final pending = await _chatService.getPendingUserMessages(
+      characterId,
+      limit: 1,
+      userId: userId,
+    );
     return PersonaChatThreadModel(
       character: character,
       userId: userId,
@@ -83,6 +157,7 @@ class PersonaChatRepository {
       messages: page.messages.map(_toDomain).toList(growable: false),
       olderCursor: page.olderCursor,
       newestCursor: page.newestCursor,
+      hasPendingReply: pending.isNotEmpty,
     );
   }
 

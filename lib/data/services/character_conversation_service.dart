@@ -1,7 +1,10 @@
 import 'package:flutter/foundation.dart';
+import 'package:color/data/services/agent_foreground_task_tracker.dart';
 import 'package:color/data/services/local_task_executor.dart';
 import 'package:color/data/services/persona_chat_service.dart';
+import 'package:color/db/app_database.dart';
 import 'package:color/utils/durations.dart';
+import 'package:color/utils/logger.dart';
 
 class CharacterConversationService {
   CharacterConversationService._({
@@ -9,10 +12,12 @@ class CharacterConversationService {
     required LocalTaskExecutor taskExecutor,
     required DateTime Function() clock,
     required Duration settleDelay,
+    Future<void> Function(String taskId)? trackForegroundTask,
   })  : _chatService = chatService,
         _taskExecutor = taskExecutor,
         _clock = clock,
-        _settleDelay = settleDelay;
+        _settleDelay = settleDelay,
+        _trackForegroundTask = trackForegroundTask ?? _defaultTrackForegroundTask;
 
   static final CharacterConversationService instance =
       CharacterConversationService._(
@@ -28,21 +33,34 @@ class CharacterConversationService {
     required LocalTaskExecutor taskExecutor,
     DateTime Function()? clock,
     Duration settleDelay = AppDurations.sec1,
+    Future<void> Function(String taskId)? trackForegroundTask,
   }) {
     return CharacterConversationService._(
       chatService: chatService,
       taskExecutor: taskExecutor,
       clock: clock ?? DateTime.now,
       settleDelay: settleDelay,
+      trackForegroundTask: trackForegroundTask ?? (_) async {},
     );
   }
 
   static const taskType = 'character_conversation_task';
+  static final _logger = getLogger('CharacterConversationService');
 
   final PersonaChatService _chatService;
   final LocalTaskExecutor _taskExecutor;
   final DateTime Function() _clock;
   final Duration _settleDelay;
+  final Future<void> Function(String taskId) _trackForegroundTask;
+
+  static Future<void> _defaultTrackForegroundTask(String taskId) async {
+    if (!AppDatabase.isInitialized) return;
+    try {
+      await AgentForegroundTaskTracker.instance.trackTask(taskId);
+    } catch (e) {
+      _logger.warning('Failed to track conversation task $taskId: $e');
+    }
+  }
 
   static String taskBizId(String characterId) =>
       'character_conversation:$characterId';
@@ -111,7 +129,7 @@ class CharacterConversationService {
     Duration delay = Duration.zero,
   }) async {
     final scheduledAt = _clock().add(delay).millisecondsSinceEpoch ~/ 1000;
-    await _taskExecutor.enqueueOrRescheduleTask(
+    final taskId = await _taskExecutor.enqueueOrRescheduleTask(
       userId: userId,
       taskType: taskType,
       payload: {'character_id': characterId},
@@ -119,6 +137,7 @@ class CharacterConversationService {
       scheduledAt: scheduledAt,
       maxRetries: 3,
     );
+    await _trackForegroundTask(taskId);
   }
 
   /// Restores a missing conversation task without changing the debounce time
@@ -134,7 +153,7 @@ class CharacterConversationService {
     );
     if (alreadyScheduled) return;
 
-    await _taskExecutor.enqueueOrRescheduleTask(
+    final taskId = await _taskExecutor.enqueueOrRescheduleTask(
       userId: userId,
       taskType: taskType,
       payload: {'character_id': characterId},
@@ -142,6 +161,7 @@ class CharacterConversationService {
       scheduledAt: _clock().millisecondsSinceEpoch ~/ 1000,
       maxRetries: 3,
     );
+    await _trackForegroundTask(taskId);
   }
 
   /// Rebuilds missing durable tasks from workspace-authoritative inbox state.

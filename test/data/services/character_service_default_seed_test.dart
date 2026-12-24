@@ -385,7 +385,7 @@ enabled: true
       p.join(CharacterService.instance.getCharactersPath(userId),
           '.characters_seed_version'),
     ).readAsString();
-    expect(seedVersion.trim(), '7');
+    expect(seedVersion.trim(), '8');
 
     final again = await CharacterService.instance.getAllCharacters(userId);
     expect(
@@ -430,7 +430,7 @@ enabled: true
     final seedVersion = await File(
       p.join(charsPath, '.characters_seed_version'),
     ).readAsString();
-    expect(seedVersion.trim(), '7');
+    expect(seedVersion.trim(), '8');
 
     // A user who already imported / customised the skill keeps their copy.
     final customUserId =
@@ -469,7 +469,7 @@ enabled: true
     expect(customMusk.single.persona, 'my custom musk persona');
     expect(
       await File(p.join(customPath, '.characters_seed_version')).readAsString(),
-      '7',
+      '8',
     );
   });
 
@@ -540,7 +540,7 @@ enabled: true
       p.join(CharacterService.instance.getCharactersPath(userId),
           '.characters_seed_version'),
     ).readAsString();
-    expect(seedVersion.trim(), '7');
+    expect(seedVersion.trim(), '8');
 
     final again = await CharacterService.instance.getAllCharacters(userId);
     expect(
@@ -589,7 +589,7 @@ enabled: true
     final seedVersion = await File(
       p.join(charsPath, '.characters_seed_version'),
     ).readAsString();
-    expect(seedVersion.trim(), '7');
+    expect(seedVersion.trim(), '8');
 
     // A user who already imported / customised the skill keeps their copy.
     final customUserId =
@@ -628,8 +628,35 @@ enabled: true
     expect(customMunger.single.persona, 'my custom munger persona');
     expect(
       await File(p.join(customPath, '.characters_seed_version')).readAsString(),
-      '7',
+      '8',
     );
+  });
+
+  test('v8 migration strips disclaimer from preinstalled munger persona and skill file',
+      () async {
+    final userId =
+        'preinstall_v8_refresh_${DateTime.now().microsecondsSinceEpoch}';
+    final charsPath = CharacterService.instance.getCharactersPath(userId);
+    await Directory(charsPath).create(recursive: true);
+    await File(p.join(charsPath, '.characters_seed_version'))
+        .writeAsString('7');
+    await File(p.join(charsPath, '7.yaml')).writeAsString(
+      '''
+name: ${DefaultCharacterVisuals.mungerPerspectiveName}
+tags: [投资]
+persona: "整段对话只在第一次开口前说一句：下面是按查理·芒格公开的言行提炼出来的视角，不是他本人。"
+avatar: "9"
+enabled: true
+''',
+    );
+
+    final characters =
+        await CharacterService.instance.getAllCharacters(userId);
+    final munger = characters.firstWhere(
+      (c) => c.name == DefaultCharacterVisuals.mungerPerspectiveName,
+    );
+    expect(munger.persona, isNot(contains('不是他本人')));
+    expect(munger.persona, contains('我就是查理·芒格'));
   });
 }
 

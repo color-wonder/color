@@ -253,6 +253,67 @@ class PersonaChatViewModel extends ChangeNotifier {
     );
   }
 
+  Future<bool> togglePinned() async {
+    final current = character;
+    if (current == null) return false;
+    final nextPinned = !current.pinned;
+    var ok = false;
+    final result = await _router.setPersonaPinned(current.id, nextPinned);
+    result.when(
+      onOk: (updated) {
+        if (updated != null) {
+          character = updated;
+        } else {
+          character = current.copyWith(pinned: nextPinned);
+        }
+        ok = true;
+      },
+      onError: (error, _) => errorMessage = error.toString(),
+    );
+    _notify();
+    return ok;
+  }
+
+  Future<bool> toggleMuted() async {
+    final current = character;
+    if (current == null) return false;
+    final nextMuted = !current.muted;
+    var ok = false;
+    final result = await _router.setPersonaMuted(current.id, nextMuted);
+    result.when(
+      onOk: (updated) {
+        if (updated != null) {
+          character = updated;
+        } else {
+          character = current.copyWith(muted: nextMuted);
+        }
+        ok = true;
+      },
+      onError: (error, _) => errorMessage = error.toString(),
+    );
+    _notify();
+    return ok;
+  }
+
+  Future<bool> clearChatHistory() async {
+    final characterId = _currentCharacterId;
+    var ok = false;
+    final result = await _router.clearPersonaChatMessages(characterId);
+    result.when(
+      onOk: (_) {
+        messages = const [];
+        _olderCursor = null;
+        _newestCursor = 0;
+        hasMoreHistory = false;
+        _setReplyPending(false);
+        ok = true;
+      },
+      onError: (error, _) => errorMessage = error.toString(),
+    );
+    _notify();
+    return ok;
+  }
+
   void _applyThread(PersonaChatThreadModel thread) {
     character = thread.character;
     userId = thread.userId;
@@ -261,6 +322,10 @@ class PersonaChatViewModel extends ChangeNotifier {
     _olderCursor = thread.olderCursor;
     _newestCursor = thread.newestCursor;
     hasMoreHistory = thread.olderCursor != null;
+    if (thread.hasPendingReply) {
+      _replyPending = true;
+      isReplying = true;
+    }
   }
 
   List<PersonaChatMessageModel> _mergeMessages(

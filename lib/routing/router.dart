@@ -13,7 +13,9 @@ import 'package:color/ui/character/widgets/character_config_screen.dart';
 import 'package:color/ui/character/widgets/tavern_import_screen.dart';
 import 'package:color/ui/character/view_models/character_viewmodel.dart';
 import 'package:color/ui/character/view_models/character_edit_viewmodel.dart';
+import 'package:color/ui/character/view_models/friends_hub_viewmodel.dart';
 import 'package:color/ui/character/view_models/persona_chat_viewmodel.dart';
+import 'package:color/ui/character/widgets/friends_hub_screen.dart';
 import 'package:color/ui/character/widgets/persona_chat_screen.dart';
 import 'package:color/ui/calendar/view_models/calendar_viewmodel.dart';
 import 'package:color/ui/calendar/widgets/calendar_screen.dart';
@@ -69,6 +71,16 @@ GoRouter createAppRouter(
             viewModel: CharacterEditViewModel(
               router: context.read<ColorRouter>(),
               character: character,
+            ),
+          );
+        },
+      ),
+      GoRoute(
+        path: AppRoutes.friendsHub,
+        builder: (context, state) {
+          return FriendsHubScreen(
+            viewModel: FriendsHubViewModel(
+              router: context.read<ColorRouter>(),
             ),
           );
         },

@@ -44,6 +44,7 @@ class PersonaChatThreadModel {
     required this.olderCursor,
     required this.newestCursor,
     this.userAvatar,
+    this.hasPendingReply = false,
   });
 
   final CharacterModel character;
@@ -52,6 +53,7 @@ class PersonaChatThreadModel {
   final List<PersonaChatMessageModel> messages;
   final int? olderCursor;
   final int newestCursor;
+  final bool hasPendingReply;
 }
 
 class PersonaChatMessagePageModel {
@@ -64,4 +66,16 @@ class PersonaChatMessagePageModel {
   final List<PersonaChatMessageModel> messages;
   final int? olderCursor;
   final int newestCursor;
+}
+
+class FriendConversationSummary {
+  const FriendConversationSummary({
+    required this.character,
+    required this.unreadCount,
+    this.lastMessage,
+  });
+
+  final CharacterModel character;
+  final PersonaChatMessageModel? lastMessage;
+  final int unreadCount;
 }

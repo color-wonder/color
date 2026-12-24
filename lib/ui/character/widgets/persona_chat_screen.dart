@@ -16,6 +16,7 @@ import 'package:color/domain/models/default_character_visuals.dart';
 import 'package:color/domain/models/persona_chat.dart';
 import 'package:color/ui/character/view_models/persona_chat_viewmodel.dart';
 import 'package:color/ui/core/themes/app_colors.dart';
+import 'package:color/ui/core/widgets/app_dialog.dart';
 import 'package:color/ui/core/widgets/app_sheet.dart';
 import 'package:color/ui/core/widgets/character_avatar.dart';
 import 'package:color/ui/core/widgets/local_image.dart';
@@ -296,6 +297,7 @@ class _PersonaChatScreenState extends State<PersonaChatScreen> {
 
   Future<void> _showMoreMenu() async {
     final l10n = UserStorage.l10n;
+    final current = _character;
     final action = await showAppSheet<String>(
       context: context,
       isScrollControlled: false,
@@ -345,6 +347,51 @@ class _PersonaChatScreenState extends State<PersonaChatScreen> {
             ),
             onTap: () => Navigator.pop(sheetContext, 'search'),
           ),
+          if (current != null) ...[
+            ListTile(
+              key: const Key('persona_menu_pin'),
+              leading: Icon(
+                current.pinned ? Icons.push_pin : Icons.push_pin_outlined,
+                size: AppControlSizes.iconMd,
+                color: AppColors.textSecondary,
+              ),
+              title: Text(
+                current.pinned ? l10n.friendsUnpinChat : l10n.friendsPinChat,
+                style: AppTextStyles.size15
+                    .copyWith(color: AppColors.textPrimary),
+              ),
+              onTap: () => Navigator.pop(sheetContext, 'pin'),
+            ),
+            ListTile(
+              key: const Key('persona_menu_mute'),
+              leading: Icon(
+                current.muted
+                    ? Icons.notifications_active_outlined
+                    : Icons.notifications_off_outlined,
+                size: AppControlSizes.iconMd,
+                color: AppColors.textSecondary,
+              ),
+              title: Text(
+                current.muted ? l10n.friendsUnmuteChat : l10n.friendsMuteChat,
+                style: AppTextStyles.size15
+                    .copyWith(color: AppColors.textPrimary),
+              ),
+              onTap: () => Navigator.pop(sheetContext, 'mute'),
+            ),
+            ListTile(
+              key: const Key('persona_menu_clear'),
+              leading: Icon(
+                Icons.delete_outline_rounded,
+                size: AppControlSizes.iconMd,
+                color: AppColors.danger,
+              ),
+              title: Text(
+                l10n.friendsClearChat,
+                style: AppTextStyles.size15.copyWith(color: AppColors.danger),
+              ),
+              onTap: () => Navigator.pop(sheetContext, 'clear'),
+            ),
+          ],
           const SizedBox(height: AppSpacing.s12),
         ],
       ),
@@ -360,6 +407,25 @@ class _PersonaChatScreenState extends State<PersonaChatScreen> {
         await context.push(AppRoutes.characterConfig);
       case 'search':
         if (!_isSearching) _toggleSearch();
+      case 'pin':
+        await _viewModel.togglePinned();
+      case 'mute':
+        await _viewModel.toggleMuted();
+      case 'clear':
+        final confirmed = await showAppConfirmDialog(
+          context,
+          title: l10n.friendsClearChatConfirmTitle,
+          message: l10n.friendsClearChatConfirmBody,
+          confirmLabel: l10n.friendsClearChat,
+          cancelLabel: l10n.cancel,
+          destructive: true,
+        );
+        if (confirmed == true && mounted) {
+          final cleared = await _viewModel.clearChatHistory();
+          if (cleared && mounted) {
+            ToastHelper.showSuccess(context, l10n.friendsChatCleared);
+          }
+        }
     }
   }
 

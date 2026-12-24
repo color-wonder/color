@@ -2022,5 +2022,20 @@
   "exportPickStart": "选择开始日期",
   "exportPickEnd": "选择结束日期",
   "exportDone": "导出完成",
-  "exportFailed": "导出失败：{error}"
+  "exportFailed": "导出失败：{error}",
+  "friendsTabChats": "聊天",
+  "friendsTabContacts": "通讯录",
+  "friendsSearchHint": "搜索好友或最近消息",
+  "friendsPinChat": "置顶聊天",
+  "friendsUnpinChat": "取消置顶",
+  "friendsMuteChat": "消息免打扰",
+  "friendsUnmuteChat": "取消免打扰",
+  "friendsClearChat": "清空聊天记录",
+  "friendsClearChatConfirmTitle": "清空聊天记录",
+  "friendsClearChatConfirmBody": "确定要清空与该好友的所有聊天记录吗？此操作无法撤销。",
+  "friendsChatCleared": "聊天记录已清空",
+  "friendsNoMessagesYet": "点击开始聊天",
+  "friendsImageMessagePreview": "[图片]",
+  "friendsDisabledSection": "已停用",
+  "friendsPrimaryBadge": "主陪伴"
 }

@@ -1632,7 +1632,7 @@ class _MainScreenState extends State<MainScreen> with WidgetsBindingObserver {
 
   void _handleSidePanelFriendTap(CharacterModel character) {
     _closeSidePanel();
-    context.push('${AppRoutes.personaChat}/${character.id}');
+    context.push(AppRoutes.friendsHub);
   }
 
   void _openTodoDayFromCalendar(DateTime day) {

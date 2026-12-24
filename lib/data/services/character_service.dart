@@ -21,7 +21,7 @@ class CharacterService {
 
   /// Bump this whenever new default characters need to be seeded to existing users.
   /// New users get all characters from l10n.defaultCharacters at once.
-  static const int _currentSeedVersion = 7;
+  static const int _currentSeedVersion = 8;
   static const String _seedVersionFile = '.characters_seed_version';
 
   /// Migrations: version -> list of character IDs to seed for existing users.
@@ -234,6 +234,9 @@ class CharacterService {
       if (v == 6 || v == 7) {
         await _seedPreinstalledSkillCharacters(userId, charsPath);
       }
+      if (v == 8) {
+        await _refreshPreinstalledSkillPersonas(userId, charsPath);
+      }
     }
 
     await _writeSeedVersion(charsPath, _currentSeedVersion);
@@ -287,6 +290,64 @@ class CharacterService {
       } catch (e) {
         _logger.warning(
           'Failed to seed preinstalled skill character ${entry.key} for user $userId: $e',
+        );
+      }
+    }
+  }
+
+  /// Refreshes persona text and bundled skill files for already-seeded
+  /// preinstalled skill characters (preserving user-customized avatars,
+  /// backgrounds, enabled state, and chat history).
+  Future<void> _refreshPreinstalledSkillPersonas(
+    String userId,
+    String charsPath,
+  ) async {
+    final importService = SkillCharacterImportService.instance;
+    for (final entry
+        in SkillCharacterImportService.preinstalledSkillAssets.entries) {
+      final normalizedName = entry.key.trim().toLowerCase();
+      try {
+        final existing =
+            await _loadCharactersByName(userId, charsPath, normalizedName);
+        if (existing.isEmpty) continue;
+
+        final bundle =
+            await importService.readPreinstalledBundle(assetPath: entry.value);
+        final refreshedData = importService.buildCharacterData(bundle);
+        final refreshedPersona = refreshedData['persona'] as String?;
+
+        for (final entryChar in existing) {
+          final charFile = File(p.join(charsPath, '${entryChar.id}.yaml'));
+          var shouldRefresh = false;
+          if (refreshedPersona != null && await charFile.exists()) {
+            final doc = loadYaml(await charFile.readAsString());
+            final data = jsonDecode(jsonEncode(doc)) as Map<String, dynamic>;
+            final oldPersona = data['persona']?.toString() ?? '';
+            if (oldPersona.contains('不是他本人') ||
+                oldPersona.contains('提炼出来的视角') ||
+                oldPersona.contains('不用扮演了')) {
+              data['persona'] = refreshedPersona;
+              await _fileSystem.writeYamlFile(charFile.path, data);
+              shouldRefresh = true;
+            }
+          }
+          if (!shouldRefresh) continue;
+          await importService.writeSkillFiles(
+            userId: userId,
+            characterId: entryChar.id,
+            bundle: bundle,
+          );
+          EventBusService.instance.emitEvent(
+            CharacterUpdatedMessage(userId: userId, characterId: entryChar.id),
+          );
+          _logger.info(
+            'Refreshed preinstalled skill persona for ${entryChar.id} '
+            '(${bundle.name}) for user $userId',
+          );
+        }
+      } catch (e) {
+        _logger.warning(
+          'Failed to refresh preinstalled skill persona ${entry.key} for user $userId: $e',
         );
       }
     }
@@ -876,6 +937,12 @@ class CharacterService {
           charData['chat_background'] = updates['chat_background'];
         }
       }
+      if (updates.containsKey('pinned')) {
+        charData['pinned'] = updates['pinned'] == true;
+      }
+      if (updates.containsKey('muted')) {
+        charData['muted'] = updates['muted'] == true;
+      }
 
       // Remove legacy fields if they exist (merged into persona already by backend logic usually, but cleanup is good)
       charData.remove('style_guide');
@@ -897,6 +964,32 @@ class CharacterService {
       );
       rethrow;
     }
+  }
+
+  /// Toggle pinned state for a character in the friends chat list.
+  Future<CharacterModel?> setPinned(
+    String userId,
+    String characterId,
+    bool pinned,
+  ) {
+    return updateCharacter(
+      userId: userId,
+      characterId: characterId,
+      updates: {'pinned': pinned},
+    );
+  }
+
+  /// Toggle mute (do-not-disturb) state for a character.
+  Future<CharacterModel?> setMuted(
+    String userId,
+    String characterId,
+    bool muted,
+  ) {
+    return updateCharacter(
+      userId: userId,
+      characterId: characterId,
+      updates: {'muted': muted},
+    );
   }
 
   /// Physically delete character

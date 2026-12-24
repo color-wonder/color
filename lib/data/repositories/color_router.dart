@@ -244,11 +244,11 @@ class ColorRouter {
           character: primaryCompanion!,
         );
         if (generation != _initGeneration) return;
-        if (await CommentSettingsService.isCharacterAutonomyEnabled(userId) &&
-            generation == _initGeneration) {
-          await CharacterInitiativeService.instance
-              .ensureScheduled(userId: userId);
-        }
+      }
+      if (await CommentSettingsService.isCharacterAutonomyEnabled(userId) &&
+          generation == _initGeneration) {
+        await CharacterInitiativeService.instance
+            .ensureCompanionWake(userId);
       }
 
       if (generation != _initGeneration) return;
@@ -1523,6 +1523,75 @@ class ColorRouter {
       final userId = await UserStorage.getUserId();
       if (userId == null) throw StateError('No active user.');
       return _personaChatRepository.getEnabledCharacters(userId);
+    });
+  }
+
+  Future<Result<List<FriendConversationSummary>>> loadFriendConversations() {
+    return runResult(() async {
+      await _ensureInitialized();
+      final userId = await UserStorage.getUserId();
+      if (userId == null) throw StateError('No active user.');
+      return _personaChatRepository.loadConversationSummaries(userId);
+    });
+  }
+
+  Future<Result<List<CharacterModel>>> fetchAllPersonaCharacters() {
+    return runResult(() async {
+      await _ensureInitialized();
+      final userId = await UserStorage.getUserId();
+      if (userId == null) throw StateError('No active user.');
+      return _personaChatRepository.getAllCharacters(userId);
+    });
+  }
+
+  Future<Result<int>> clearPersonaChatMessages(String characterId) {
+    return runResult(() async {
+      await _ensureInitialized();
+      final userId = await UserStorage.getUserId();
+      if (userId == null) throw StateError('No active user.');
+      final cleared = await _personaChatRepository.clearMessages(
+        characterId,
+        userId: userId,
+      );
+      EventBusService.instance.emitEvent(
+        PersonaChatUnreadChangedMessage(characterId: characterId),
+      );
+      EventBusService.instance.emitEvent(
+        PersonaChatMessageAddedMessage(
+          characterId: characterId,
+          replyPending: false,
+        ),
+      );
+      return cleared;
+    });
+  }
+
+  Future<Result<CharacterModel?>> setPersonaPinned(
+    String characterId,
+    bool pinned,
+  ) {
+    return runResult(() async {
+      await _ensureInitialized();
+      final userId = await UserStorage.getUserId();
+      if (userId == null) throw StateError('No active user.');
+      return _personaChatRepository.setPinned(userId, characterId, pinned);
+    });
+  }
+
+  Future<Result<CharacterModel?>> setPersonaMuted(
+    String characterId,
+    bool muted,
+  ) {
+    return runResult(() async {
+      await _ensureInitialized();
+      final userId = await UserStorage.getUserId();
+      if (userId == null) throw StateError('No active user.');
+      final updated =
+          await _personaChatRepository.setMuted(userId, characterId, muted);
+      EventBusService.instance.emitEvent(
+        PersonaChatUnreadChangedMessage(characterId: characterId),
+      );
+      return updated;
     });
   }
 

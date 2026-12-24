@@ -2061,5 +2061,20 @@
   "exportPickStart": "เลือกวันเริ่ม",
   "exportPickEnd": "เลือกวันสิ้นสุด",
   "exportDone": "ส่งออกเสร็จสิ้น",
-  "exportFailed": "ส่งออกไม่สำเร็จ: {error}"
+  "exportFailed": "ส่งออกไม่สำเร็จ: {error}",
+  "friendsTabChats": "Chats",
+  "friendsTabContacts": "Contacts",
+  "friendsSearchHint": "Search friends or messages",
+  "friendsPinChat": "Pin chat",
+  "friendsUnpinChat": "Unpin chat",
+  "friendsMuteChat": "Mute notifications",
+  "friendsUnmuteChat": "Unmute notifications",
+  "friendsClearChat": "Clear chat history",
+  "friendsClearChatConfirmTitle": "Clear chat history?",
+  "friendsClearChatConfirmBody": "Remove all messages with this friend? This cannot be undone.",
+  "friendsChatCleared": "Chat history cleared",
+  "friendsNoMessagesYet": "Tap to start chatting",
+  "friendsImageMessagePreview": "[Image]",
+  "friendsDisabledSection": "Disabled",
+  "friendsPrimaryBadge": "Primary"
 }

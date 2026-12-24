@@ -244,11 +244,27 @@ abstract final class AppTheme {
       chipTheme: ChipThemeData(
         backgroundColor: AppColors.iconBgLight,
         selectedColor: AppColors.primary,
-        labelStyle: textTheme.labelMedium?.copyWith(
-          color: AppColors.textSecondary,
-        ),
+        checkmarkColor: AppColors.onPrimary,
+        labelStyle: WidgetStateTextStyle.resolveWith((states) {
+          final base = textTheme.labelMedium ?? const TextStyle();
+          if (states.contains(WidgetState.disabled)) {
+            return base.copyWith(
+              color: states.contains(WidgetState.selected)
+                  ? AppColors.onPrimary.withValues(alpha: 0.65)
+                  : AppColors.textTertiary,
+            );
+          }
+          if (states.contains(WidgetState.selected)) {
+            return base.copyWith(
+              color: AppColors.onPrimary,
+              fontWeight: FontWeight.w600,
+            );
+          }
+          return base.copyWith(color: AppColors.textSecondary);
+        }),
         secondaryLabelStyle: textTheme.labelMedium?.copyWith(
           color: AppColors.onPrimary,
+          fontWeight: FontWeight.w600,
         ),
         showCheckmark: false,
         side: BorderSide.none,

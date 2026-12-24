@@ -43,6 +43,7 @@ import 'package:color/ui/chat/chat_submission_coordinator.dart';
 import 'package:color/ui/chat/view_models/chat_turn_viewmodel.dart';
 import 'package:color/ui/chat/view_models/photo_attachments_viewmodel.dart';
 import 'package:color/ui/chat/widgets/selected_photo_attachment.dart';
+import 'package:color/ui/main_screen/widgets/main_bottom_bar.dart';
 import 'package:color/ui/core/themes/app_text_styles.dart';
 import 'package:color/ui/core/themes/app_tokens.dart';
 import 'package:color/utils/durations.dart';
@@ -1033,6 +1034,7 @@ class _AgentChatDialogState extends State<AgentChatDialog>
   }
 
   void _requestPhotoSuggestions() {
+    if (widget.embedded) return;
     if (_isPhotoPickerActive || _photoSuggestionLoadFuture != null) return;
 
     late final Future<void> loadFuture;
@@ -2174,8 +2176,10 @@ class _AgentChatDialogState extends State<AgentChatDialog>
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          _buildPhotoSuggestionRow(),
-          const SizedBox(height: AppSpacing.s10),
+          if (!widget.embedded) ...[
+            _buildPhotoSuggestionRow(),
+            const SizedBox(height: AppSpacing.s10),
+          ],
           if (!_canSubmitAttachments)
             Padding(
               padding: const EdgeInsets.only(bottom: AppSpacing.s8),
@@ -4192,7 +4196,10 @@ class _AgentChatDialogFrameState extends State<_AgentChatDialogFrame> {
 
     if (widget.embedded) {
       final keyboardOpen = viewInset > 0;
-      final bottomPadding = keyboardOpen ? keyboardBottomOffset : 120.5;
+      final safeBottom = MediaQuery.paddingOf(context).bottom;
+      final bottomPadding = keyboardOpen
+          ? keyboardBottomOffset
+          : MainBottomBar.barHeight + safeBottom;
       return Material(
         color: AppColors.background,
         child: AnimatedPadding(
